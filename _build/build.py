@@ -786,17 +786,20 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<nav class="helpbar" aria-label="Get help now">
-  <span class="hb-title">Help now</span>
-  <a class="hb red" href="tel:911">{icon("alert")}<span><span class="sr">Call </span><b>911</b> <small>Emergency</small></span></a>
-  <a class="hb green" href="tel:+18883737888">{icon("phone")}<span><span class="sr">Call the National Human Trafficking Hotline at </span><b>1-888-373-7888</b> <small aria-hidden="true">Trafficking hotline</small></span></a>
-  <a class="hb blue" href="sms:233733">{icon("message")}<span><span class="sr">Text the trafficking hotline at </span><b>Text 233733</b></span></a>
-  <a class="hb exit" href="https://www.weather.gov/" rel="noreferrer" data-exit>{icon("exit")}<span><b>Quick exit</b><span class="sr"> (leaves this site)</span></span></a>
-</nav>
 <header class="site">
   <a class="brand" href="index.html">{icon("logo", "ic logo")}<span>{SITE_NAME}</span></a>
   <button type="button" class="navtoggle" aria-expanded="false" aria-controls="site-nav" hidden>{icon("menu")}<span>Menu</span></button>
   <nav id="site-nav" aria-label="Main"><ul>{nav}</ul></nav>
+  <details class="safety">
+    <summary>{icon("shield")}<span>Dancer safety</span></summary>
+    <div class="safety-panel">
+      <a class="hb red" href="tel:911">{icon("alert")}<span><span class="sr">Call </span><b>911</b> <small>Emergency</small></span></a>
+      <a class="hb green" href="tel:+18883737888">{icon("phone")}<span><span class="sr">Call the National Human Trafficking Hotline at </span><b>1-888-373-7888</b> <small aria-hidden="true">Trafficking hotline</small></span></a>
+      <a class="hb blue" href="sms:233733">{icon("message")}<span><span class="sr">Text the trafficking hotline at </span><b>Text 233733</b></span></a>
+      <a class="hb exit" href="https://www.weather.gov/" rel="noreferrer" data-exit>{icon("exit")}<span><b>Quick exit</b><span class="sr"> (leaves this site)</span></span></a>
+      <a class="safety-more" href="dancer-safety.html">Looking out for each other at work</a>
+    </div>
+  </details>
 </header>
 <main id="main"{' class="wide"' if wide else ""}>
 {body}
