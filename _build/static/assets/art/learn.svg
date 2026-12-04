@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240"><style>
+.k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:2}
+.d{fill:none;stroke:#4b2fb4;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#0b6b5c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#b4460b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fk{fill:#1c1a24}.fd{fill:#4b2fb4}.fc{fill:#0b6b5c}.fs{fill:#b4460b}
+.fp{fill:#f5f3fb}.fm{fill:#d8f0dd}.fw{fill:#fff1d6}.fr{fill:#fde4e4}.fv{fill:#ece6ff}
+.m{fill:#d8f0dd;stroke:#1d6b33;stroke-width:2.5}
+.mt{font:700 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1d6b33}
+.t{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ts{font:500 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#4a4658}
+.tb{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ok{fill:none;stroke:#0f5132;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:none;stroke:#b3261e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke-dasharray:7 7}
+@media (prefers-color-scheme:dark){
+.k{stroke:#ecebf3}.d{stroke:#b9a8ff}.c{stroke:#7fd6c4}.s{stroke:#fdba74}
+.fk{fill:#ecebf3}.fd{fill:#b9a8ff}.fc{fill:#7fd6c4}.fs{fill:#fdba74}
+.fp{fill:#1f1c2b}.fm{fill:#12321f}.fw{fill:#3d2a05}.fr{fill:#431514}.fv{fill:#2b2350}
+.m{fill:#12321f;stroke:#9be3b5}.mt{fill:#9be3b5}
+.t,.tb{fill:#ecebf3}.ts{fill:#c3c0d1}
+.ok{stroke:#9be3b5}.no{stroke:#ffb4ae}
+}
+</style><circle class="k" cx="110" cy="103" r="14"/><path class="fc" d="M96 99a14 14 0 0 1 28 0z"/><path class="c" d="M122 98h12"/><circle class="fk" cx="105" cy="100" r="2"/><circle class="fk" cx="115" cy="100" r="2"/><circle class="k thin" cx="110" cy="109" r="3"/><path class="c" d="M110 117L110 165"/><path class="c" d="M110 165l-14 50M110 165l14 50"/><path class="c" d="M110.0 127l-22 30M110.0 127l70 -30"/><path class="k" d="M180 97l26 -12"/><circle class="k fp" cx="226" cy="70" r="24"/><rect class="k fp" x="266" y="24" width="240" height="176" rx="12"/><path class="k thin" d="M286 170h200"/><rect class="k fv" x="300" y="120" width="28" height="50"/><rect class="k fm" x="346" y="90" width="28" height="80"/><rect class="k fw" x="392" y="60" width="28" height="110"/><rect class="k fr" x="438" y="104" width="28" height="66"/><text class="ts" x="386" y="48" text-anchor="middle">Where the facts come from</text><text class="ts" x="386" y="194" text-anchor="middle">Every claim has a source</text></svg>

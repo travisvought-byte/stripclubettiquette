@@ -129,6 +129,7 @@ NAV = [
 ROLES = OrderedDict([
     ("visit.html", {
         "door": ("person", "I'm visiting a club", "What to know before you go, how to act, and how to keep your money safe"),
+        "art": ("assets/art/visit.svg", 520, 240, "Stick figure drawing: a customer points to a Before you go list with three items checked: ID, cash and a budget, and ask the prices first."),
         "title": "Visiting a club",
         "desc": "What to know before you visit a strip club: age limits, cover, cash, tipping, private dances, VIP rooms, and how to avoid getting overcharged.",
         "lead": "Going for the first time, or bringing a group? Here's what to check before you go, how to act once you're there, and how to keep your money safe.",
@@ -166,6 +167,7 @@ ROLES = OrderedDict([
     }),
     ("work.html", {
         "door": ("heart", "I dance or work in a club", "Your pay, tips, safety and rights, and free places to get help"),
+        "art": ("assets/training/buddy.svg", 560, 240, "Stick figure drawing: two dancers wave to each other, one saying Start of shift and the other End of shift."),
         "title": "Dancing or working in a club",
         "desc": "For dancers and club staff: contractor or employee, tips, house fees and fines, wage complaints, harassment, and getting out of a controlling situation.",
         "lead": "Your pay, your tips, your safety and your rights, with free places to get help. Nothing on this site asks for your name.",
@@ -225,6 +227,7 @@ ROLES = OrderedDict([
     }),
     ("clubs.html", {
         "door": ("building", "I run a club", "Cut legal risk, protect dancers and earn a better rating"),
+        "art": ("assets/training/team.svg", 700, 240, "Five stick figure club staff: a manager with a clipboard, a house mom, a DJ in headphones, security with a flashlight, and a bartender."),
         "title": "Running a club",
         "desc": "For strip club owners and managers: cut wage and liability risk, protect dancers and customers, meet the Club Safety Standard, and keep your listing accurate.",
         "lead": "Cut legal risk, keep dancers and customers safe, and earn a better rating. Ratings here come from public records and the Club Safety Standard. They are never for sale.",
@@ -268,6 +271,7 @@ ROLES = OrderedDict([
     }),
     ("learn.html", {
         "door": ("search", "I'm looking into the industry", "For families, reporters, officials, advocates, researchers and lenders"),
+        "art": ("assets/art/learn.svg", 520, 240, "Stick figure drawing: a person holds up a magnifying glass next to a bar chart labeled Where the facts come from and Every claim has a source."),
         "title": "Learning about the industry",
         "desc": "How strip clubs work, the laws in each state, how trafficking shows up and how it doesn't, and a sourced public record of clubs.",
         "lead": "For families, reporters, local officials, advocates, researchers, and the banks and insurers that serve clubs.",
@@ -1803,7 +1807,10 @@ def role_page(out_name, r):
 <p>If someone is in danger, call <a href="tel:911">911</a>. To report trafficking, call the National Human Trafficking Hotline at <a href="tel:+18883737888">1-888-373-7888</a> or text <a href="sms:233733">233733</a>.</p>
 <p><a href="{href}">{e(text)}</a></p></div>
 </section>""")
-    body = f'<h1>{e(r["title"])}</h1>\n<p class="lead">{e(r["lead"])}</p>\n' + "\n".join(parts)
+    src, w, h, alt = r["art"]
+    art = f'<img class="role-art" src="{src}" alt="{e(alt)}" width="{w}" height="{h}">'
+    body = (f'<div class="role-head"><div><h1>{e(r["title"])}</h1>\n<p class="lead">{e(r["lead"])}</p></div>{art}</div>\n'
+            + "\n".join(parts))
     return page(out_name, r["title"], r["desc"], body)
 
 
@@ -1821,9 +1828,10 @@ def home_page():
         ("standard.html", "checkbox", "Club Safety Standard", "The checklist any club can meet"),
     ])
     body = f"""
-<div class="hero">
-<h1>Strip Club Etiquette</h1>
-<p class="lead">One place for the facts about strip clubs, for customers, dancers, club owners and anyone looking in. Plain English, non-explicit, every claim sourced.</p>
+<div class="hero role-head">
+<div><h1>Strip Club Etiquette</h1>
+<p class="lead">One place for the facts about strip clubs, for customers, dancers, club owners and anyone looking in. Plain English, non-explicit, every claim sourced.</p></div>
+<img class="role-art" src="assets/art/welcome.svg" alt="Stick figure drawing: a customer, a dancer and a club staff member wave hello." width="560" height="240">
 </div>
 
 <section aria-labelledby="start-h">
