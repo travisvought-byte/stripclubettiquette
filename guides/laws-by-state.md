@@ -89,6 +89,18 @@ Lawmakers in Texas, Florida and Louisiana said raising the minimum age protects 
 
 Sources: [Ala. Admin. Code 20-X-6-.11](https://admincode.alaleg.gov/api/chapter/20-X-6), [Ala. Code 13A-6-170](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2012RS/PrintFiles/SB50-Enr.pdf), [Ala. Code 13A-12-121 and 13A-12-122](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB158-int.pdf), [Ala. Code 13A-6-153](https://alaleg.gov/files/pdf/SearchableInstruments/2025RS/HB94-enr.pdf)
 
+## Alaska
+
+- **Age 21 at bars:** nobody under 21 may be at a place with a liquor license without a parent, guardian or spouse over 21, and people who sell or serve alcohol must be 21.
+- **Liquor licenses:** the alcohol board may weigh whether an applicant allowed sexual contact on its premises.
+- **Anchorage:** adult businesses need a city license, adult cabarets serve no alcohol, and the code calls for 4 feet between dancers and customers. Its 2 a.m. closing rule was struck down in 2019.
+- **Prostitution:** a class B misdemeanor. People who report serious crimes in good faith and cooperate are protected from prosecution.
+- **Trafficking:** since 2024, getting someone into adult entertainment through threats, debts, deception or holding their ID is human trafficking. Paying for sex with a trafficking victim or anyone under 18 is a felony.
+- **Taxes:** no personal state income tax.
+- **For dancers:** the [new dancer training for Alaska](dancer-training-alaska.md#module-5-alaska-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [AMCO FAQs](https://www.commerce.alaska.gov/web/amco/AlcoholicBeverageFAQs), [3 AAC 305](https://www.commerce.alaska.gov/web/Portals/9/pub/ABC/AlcoholStatutesRegulations/3%20AAC%20305%20-%20Alcohol%20Regulations%20%28Effective%205.15.2025%29.pdf), [Anchorage Municipal Code chapter 10.40](https://ecode360.com/49352672), [HB 66 (2024)](https://www.akleg.gov/pdf/33/Bills/HB0066G.pdf), [Office of the Governor, HB 66](https://gov.alaska.gov/?p=25779)
+
 ## Arizona
 
 - **Hours:** adult cabarets without a liquor license must close from 1 a.m. to 8 a.m. Monday through Saturday, and from 1 a.m. to noon on Sunday. Cities can be stricter.
@@ -135,6 +147,17 @@ Sources: [Colorado liquor rule 47-900](https://sbg.colorado.gov/sites/sbg/files/
 
 Sources: [Conn. Gen. Stat. 53a-82](https://prdext2.cga.ct.gov/2016/ACT/PA/2016PA-00071-R00HB-05621-PA.htm), [Conn. Gen. Stat. 53a-192a](https://prdext2.cga.ct.gov/2021/ACT/PA/PDF/2021PA-00103-R00HB-06657-PA.PDF), [Conn. Gen. Stat. 54-234a](https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00098-R00SB-00116-PA.PDF), [Conn. Gen. Stat. chapter 545](https://www.cga.ct.gov/current/pub/chap_545.htm), [Department of Consumer Protection](https://portal.ct.gov/dcp/knowledge-base/articles/liquor-control/2026/enforcement-and-complaints/other-routine-charges)
 
+## Delaware
+
+- **State license:** adult entertainment establishments, including live adult shows, need a yearly license from the state Commission on Adult Entertainment Establishments.
+- **Age 18:** no one under 18 may be let in or allowed to stay, and that applies to employees and independent contractors as well as the club.
+- **Background checks:** everyone employed by a licensed club must be fingerprinted, and the club must give the state each employee's name, aliases, address, date of birth and photo.
+- **Hours:** most adult clubs may open only 10 a.m. to 10 p.m., Monday through Saturday, and must close Sundays. Some older liquor-licensed clubs are exempt.
+- **Prostitution:** offering or agreeing to sexual conduct for a fee is a class B misdemeanor. Customers face a $500 minimum fine.
+- **For dancers:** the [new dancer training for Delaware](dancer-training-delaware.md#module-5-delaware-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [24 Del. C. chapter 16](https://delcode.delaware.gov/title24/c016/sc01/index.html), [Commission on Adult Entertainment Establishments](https://dpr.delaware.gov/boards/adultentertainment/), [4 Del. C. 561](https://delcode.delaware.gov/title4/c005/sc05/index.html), [11 Del. C. 1342 to 1356](https://delcode.delaware.gov/title11/c005/sc07/index.html)
+
 ## District of Columbia
 
 - **Nude dancing is grandfathered:** only a nightclub or theater that regularly offered nude dancing before December 15, 1993 may have nude dancers. Topless counts as nude.
@@ -167,6 +190,17 @@ Sources: [O.C.G.A. 15-21-209 (Georgia DOR rule)](https://dor.georgia.gov/documen
 - **For dancers:** the [new dancer training for Hawaii](dancer-training-hawaii.md#module-5-hawaii-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [Honolulu Liquor Commission rules](https://www.honolulu.gov/liq/wp-content/uploads/sites/9/2026/10/LIQ-Rules-FINAL-for-publication-website-100326.pdf), [Honolulu liquor card](https://www.honolulu.gov/liq/services/get-a-liquor-card/), [ROH 41-40.4](https://codelibrary.amlegal.com/codes/honolulu/latest/honolulu/0-0-0-37924), [HRS 712-1200](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1200.htm), [HRS 712-1202](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1202.htm)
+
+## Idaho
+
+- **Age 21 at bars:** nobody under 21 may be in the bar room of a place licensed for liquor by the drink or beer on the premises. The only exceptions are musicians and singers 18 and older, and servers 19 and older.
+- **Liquor license rules:** a bar with a liquor, beer or wine license may not allow exposed genitals, areolas, anal cleft or pubic hair, fondling of the breasts, buttocks or genitals, or real or simulated sex acts.
+- **Who's charged:** breaking those rules is a misdemeanor for the employee or person acting for the bar, and the bar can lose its license.
+- **Prostitution:** sexual contact for a fee, including touching the genitals, buttocks or breasts, is "providing commercial sexual activity," a misdemeanor. Paying for it carries at least 5 days in jail.
+- **Trafficking:** commercial sex or a sexually explicit performance through force, fraud or coercion carries 5 to 25 years. With anyone under 18, no force is needed.
+- **For dancers:** the [new dancer training for Idaho](dancer-training-idaho.md#module-5-idaho-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Idaho Code 23-614](https://legislature.idaho.gov/statutesrules/idstat/Title23/T23CH6/SECT23-614/), [Idaho Code 23-943](https://legislature.idaho.gov/statutesrules/idstat/Title23/T23CH9/SECT23-943), [Idaho Code 18-5613](https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH56/SECT18-5613/), [Idaho Code 18-5614](https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH56/SECT18-5614/), [Idaho Code 18-8607](https://legislature.idaho.gov/statutesrules/idstat/Title18/T18CH86/SECT18-8607/)
 
 ## Illinois
 
@@ -235,6 +269,17 @@ Sources: [Louisville Metro Code chapter 111](https://codelibrary.amlegal.com/cod
 - **For dancers:** the [new dancer training for Louisiana](dancer-training-louisiana.md#module-5-louisiana-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [R.S. 26:90](https://legis.la.gov/legis/Law.aspx?d=156667), [R.S. 26:286](https://www.legis.la.gov/Legis/LawPrint.aspx?d=84686), [Doe v. Landry](https://www.ca5.uscourts.gov/Opinions/pub/17/17-30292-CV1.pdf), [R.S. 14:46.2](https://legis.la.gov/legis/law.aspx?d=320889), [R.S. 15:541.1](https://legis.la.gov/Legis/Law.aspx?d=814465)
+
+## Maine
+
+- **Local permits:** a town can require a bar with a liquor license to hold a permit for music, dancing or entertainment, and the permit must list what's banned. There's no statewide no-touch rule.
+- **Age 18 to work:** Maine's child labor rules bar minors from working anywhere with nude entertainment. Some liquor licenses don't allow anyone under 21 on the premises.
+- **Liquor rules:** licensees must not allow lewd or obscene behavior, disorderly conduct or illegal activity.
+- **Prostitution:** since 2023, selling sex is no longer a crime in Maine. Paying for it is, and profiting from someone else's prostitution is sex trafficking.
+- **Trafficking:** compelling someone into prostitution, including by holding their ID or making them pay off a debt, is aggravated sex trafficking, a Class B crime.
+- **For dancers:** the [new dancer training for Maine](dancer-training-maine.md#module-5-maine-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [28-A M.R.S. 1054](https://legislature.maine.gov/statutes/28-a/title28-Asec1054.html), [26 M.R.S. 772](https://legislature.maine.gov/statutes/26/title26sec772.html), [BABLO licensee guide](https://www.maine.gov/dafs/bablo/sites/maine.gov.dafs.bablo/files/inline-files/Licensee-Liquor-Law-Guide-Spring-2025.pdf), [17-A M.R.S. chapter 35](https://legislature.maine.gov/statutes/17-a/title17-Ach35.pdf)
 
 ## Maryland
 
@@ -305,6 +350,17 @@ Sources: [Miss. Admin. Code Title 35, Part II, 2.07](https://www.sos.ms.gov/admi
 
 Sources: [RSMo 573.531](https://revisor.mo.gov/main/OneSection.aspx?section=573.531), [RSMo 573.010](https://revisor.mo.gov/main/OneSection.aspx?section=573.010), [Missouri ATC circular](https://atc.dps.mo.gov/IndustryCircular/sexually-oriented-businesses.pdf), [11 CSR 70-2](https://www.sos.mo.gov/cmsimages/adrules/csr/current/11csr/11c70-2.pdf), [RSMo 567.020](https://revisor.mo.gov/main/OneSection.aspx?section=567.020), [RSMo 595.120](https://revisor.mo.gov/main/OneSection.aspx?section=595.120)
 
+## Montana
+
+- **No statewide club law found:** no statewide touching, distance, costume or hours rules for clubs, and no state liquor rule aimed at dancers. Local and club rules apply.
+- **Age:** nobody under 18 may be hired to serve alcohol, and nobody under 21 may drink.
+- **Prostitution:** covers intercourse, or direct sexual contact not through clothing, for pay. The seller can be convicted only for intercourse. A customer faces up to 5 years for a first offense.
+- **Trafficking:** includes causing someone to become or stay a prostitute, 2 to 20 years. With fraud, coercion or deception, 5 to 40 years. Taking someone's ID counts as coercion.
+- **Taxes:** 4.7 percent on the first $47,500 of taxable income for a single filer in 2026, and 5.65 percent above that.
+- **For dancers:** the [new dancer training for Montana](dancer-training-montana.md#module-5-montana-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [MCA 45-5-601](https://mca.legmt.gov/bills/mca/title_0450/chapter_0050/part_0060/section_0010/0450-0050-0060-0010.html), [MCA 45-5-702](https://mca.legmt.gov/bills/mca/title_0450/chapter_0050/part_0070/section_0020/0450-0050-0070-0020.html), [MCA 45-5-706](https://mca.legmt.gov/bills/mca/title_0450/chapter_0050/part_0070/section_0060/0450-0050-0070-0060.html), [MCA 39-2-306](https://mca.legmt.gov/bills/mca/title_0390/chapter_0020/part_0030/section_0060/0390-0020-0030-0060.html), [Montana Department of Revenue](https://revenue.mt.gov/news/recent-news/HB-337)
+
 ## Nebraska
 
 - **Liquor license rules:** no one under 19 may provide sexually explicit entertainment at a licensed bar. Kissing or touching of the breast, buttock or genital areas between staff and customers counts as a disturbance the bar must stop.
@@ -327,6 +383,18 @@ Sources: [Nebraska LCC rules](https://lcc.nebraska.gov/sites/default/files/Rules
 - **For dancers:** the [new dancer training for Nevada](dancer-training-nevada.md#module-5-nevada-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [NRS chapter 201](https://www.leg.state.nv.us/NRS/NRS-201.html), [NRS 244.345](https://www.leg.state.nv.us/NRS/NRS-244.html#NRS244Sec345), [NRS 609.210](https://www.leg.state.nv.us/NRS/NRS-609.html#NRS609Sec210), [NRS 202.020](https://www.leg.state.nv.us/NRS/NRS-202.html#NRS202Sec020), [Nevada Department of Taxation](https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada)
+
+## New Hampshire
+
+- **Town approval:** a bar with a liquor license may offer dancing only in clearly defined areas, with written approval from its town or city. There's no statewide no-touch rule.
+- **Age 18:** no one under 18 may perform as a dancer, paid or unpaid, at any business with a liquor license.
+- **Prostitution:** sexual contact for payment is a class B misdemeanor. A customer who pays faces a class A misdemeanor and a $500 fine the court can't reduce.
+- **Reporting is protected:** reporting a crime to law enforcement is a defense to a prostitution charge.
+- **Trafficking:** forcing someone into a commercial sex act or sexually explicit performance is a class A felony. With anyone under 18, no force is needed.
+- **No wage tax:** New Hampshire doesn't tax wages. Its tax on interest and dividends is repealed starting with 2025.
+- **For dancers:** the [new dancer training for New Hampshire](dancer-training-new-hampshire.md#module-5-new-hampshire-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [RSA 179:19](https://gc.nh.gov/rsa/html/XIII/179/179-19.htm), [RSA 645:2](https://gc.nh.gov/rsa/html/LXII/645/645-2.htm), [RSA 633:7](https://gc.nh.gov/rsa/html/LXII/633/633-7.htm), [NH DRA, Interest and Dividends Tax](https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax)
 
 ## New Jersey
 
@@ -372,6 +440,17 @@ Sources: [ABC Law 106](https://www.nysenate.gov/legislation/laws/ABC/106), [ABC 
 - **For dancers:** the [new dancer training for North Carolina](dancer-training-north-carolina.md#module-5-north-carolina-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [G.S. 18B-1005.1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_18B/GS_18B-1005.1.html), [14B NCAC 15B](https://www.abc.nc.gov/legal/subchapter-b-rulespdf/open), [G.S. Chapter 14 Article 26A](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_26A.html), [G.S. Chapter 14 Article 27](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_27.html)
+
+## North Dakota
+
+- **Age:** bars may not let anyone under 21 stay on the premises, with limited exceptions. A bar may hire an 18 to 20 year old as an entertainer only under the direct supervision of someone 21 or older.
+- **Local rules:** the city or county that licenses a bar can regulate dancing and entertainment there. There's no statewide no-touch rule.
+- **Obscene performances:** at a bar with a liquor license, both the owner who allows one and the performers commit a class C felony.
+- **Prostitution:** agreeing to sexual activity for money, including touching intimate parts over clothing, is a class B misdemeanor. Trafficking victims have a defense.
+- **Trafficking:** coercing an adult into commercial sexual activity, including a sexually explicit performance, is a class A felony.
+- **For dancers:** the [new dancer training for North Dakota](dancer-training-north-dakota.md#module-5-north-dakota-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [N.D.C.C. chapter 5-02](https://ndlegis.gov/cencode/t05c02.pdf), [N.D.C.C. chapter 12.1-27.1](https://ndlegis.gov/cencode/t12-1c27-1.pdf), [N.D.C.C. chapter 12.1-29](https://ndlegis.gov/cencode/t12-1c29.pdf), [N.D.C.C. chapter 12.1-41](https://ndlegis.gov/cencode/t12-1c41.pdf)
 
 ## Oklahoma
 
@@ -429,6 +508,18 @@ Sources: [R.I. Gen. Laws 28-3-9.1](https://webserver.rilegislature.gov/Statutes/
 
 Sources: [S.C. Code 61-4-580](https://www.scstatehouse.gov/code/t61c004.php), [S.C. Code Title 16 Chapter 15](https://www.scstatehouse.gov/code/t16c015.php), [South Carolina Attorney General](https://www.scag.gov/human-trafficking/awareness-prevention-education)
 
+## South Dakota
+
+- **Adult cabaret hours:** closed from 2 a.m. to 8 a.m. Monday through Saturday, and from 2 a.m. to noon on Sunday.
+- **Location:** adult businesses opened after June 30, 2008 must be at least a quarter mile from schools, playgrounds, places of worship and homes. Cities and counties may add their own rules.
+- **Bars:** no one under 21 may loiter, drink or serve at a licensed bar, except that people 18 and older may serve under set conditions.
+- **Prostitution:** sexual activity for a fee, including touching the genitals or breasts through clothing, is a class 1 misdemeanor. Trafficking victims have a defense.
+- **Trafficking:** commercial sex by force, fraud or coercion, or with anyone under 18, is a class 2 felony with at least 15 years.
+- **Taxes:** no state income tax.
+- **For dancers:** the [new dancer training for South Dakota](dancer-training-south-dakota.md#module-5-south-dakota-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [SDCL chapter 11-12](https://sdlegislature.gov/api/Statutes/11-12.html?all=true), [SDCL chapter 22-23](https://sdlegislature.gov/api/Statutes/22-23.html?all=true), [SDCL chapter 22-49](https://sdlegislature.gov/api/Statutes/22-49.html?all=true), [SDCL 35-4-79](https://sdlegislature.gov/api/Statutes/35-4-79.html?all=true), [South Dakota Department of Revenue](https://dor.sd.gov/businesses/taxes/alcohol/alcohol-laws-regulations/)
+
 ## Tennessee
 
 - **No state income tax:** Tennessee has no state income tax on earned income.
@@ -451,6 +542,17 @@ Sources: [Blount Pride, Inc. v. Desmond](https://www.tn.gov/content/dam/tn/attor
 - **For dancers:** the [new dancer training for Utah](dancer-training-utah.md#module-5-utah-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [Utah Code 32B-1-505](https://le.utah.gov/xcode/Title32B/Chapter1/C32B-1-S505_2017050920170509.html), [Utah Code 32B-1-102](https://le.utah.gov/xcode/Title32B/Chapter1/C32B-1-S102_2026050620260506.pdf), [Salt Lake City Code chapter 5.61](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-47289), [Utah Code Title 76, Chapter 5d](https://le.utah.gov/xcode/Title76/Chapter5D/C76-5d_2025050720250507.pdf), [Utah Code 76-5-308.1](https://le.utah.gov/xcode/Title76/Chapter5/C76-5-S308.1_2026050620260506.xml)
+
+## Vermont
+
+- **No statewide club rules:** we found no statewide no-touch, distance or hours rule for adult clubs. Cities and towns can add their own.
+- **Age:** showing a minor under 18 a show with nudity that is harmful to minors, or admitting them, is a crime. In liquor law, a minor is anyone under 21.
+- **Liquor licenses:** regulators can suspend or revoke a license for breaking the liquor law or the Board's rules, and fine up to $7,500 per violation.
+- **Prostitution:** engaging in or soliciting prostitution is a crime. Reporting a crime connected to prostitution or trafficking in good faith protects you from prosecution based on that report.
+- **Trafficking:** getting an adult into commercial sex, including a sexually explicit performance, through force, fraud or coercion can bring life in prison.
+- **For dancers:** the [new dancer training for Vermont](dancer-training-vermont.md#module-5-vermont-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [13 V.S.A. 2632](https://legislature.vermont.gov/statutes/section/13/059/02632), [13 V.S.A. 2638](https://legislature.vermont.gov/statutes/section/13/059/02638), [13 V.S.A. 2652](https://legislature.vermont.gov/statutes/section/13/060/02652), [13 V.S.A. chapter 63](https://legislature.vermont.gov/statutes/fullchapter/13/063), [7 V.S.A. chapter 9](https://legislature.vermont.gov/statutes/fullchapter/07/009)
 
 ## Virginia
 
@@ -494,8 +596,19 @@ Sources: [W. Va. Code 60-7-12](https://code.wvlegislature.gov/60-7-12/), [W. Va.
 
 Sources: [Wis. Stat. 125.10](https://docs.legis.wisconsin.gov/document/statutes/125.10), [Wisconsin DOR on underage persons](https://www.revenue.wi.gov/Pages/FAQS/ise-atundrg.aspx), [Wis. Stat. 940.302](https://docs.legis.wisconsin.gov/document/statutes/940.302), [Milwaukee Code ch. 108](https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH108.pdf)
 
+## Wyoming
+
+- **No statewide club law:** state alcohol law leaves it to the city or county licensing authority to define adult entertainment, so local rules govern clubs.
+- **Prostitution:** since March 2025, sexual contact for money, not just sex, is prostitution, a misdemeanor with up to 6 months in jail. Paying for it carries the same penalty.
+- **Trafficking:** using coercion, deception or fraud to make an adult do commercial sexual services is a felony. Taking someone's ID counts as coercion.
+- **Victims:** trafficking victims aren't criminally liable for sex acts committed as a direct result of being trafficked.
+- **Taxes:** no state income tax.
+- **For dancers:** the [new dancer training for Wyoming](dancer-training-wyoming.md#module-5-wyoming-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Wyoming 2025 Enrolled Act 69](https://www.wyoleg.gov/2025/Enroll/HB0062.pdf), [Wyoming 2013 Enrolled Act 78](https://wyoleg.gov/2013/Bills/HB0133.pdf), [Wyoming Statutes Title 12](https://wyoleg.gov/statutes/compress/title12.pdf), [Wyoming Statutes Title 6](https://wyoleg.gov/statutes/compress/title06.pdf)
+
 <!-- End of generated state sections. -->
 
-## Other states
+## More research
 
-For any state not listed here, see [research/national.md](../research/national.md) and the [new dancer training](dancer-training.md), which has a law module for each state it covers.
+Every state and DC has a section above. For the national picture, see [research/national.md](../research/national.md). The [new dancer training](dancer-training.md) has a full law module for each state, with quiz questions and a first-week checklist.
