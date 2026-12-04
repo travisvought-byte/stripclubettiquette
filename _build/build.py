@@ -74,6 +74,7 @@ MD_PAGES = OrderedDict([
     ("guides/etiquette.md", ("etiquette.html", "Etiquette", "person")),
     ("guides/for-dancers.md", ("dancers.html", "For dancers", "heart")),
     ("guides/dancer-safety.md", ("dancer-safety.html", "Looking out for each other", "person")),
+    ("guides/baby-stripper.md", ("baby-stripper.html", "Baby stripper: start here", "bulb")),
     ("guides/dancer-training.md", ("dancer-training.html", "New dancer training", "checkbox")),
     *[(f"guides/dancer-training-{slug}.md", (f"dancer-training-{slug}.html", f"{name} dancer training", "checkbox"))
       for _code, name, slug in TRAINING_STATES],
@@ -177,6 +178,7 @@ ROLES = OrderedDict([
         "title": "Dancing or working in a club",
         "desc": "For dancers and club staff: contractor or employee, tips, house fees and fines, wage complaints, harassment, and getting out of a controlling situation.",
         "lead": "Your pay, your tips, your safety and your rights, with free places to get help. Nothing on this site asks for your name.",
+        "feature": ("baby-stripper.html", "Baby stripper: start here", "First night, or 18 to 20 and brand new? Start with three things to know, in about two minutes."),
         "groups": [
             ("Get help now", [
                 ("dancers.html#get-help-now", "phone", "Free help lines", "Wages, harassment and trafficking, with no cost to call"),
@@ -184,6 +186,7 @@ ROLES = OrderedDict([
                 ("dancers.html#your-rights-at-a-glance", "scale", "Your rights at a glance", "Tips, fees, safety and speaking up, in short"),
             ]),
             ("New to dancing", [
+                ("baby-stripper.html", "bulb", "Baby stripper: start here", "First night, or 18 to 20? Three things to know"),
                 ("dancer-training.html", "checkbox", "New dancer training", "Pick your state: money, customers, boundaries and the law, in seven short modules"),
                 ("dancer-training-ohio.html#ask-your-club-before-your-first-shift", "list", "Ask your club first", "Fees, splits and rules to get in writing"),
             ]),
@@ -1829,6 +1832,9 @@ def role_page(out_name, r):
 <p>If someone is in danger, call <a href="tel:911">911</a>. To report trafficking, call the National Human Trafficking Hotline at <a href="tel:+18883737888">1-888-373-7888</a> or text <a href="sms:233733">233733</a>.</p>
 <p><a href="{href}">{e(text)}</a></p></div>
 </section>""")
+    if r.get("feature"):
+        fhref, flabel, ftext = r["feature"]
+        parts.insert(0, f'<p class="tip">{icon("info")}<strong><a href="{fhref}">{e(flabel)}</a></strong> {e(ftext)}</p>')
     src, w, h, alt = r["art"]
     art = f'<img class="role-art" src="{src}" alt="{e(alt)}" width="{w}" height="{h}">'
     body = (f'<div class="role-head"><div><h1>{e(r["title"])}</h1>\n<p class="lead">{e(r["lead"])}</p></div>{art}</div>\n'
@@ -1978,6 +1984,9 @@ def main():
         is_training = out_name.startswith("dancer-training-")
         if is_training:
             body = training_page(body)
+        else:
+            body = (body.replace('<p class="key">', f'<p class="key">{icon("bulb")}')
+                    .replace('<p class="tip">', f'<p class="tip">{icon("info")}'))
         write(out_name, page(out_name, title, desc, body, wide=is_training))
         pages.append(out_name)
 

@@ -2,6 +2,8 @@
 
 A free training for dancers starting out: how the money works, what customers are really paying for, how to hold your boundaries, and what your state's law says. Pick your state.
 
+<p class="tip">First night, or 18 to 20 and brand new? Start with <a href="baby-stripper.md">Baby stripper: start here</a>: three things to know, in about two minutes.</p>
+
 <ul class="statelist">
 <li><a href="dancer-training-arizona.md">Arizona</a></li>
 <li><a href="dancer-training-california.md">California</a></li>

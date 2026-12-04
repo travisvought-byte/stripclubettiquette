@@ -402,6 +402,25 @@ svg("think", 480, 210, [
     label(336, 61, "What would you do?", "tb"),
 ])
 
+# 12. Baby stripper: start here. A new dancer with a name tag and a bag, and the three things.
+steps = []
+for i, text in enumerate(["Bring what you need", "Relax, and have your person", "Know what's going on"]):
+    y = 26 + i * 68
+    steps.append(f'<rect class="k fp" x="232" y="{y}" width="388" height="54" rx="12"/>'
+                 f'<circle class="k fv" cx="262" cy="{y+27}" r="17"/>'
+                 + label(262, y + 33, str(i + 1), "tb")
+                 + f'<text class="t" x="292" y="{y+32}">{text}</text>')
+svg("start-here", 640, 240, [
+    person(100, 222, "dancer", left=(-26, -30), right=(36, 22), mood="grin", do="curls"),
+    '<rect class="k thin fw" x="84" y="138" width="34" height="18" rx="3"/>',
+    '<text class="mt" x="101" y="152" text-anchor="middle">NEW</text>',
+    '<path class="k" d="M146 150c0 -16 26 -16 26 0"/>',
+    '<rect class="k fm" x="132" y="150" width="54" height="40" rx="6"/>',
+    '<path class="k thin" d="M140 166h38"/>',
+    star(52, 70, 7, "fs"), star(180, 52, 6, "fd"),
+    *steps,
+])
+
 # Main pages: the home page and the start pages for visitors and the curious.
 svg("welcome", 560, 240, [
     person(110, 205, "customer", left=(-22, 30), right=(26, -34), mood="grin"),

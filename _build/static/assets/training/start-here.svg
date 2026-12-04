@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240"><style>
+.k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:2}
+.d{fill:none;stroke:#4b2fb4;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#0b6b5c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#b4460b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fk{fill:#1c1a24}.fd{fill:#4b2fb4}.fc{fill:#0b6b5c}.fs{fill:#b4460b}
+.fp{fill:#f5f3fb}.fm{fill:#d8f0dd}.fw{fill:#fff1d6}.fr{fill:#fde4e4}.fv{fill:#ece6ff}
+.m{fill:#d8f0dd;stroke:#1d6b33;stroke-width:2.5}
+.mt{font:700 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1d6b33}
+.t{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ts{font:500 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#4a4658}
+.tb{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ok{fill:none;stroke:#0f5132;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:none;stroke:#b3261e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke-dasharray:7 7}
+@media (prefers-color-scheme:dark){
+.k{stroke:#ecebf3}.d{stroke:#b9a8ff}.c{stroke:#7fd6c4}.s{stroke:#fdba74}
+.fk{fill:#ecebf3}.fd{fill:#b9a8ff}.fc{fill:#7fd6c4}.fs{fill:#fdba74}
+.fp{fill:#1f1c2b}.fm{fill:#12321f}.fw{fill:#3d2a05}.fr{fill:#431514}.fv{fill:#2b2350}
+.m{fill:#12321f;stroke:#9be3b5}.mt{fill:#9be3b5}
+.t,.tb{fill:#ecebf3}.ts{fill:#c3c0d1}
+.ok{stroke:#9be3b5}.no{stroke:#ffb4ae}
+}
+</style><circle class="fd" cx="86.4" cy="116.3" r="6.5"/><circle class="fp" cx="86.4" cy="116.3" r="2"/><circle class="fd" cx="85.0" cy="110.5" r="6.5"/><circle class="fp" cx="85.0" cy="110.5" r="2"/><circle class="fd" cx="86.0" cy="104.6" r="6.5"/><circle class="fp" cx="86.0" cy="104.6" r="2"/><circle class="fd" cx="89.2" cy="99.6" r="6.5"/><circle class="fp" cx="89.2" cy="99.6" r="2"/><circle class="fd" cx="94.1" cy="96.2" r="6.5"/><circle class="fp" cx="94.1" cy="96.2" r="2"/><circle class="fd" cx="100.0" cy="95.0" r="6.5"/><circle class="fp" cx="100.0" cy="95.0" r="2"/><circle class="fd" cx="105.9" cy="96.2" r="6.5"/><circle class="fp" cx="105.9" cy="96.2" r="2"/><circle class="fd" cx="110.8" cy="99.6" r="6.5"/><circle class="fp" cx="110.8" cy="99.6" r="2"/><circle class="fd" cx="114.0" cy="104.6" r="6.5"/><circle class="fp" cx="114.0" cy="104.6" r="2"/><circle class="fd" cx="115.0" cy="110.5" r="6.5"/><circle class="fp" cx="115.0" cy="110.5" r="2"/><circle class="fd" cx="113.6" cy="116.3" r="6.5"/><circle class="fp" cx="113.6" cy="116.3" r="2"/><circle class="k fp" cx="100" cy="110" r="14"/><path class="fd" d="M87.4 104A14 14 0 0 1 112.6 104z"/><circle class="fk" cx="95" cy="107" r="2"/><circle class="fk" cx="105" cy="107" r="2"/><path class="k thin" d="M93 113q7 9 14 0z"/><path class="d" d="M100 124L100 172"/><path class="d" d="M100 172l-14 50M100 172l14 50"/><path class="d" d="M100.0 134l-26 -30M100.0 134l36 22"/><rect class="k thin fw" x="84" y="138" width="34" height="18" rx="3"/><text class="mt" x="101" y="152" text-anchor="middle">NEW</text><path class="k" d="M146 150c0 -16 26 -16 26 0"/><rect class="k fm" x="132" y="150" width="54" height="40" rx="6"/><path class="k thin" d="M140 166h38"/><polygon class="fs" points="52.0,63.0 53.9,67.5 58.7,67.8 55.0,71.0 56.1,75.7 52.0,73.2 47.9,75.7 49.0,71.0 45.3,67.8 50.1,67.5"/><polygon class="fd" points="180.0,46.0 181.6,49.8 185.7,50.1 182.6,52.8 183.5,56.9 180.0,54.7 176.5,56.9 177.4,52.8 174.3,50.1 178.4,49.8"/><rect class="k fp" x="232" y="26" width="388" height="54" rx="12"/><circle class="k fv" cx="262" cy="53" r="17"/><text class="tb" x="262" y="59" text-anchor="middle">1</text><text class="t" x="292" y="58">Bring what you need</text><rect class="k fp" x="232" y="94" width="388" height="54" rx="12"/><circle class="k fv" cx="262" cy="121" r="17"/><text class="tb" x="262" y="127" text-anchor="middle">2</text><text class="t" x="292" y="126">Relax, and have your person</text><rect class="k fp" x="232" y="162" width="388" height="54" rx="12"/><circle class="k fv" cx="262" cy="189" r="17"/><text class="tb" x="262" y="195" text-anchor="middle">3</text><text class="t" x="292" y="194">Know what's going on</text></svg>
