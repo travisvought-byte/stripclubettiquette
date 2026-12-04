@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280"><style>
+.k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:2}
+.d{fill:none;stroke:#4b2fb4;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#0b6b5c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#b4460b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fk{fill:#1c1a24}.fd{fill:#4b2fb4}.fc{fill:#0b6b5c}.fs{fill:#b4460b}
+.fp{fill:#f5f3fb}.fm{fill:#d8f0dd}.fw{fill:#fff1d6}.fr{fill:#fde4e4}.fv{fill:#ece6ff}
+.m{fill:#d8f0dd;stroke:#1d6b33;stroke-width:2.5}
+.mt{font:700 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1d6b33}
+.t{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ts{font:500 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#4a4658}
+.tb{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ok{fill:none;stroke:#0f5132;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:none;stroke:#b3261e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke-dasharray:7 7}
+@media (prefers-color-scheme:dark){
+.k{stroke:#ecebf3}.d{stroke:#b9a8ff}.c{stroke:#7fd6c4}.s{stroke:#fdba74}
+.fk{fill:#ecebf3}.fd{fill:#b9a8ff}.fc{fill:#7fd6c4}.fs{fill:#fdba74}
+.fp{fill:#1f1c2b}.fm{fill:#12321f}.fw{fill:#3d2a05}.fr{fill:#431514}.fv{fill:#2b2350}
+.m{fill:#12321f;stroke:#9be3b5}.mt{fill:#9be3b5}
+.t,.tb{fill:#ecebf3}.ts{fill:#c3c0d1}
+.ok{stroke:#9be3b5}.no{stroke:#ffb4ae}
+}
+</style><circle class="k" cx="80" cy="150" r="14"/><path class="fc" d="M66 146a14 14 0 0 1 28 0z"/><path class="c" d="M92 145h12"/><circle class="fk" cx="75" cy="147" r="2"/><circle class="fk" cx="85" cy="147" r="2"/><path class="k thin" d="M74 154q6 6 12 0"/><path class="c" d="M80 164L80 212"/><path class="c" d="M80 212l-14 50M80 212l14 50"/><path class="c" d="M80.0 174l-22 30M80.0 174l22 30"/><circle class="k thin fp" cx="118" cy="128" r="5"/><circle class="k thin fp" cx="138" cy="106" r="8"/><rect class="k fp" x="160" y="14" width="470" height="236" rx="28"/><path class="k fw" d="M226 70q24 -22 48 0q-24 22 -48 0z"/><circle class="fd" cx="250" cy="70" r="7"/><text class="ts" x="250" y="118" text-anchor="middle">Your attention</text><path class="fd" d="M395 78.6c-14 -10 -14 -22 -6 -24c4 -1 6 2 6 4c0 -2 2 -5 6 -4c8 2 8 14 -6 24z" transform="translate(0 0)"/><text class="ts" x="395" y="118" text-anchor="middle">Comfort</text><rect class="k thin fp" x="514" y="52" width="30" height="22" rx="6"/><rect class="k thin fv" x="534" y="66" width="30" height="22" rx="6"/><text class="ts" x="540" y="118" text-anchor="middle">Someone to relate to</text><path class="k fw" d="M308 194l14 -38l14 38z"/><circle class="fd" cx="322" cy="154" r="4"/><polygon class="fs" points="296.0,162.0 297.6,165.8 301.7,166.1 298.6,168.8 299.5,172.9 296.0,170.7 292.5,172.9 293.4,168.8 290.3,166.1 294.4,165.8"/><polygon class="fd" points="348.0,161.0 349.3,164.2 352.8,164.5 350.1,166.7 350.9,170.0 348.0,168.2 345.1,170.0 345.9,166.7 343.2,164.5 346.7,164.2"/><text class="ts" x="322" y="220" text-anchor="middle">Fun</text><circle class="k thin dash" cx="468" cy="172" r="24"/><polygon class="fd" points="468.0,159.0 471.4,167.3 480.4,168.0 473.6,173.8 475.6,182.5 468.0,177.8 460.4,182.5 462.4,173.8 455.6,168.0 464.6,167.3"/><text class="ts" x="468" y="220" text-anchor="middle">A fantasy, with limits</text></svg>

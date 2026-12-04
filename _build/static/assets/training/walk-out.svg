@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250"><style>
+.k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:2}
+.d{fill:none;stroke:#4b2fb4;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#0b6b5c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#b4460b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fk{fill:#1c1a24}.fd{fill:#4b2fb4}.fc{fill:#0b6b5c}.fs{fill:#b4460b}
+.fp{fill:#f5f3fb}.fm{fill:#d8f0dd}.fw{fill:#fff1d6}.fr{fill:#fde4e4}.fv{fill:#ece6ff}
+.m{fill:#d8f0dd;stroke:#1d6b33;stroke-width:2.5}
+.mt{font:700 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1d6b33}
+.t{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ts{font:500 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#4a4658}
+.tb{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ok{fill:none;stroke:#0f5132;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:none;stroke:#b3261e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke-dasharray:7 7}
+@media (prefers-color-scheme:dark){
+.k{stroke:#ecebf3}.d{stroke:#b9a8ff}.c{stroke:#7fd6c4}.s{stroke:#fdba74}
+.fk{fill:#ecebf3}.fd{fill:#b9a8ff}.fc{fill:#7fd6c4}.fs{fill:#fdba74}
+.fp{fill:#1f1c2b}.fm{fill:#12321f}.fw{fill:#3d2a05}.fr{fill:#431514}.fv{fill:#2b2350}
+.m{fill:#12321f;stroke:#9be3b5}.mt{fill:#9be3b5}
+.t,.tb{fill:#ecebf3}.ts{fill:#c3c0d1}
+.ok{stroke:#9be3b5}.no{stroke:#ffb4ae}
+}
+</style><path class="k fw" d="M560 30a18 18 0 1 0 14 30a14 14 0 1 1 -14 -30z"/><polygon class="fk" points="480.0,28.0 481.6,31.8 485.7,32.1 482.6,34.8 483.5,38.9 480.0,36.7 476.5,38.9 477.4,34.8 474.3,32.1 478.4,31.8"/><polygon class="fk" points="420.0,52.0 421.1,54.5 423.8,54.8 421.7,56.6 422.4,59.2 420.0,57.8 417.6,59.2 418.3,56.6 416.2,54.8 418.9,54.5"/><path class="k" d="M40 230v-170q0 -12 14 -12h18"/><path class="k fw" d="M66 44h26l-6 12h-14z"/><path class="k thin dash" d="M80 60l-30 150"/><circle class="k" cx="170" cy="118" r="14"/><path class="fs" d="M156 114a14 14 0 0 1 28 0z"/><circle class="fk" cx="165" cy="115" r="2"/><circle class="fk" cx="175" cy="115" r="2"/><path class="k thin" d="M164 122q6 6 12 0"/><path class="s" d="M170 132L170 180"/><path class="s" d="M170 180l-14 50M170 180l14 50"/><path class="s" d="M170.0 142l-22 30M170.0 142l34 -4"/><path class="s" d="M204 138h12"/><path class="k thin dash" d="M216 132l60 -16M216 144l60 12"/><circle class="fd" cx="311" cy="107" r="7"/><path class="d" d="M314 112q12 10 6 30"/><circle class="k" cx="300" cy="118" r="14"/><circle class="fk" cx="295" cy="115" r="2"/><circle class="fk" cx="305" cy="115" r="2"/><path class="k thin" d="M294 122q6 6 12 0"/><path class="d" d="M300 132L300 180"/><path class="d" d="M300 180l-14 50M300 180l14 50"/><path class="d" d="M300.0 142l-20 30M300.0 142l28 24"/><circle class="fd" cx="391" cy="107" r="7"/><path class="d" d="M394 112q12 10 6 30"/><circle class="k" cx="380" cy="118" r="14"/><circle class="fk" cx="375" cy="115" r="2"/><circle class="fk" cx="385" cy="115" r="2"/><path class="k thin" d="M373 121q7 9 14 0z"/><path class="d" d="M380 132L380 180"/><path class="d" d="M380 180l-14 50M380 180l14 50"/><path class="d" d="M380.0 142l-28 24M380.0 142l22 30"/><path class="k fv" d="M470 220v-28q0 -10 10 -14l24 -14q8 -4 18 -4h42q10 0 16 8l18 22q10 2 10 14v16z"/><circle class="k fp" cx="500" cy="222" r="12"/><circle class="k fp" cx="580" cy="222" r="12"/><text class="ts" x="240" y="248" text-anchor="middle">Security walks you out</text><text class="ts" x="530" y="248" text-anchor="middle">Your car</text></svg>

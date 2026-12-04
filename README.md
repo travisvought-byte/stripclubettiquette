@@ -22,7 +22,7 @@ A national directory of U.S. strip clubs, a public-records method for judging ho
 | [guides/etiquette.md](guides/etiquette.md) | Customer etiquette: before you go, tipping, private dances, VIP rooms, what not to do |
 | [guides/for-dancers.md](guides/for-dancers.md) | For dancers: rights at a glance, contractor or employee, tips, fees, filing a wage claim, taxes, workplace safety and health care, harassment, organizing, getting out |
 | [guides/dancer-safety.md](guides/dancer-safety.md) | Peer safety for dancers: buddy systems, customers to watch, getting home, privacy, helping a coworker who seems controlled |
-| [guides/dancer-training-ohio.md](guides/dancer-training-ohio.md) | New dancer training for Ohio: the business, how the money works, what customers are buying, boundaries, Ohio law, safety, working with staff, scenarios, a quiz and a first-week checklist |
+| [guides/dancer-training.md](guides/dancer-training.md) | New dancer training, one version per state: the business, how the money works, what customers are buying, boundaries, the state's law, safety, working with staff, scenarios, a quiz and a first-week checklist. Built from [training/](training/README.md); edit there, not in guides/ |
 | [guides/how-strip-clubs-work.md](guides/how-strip-clubs-work.md) | The business model: who earns what, fees, the contractor vs. employee fight, regulation |
 | [guides/for-club-operators.md](guides/for-club-operators.md) | Playbook for owners and managers: cut legal risk, protect dancers, earn a better rating |
 | [guides/model-policies.md](guides/model-policies.md) | Model policies and procedures clubs can adopt: roles and duties, security, bans, incident reports, ID checks, anti-trafficking, fees and tips, training (a template, not legal advice) |

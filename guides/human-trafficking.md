@@ -112,7 +112,7 @@ You can report to the National Human Trafficking Hotline without giving your nam
 
 ## What clubs should do
 
-The short list: check every entertainer's ID in person, pay dancers directly, train all staff every year, post the hotlines in dressing rooms and restrooms, keep private areas visible, enforce zero tolerance for "extras," and never retaliate against anyone who reports. The full playbook is in [for-club-operators.md](for-club-operators.md), a policy template clubs can adopt is in [Model policies and procedures](model-policies.md), and the checklist is in the [Club Safety Standard](../standards/club-safety-standard.md). For new dancers in Ohio, the [new dancer training](dancer-training-ohio.md#module-6-staying-safe) covers the warning signs, outside "managers" and Ohio law.
+The short list: check every entertainer's ID in person, pay dancers directly, train all staff every year, post the hotlines in dressing rooms and restrooms, keep private areas visible, enforce zero tolerance for "extras," and never retaliate against anyone who reports. The full playbook is in [for-club-operators.md](for-club-operators.md), a policy template clubs can adopt is in [Model policies and procedures](model-policies.md), and the checklist is in the [Club Safety Standard](../standards/club-safety-standard.md). For new dancers, the [new dancer training](dancer-training.md) for each state covers the warning signs, outside "managers" and the state's law.
 
 ## Advocacy: what helps
 

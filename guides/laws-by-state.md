@@ -65,6 +65,9 @@ Sources: [ACLU of Southern California](https://www.aclusocal.org/en/node/3751), 
 
 Lawmakers in Texas, Florida and Louisiana said raising the minimum age protects young women from trafficking and exploitation. Dancers and clubs who sued argued these laws restrict lawful work and expression, and Florida's challengers argued the state hadn't shown a link between adult clubs and trafficking. Federal appeals courts have so far upheld the laws. Sources: [CBS Miami](https://www.cbsnews.com/miami/news/florida-stripper-law-challenge-put-on-hold), [Courthouse News](https://www.courthousenews.com/sex-shops-ask-fifth-circuit-to-strip-texas-age-limit-on-workers/)
 
-## Not yet researched
+<!-- State sections below are generated from training/states. Edit them there. -->
+<!-- End of generated state sections. -->
 
-All other states. See [research/national.md](../research/national.md).
+## Other states
+
+For any state not listed here, see [research/national.md](../research/national.md) and the [new dancer training](dancer-training.md), which has a law module for each state it covers.

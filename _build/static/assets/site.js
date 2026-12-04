@@ -142,4 +142,182 @@
       });
     }
   }
+  // Read aloud. Uses the browser's own voice; nothing plays until the reader
+  // presses Listen. It reads the visible text from where the reader is on the
+  // page and highlights each sentence as it goes.
+  var listen = document.querySelector(".listen");
+  if (listen && "speechSynthesis" in window && window.SpeechSynthesisUtterance) {
+    var synth = window.speechSynthesis;
+    var playBtn = listen.querySelector("[data-listen-play]");
+    var stopBtn = listen.querySelector("[data-listen-stop]");
+    var rateSel = listen.querySelector("[data-listen-rate]");
+    var main = document.getElementById("main");
+    var BLOCKS = "h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,td,th,caption,blockquote";
+    var SKIP = "script,style,svg,nav,button,select,noscript,.listen,.sr,.mark-done,[hidden],[aria-hidden='true']";
+    var canMark = window.CSS && CSS.highlights && window.Highlight;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var list = null, at = 0, run = 0, state = "stopped", marked = null;
+    try { var saved = localStorage.getItem("listen-rate"); if (saved) { rateSel.value = saved; } } catch (err) { /* storage blocked */ }
+
+    var collect = function () {
+      var out = [];
+      var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+      var group = null;
+      var flush = function () {
+        if (!group) { return; }
+        var text = group.text;
+        var re = /[^.!?]+(?:[.!?]+["'”’)]*|$)/g, m;
+        while ((m = re.exec(text))) {
+          if (!m[0]) { re.lastIndex += 1; continue; }
+          var s = m.index + (m[0].length - m[0].replace(/^\s+/, "").length);
+          var t = text.slice(s, m.index + m[0].length).trim();
+          if (!/[A-Za-z0-9]/.test(t)) { continue; }
+          var r = document.createRange();
+          var a = locate(group.map, s), b = locate(group.map, s + t.length);
+          r.setStart(a.node, a.off); r.setEnd(b.node, b.off);
+          out.push({ text: t, range: r, el: group.el });
+        }
+        group = null;
+      };
+      var locate = function (map, pos) {
+        for (var i = map.length - 1; i >= 0; i -= 1) {
+          if (pos >= map[i].start) { return { node: map[i].node, off: Math.min(pos - map[i].start, map[i].node.length) }; }
+        }
+        return { node: map[0].node, off: 0 };
+      };
+      var n;
+      while ((n = walker.nextNode())) {
+        var p = n.parentElement;
+        if (!p || p.closest(SKIP)) { continue; }
+        var d = p.closest("details");
+        if (d && (!d.open || p.closest("summary"))) { continue; }
+        var el = p.closest(BLOCKS) || main;
+        if (group && group.el !== el) { flush(); }
+        if (!group) { group = { el: el, text: "", map: [] }; }
+        group.map.push({ node: n, start: group.text.length });
+        group.text += n.data;
+      }
+      flush();
+      return out;
+    };
+    var unmark = function () {
+      if (canMark) { CSS.highlights.delete("listen"); }
+      if (marked) { marked.classList.remove("reading"); marked = null; }
+    };
+    var mark = function (item) {
+      unmark();
+      if (canMark) { CSS.highlights.set("listen", new Highlight(item.range)); }
+      else { marked = item.el; marked.classList.add("reading"); }
+      var box = item.range.getBoundingClientRect();
+      if (box.top < 0 || box.bottom > window.innerHeight) {
+        item.el.scrollIntoView({ block: "center", behavior: reduce ? "auto" : "smooth" });
+      }
+    };
+    var voice = function () {
+      var voices = synth.getVoices().filter(function (v) { return /^en(-|_|$)/i.test(v.lang); });
+      var pick = ["Natural", "Samantha", "Google US English", "Aria", "Jenny"];
+      for (var i = 0; i < pick.length; i += 1) {
+        for (var j = 0; j < voices.length; j += 1) { if (voices[j].name.indexOf(pick[i]) !== -1) { return voices[j]; } }
+      }
+      return voices[0] || null;
+    };
+    var setButton = function (playing) {
+      playBtn.classList.toggle("playing", playing);
+      playBtn.querySelector("span").textContent = playing ? "Pause" : (state === "paused" ? "Resume" : "Listen");
+      playBtn.querySelector("use").setAttribute("href", "assets/icons.svg#" + (playing ? "pause" : "speaker"));
+      stopBtn.hidden = state === "stopped";
+    };
+    var speak = function () {
+      if (at >= list.length) { stop(); return; }
+      var token = run;
+      var item = list[at];
+      var u = new SpeechSynthesisUtterance(item.text);
+      var v = voice();
+      if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = "en-US"; }
+      u.rate = parseFloat(rateSel.value) || 1;
+      u.onstart = function () { if (token === run) { mark(item); } };
+      u.onend = function () { if (token === run && state === "playing") { at += 1; speak(); } };
+      u.onerror = function () { if (token === run && state === "playing") { at += 1; speak(); } };
+      synth.speak(u);
+    };
+    var startAt = function () {
+      for (var i = 0; i < list.length; i += 1) {
+        if (list[i].range.getBoundingClientRect().bottom > 0) { return i; }
+      }
+      return 0;
+    };
+    var stop = function () {
+      run += 1; state = "stopped"; at = 0; list = null;
+      synth.cancel(); unmark(); setButton(false);
+    };
+    playBtn.addEventListener("click", function () {
+      if (state === "playing") {
+        run += 1; state = "paused"; synth.cancel(); setButton(false); return;
+      }
+      if (!list) { list = collect(); at = startAt(); }
+      run += 1; state = "playing"; synth.cancel(); setButton(true); speak();
+    });
+    stopBtn.addEventListener("click", stop);
+    rateSel.addEventListener("change", function () {
+      try { localStorage.setItem("listen-rate", rateSel.value); } catch (err) { /* storage blocked */ }
+      if (state === "playing") { run += 1; synth.cancel(); speak(); }
+    });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && state !== "stopped") { stop(); } });
+    window.addEventListener("pagehide", function () { synth.cancel(); });
+    listen.hidden = false;
+  }
+
+  // Dancer training: show where the reader is in the rail, and let them mark
+  // modules done. Progress stays in this browser only.
+  var rail = document.querySelector(".rail");
+  if (rail) {
+    var links = Array.prototype.slice.call(rail.querySelectorAll("a[href^='#']"));
+    var heads = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+    var current = function () {
+      var idx = 0;
+      heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < window.innerHeight * 0.3) { idx = i; } });
+      links.forEach(function (a, i) {
+        if (i === idx) { a.setAttribute("aria-current", "location"); } else { a.removeAttribute("aria-current"); }
+      });
+    };
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) { return; }
+      ticking = true;
+      window.requestAnimationFrame(function () { current(); ticking = false; });
+    }, { passive: true });
+    current();
+
+    var key = "training-done:" + location.pathname;
+    var done = [];
+    try { done = JSON.parse(localStorage.getItem(key) || "[]"); } catch (err) { done = []; }
+    var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-done]"));
+    var count = rail.querySelector(".rail-count");
+    var paint = function () {
+      buttons.forEach(function (b) {
+        var n = b.getAttribute("data-done");
+        var on = done.indexOf(n) !== -1;
+        b.setAttribute("aria-pressed", String(on));
+        b.querySelector("span").textContent = on ? "Module " + n + " done" : "Mark module " + n + " done";
+        var li = rail.querySelector("[data-module='" + n + "']");
+        if (li) {
+          li.classList.toggle("done", on);
+          li.querySelector(".done-sr").hidden = !on;
+        }
+      });
+      count.textContent = done.length + " of " + buttons.length + " done";
+      count.hidden = false;
+    };
+    buttons.forEach(function (b) {
+      b.parentNode.hidden = false;
+      b.addEventListener("click", function () {
+        var n = b.getAttribute("data-done");
+        var i = done.indexOf(n);
+        if (i === -1) { done.push(n); } else { done.splice(i, 1); }
+        try { localStorage.setItem(key, JSON.stringify(done)); } catch (err) { /* storage blocked */ }
+        paint();
+      });
+    });
+    paint();
+  }
 })();

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240"><style>
+.k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:2}
+.d{fill:none;stroke:#4b2fb4;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#0b6b5c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#b4460b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fk{fill:#1c1a24}.fd{fill:#4b2fb4}.fc{fill:#0b6b5c}.fs{fill:#b4460b}
+.fp{fill:#f5f3fb}.fm{fill:#d8f0dd}.fw{fill:#fff1d6}.fr{fill:#fde4e4}.fv{fill:#ece6ff}
+.m{fill:#d8f0dd;stroke:#1d6b33;stroke-width:2.5}
+.mt{font:700 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1d6b33}
+.t{font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ts{font:500 13px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#4a4658}
+.tb{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:#1c1a24}
+.ok{fill:none;stroke:#0f5132;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.no{fill:none;stroke:#b3261e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke-dasharray:7 7}
+@media (prefers-color-scheme:dark){
+.k{stroke:#ecebf3}.d{stroke:#b9a8ff}.c{stroke:#7fd6c4}.s{stroke:#fdba74}
+.fk{fill:#ecebf3}.fd{fill:#b9a8ff}.fc{fill:#7fd6c4}.fs{fill:#fdba74}
+.fp{fill:#1f1c2b}.fm{fill:#12321f}.fw{fill:#3d2a05}.fr{fill:#431514}.fv{fill:#2b2350}
+.m{fill:#12321f;stroke:#9be3b5}.mt{fill:#9be3b5}
+.t,.tb{fill:#ecebf3}.ts{fill:#c3c0d1}
+.ok{stroke:#9be3b5}.no{stroke:#ffb4ae}
+}
+</style><circle class="fd" cx="181" cy="92" r="7"/><path class="d" d="M184 97q12 10 6 30"/><circle class="k" cx="170" cy="103" r="14"/><circle class="fk" cx="165" cy="100" r="2"/><circle class="fk" cx="175" cy="100" r="2"/><path class="k thin" d="M163 106q7 9 14 0z"/><path class="d" d="M170 117L170 165"/><path class="d" d="M170 165l-14 50M170 165l14 50"/><path class="d" d="M170.0 127l-22 30M170.0 127l30 -26"/><circle class="fd" cx="401" cy="92" r="7"/><path class="d" d="M404 97q12 10 6 30"/><circle class="k" cx="390" cy="103" r="14"/><circle class="fk" cx="385" cy="100" r="2"/><circle class="fk" cx="395" cy="100" r="2"/><path class="k thin" d="M383 106q7 9 14 0z"/><path class="d" d="M390 117L390 165"/><path class="d" d="M390 165l-14 50M390 165l14 50"/><path class="d" d="M390.0 127l-30 -26M390.0 127l22 30"/><path class="k thin fp" d="M44 28h104a8 8 0 0 1 8 8v18a8 8 0 0 1 -8 8h-104a8 8 0 0 1 -8 -8v-18a8 8 0 0 1 8 -8z"/><path class="k thin fp" d="M142 62l6 12l12 -12"/><path class="fp" d="M138 60h12v4h-12z"/><text class="ts" x="96.0" y="50" text-anchor="middle">Start of shift</text><path class="k thin fp" d="M418 28h100a8 8 0 0 1 8 8v18a8 8 0 0 1 -8 8h-100a8 8 0 0 1 -8 -8v-18a8 8 0 0 1 8 -8z"/><path class="k thin fp" d="M424 62l-6 12l12 -12"/><path class="fp" d="M420 60h12v4h-12z"/><text class="ts" x="468.0" y="50" text-anchor="middle">End of shift</text><path class="k thin dash" d="M220 140q60 -40 120 0"/><text class="ts" x="280" y="236" text-anchor="middle">Check in with your buddy</text></svg>

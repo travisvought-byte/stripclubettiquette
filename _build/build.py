@@ -20,6 +20,8 @@ from pathlib import Path
 
 import markdown
 
+import training
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 STATIC = Path(__file__).resolve().parent / "static"
@@ -57,11 +59,18 @@ DANCER_REPORT_MONTHS = 12
 # ---------------------------------------------------------------------------
 # Pages made from Markdown files: source -> (output, short label, icon)
 # ---------------------------------------------------------------------------
+# The new dancer training: one version per state, written into guides/ from
+# training/ (see training/README.md) before the pages are read.
+TRAINING_STATES = training.generate()
+TRAINING = {code: f"dancer-training-{slug}.html" for code, _name, slug in TRAINING_STATES}
+
 MD_PAGES = OrderedDict([
     ("guides/etiquette.md", ("etiquette.html", "Etiquette", "person")),
     ("guides/for-dancers.md", ("dancers.html", "For dancers", "heart")),
     ("guides/dancer-safety.md", ("dancer-safety.html", "Looking out for each other", "person")),
-    ("guides/dancer-training-ohio.md", ("dancer-training-ohio.html", "Ohio dancer training", "checkbox")),
+    ("guides/dancer-training.md", ("dancer-training.html", "New dancer training", "checkbox")),
+    *[(f"guides/dancer-training-{slug}.md", (f"dancer-training-{slug}.html", f"{name} dancer training", "checkbox"))
+      for _code, name, slug in TRAINING_STATES],
     ("guides/human-trafficking.md", ("trafficking.html", "Stop trafficking", "shield")),
     ("guides/why-it-keeps-happening.md", ("why-it-keeps-happening.html", "Why it keeps happening", "alert")),
     ("guides/for-club-operators.md", ("operators.html", "For clubs", "building")),
@@ -167,7 +176,7 @@ ROLES = OrderedDict([
                 ("dancers.html#your-rights-at-a-glance", "scale", "Your rights at a glance", "Tips, fees, safety and speaking up, in short"),
             ]),
             ("New to dancing", [
-                ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "Money, customers, boundaries and Ohio law, in seven short modules"),
+                ("dancer-training.html", "checkbox", "New dancer training", "Pick your state: money, customers, boundaries and the law, in seven short modules"),
                 ("dancer-training-ohio.html#ask-your-club-before-your-first-shift", "list", "Ask your club first", "Fees, splits and rules to get in writing"),
             ]),
             ("Look out for each other", [
@@ -234,7 +243,7 @@ ROLES = OrderedDict([
                 ("about.html#corrections", "file", "Correct or respond", "Fix a listing or answer a record"),
             ]),
             ("Protect your dancers", [
-                ("dancer-training-ohio.html", "checkbox", "Train new dancers", "A free Ohio onboarding training to hand every new hire"),
+                ("dancer-training.html", "checkbox", "Train new dancers", "A free onboarding training for your state to hand every new hire"),
                 ("model-policies.html#roles-and-responsibilities", "person", "Roles and responsibilities", "Safety duties for owners, managers, security, house moms, DJs and bar staff"),
                 ("model-policies.html#3-customer-conduct-warnings-ejection-and-bans", "octagon", "Customer conduct and bans", "Warnings, removal and the ban list"),
                 ("model-policies.html#5-incident-reports-and-records", "file", "Incident reports", "What to write down, and the form"),
@@ -266,7 +275,7 @@ ROLES = OrderedDict([
             ("How it works", [
                 ("how-clubs-work.html", "dollar", "How clubs work", "Who earns what, and where the money goes"),
                 ("how-clubs-work.html#the-contractor-vs-employee-fight", "scale", "The contractor fight", "Why clubs keep ending up in court"),
-                ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "The job from a dancer's side: money, customers, boundaries and the law"),
+                ("dancer-training.html", "checkbox", "New dancer training", "The job from a dancer's side, state by state: money, customers, boundaries and the law"),
                 ("laws.html", "scale", "Laws by state", "What each state allows and requires"),
                 ("laws.html#the-age-21-debate", "person", "The age-21 debate", "Laws raising the minimum age to dance"),
                 ("whats-working.html", "check-circle", "What's working", "What the record shows helps dancers and clubs"),
@@ -758,6 +767,66 @@ def render_md(src_rel):
     return title, html.unescape(desc), body
 
 
+RAIL_EXTRA = {
+    "how-this-training-works": ("Start here", "info"),
+    "scenarios-what-would-you-do": ("Scenarios", "question"),
+    "self-check-quiz": ("Quiz", "checkbox"),
+    "first-week-checklist": ("First-week checklist", "list"),
+    "ask-your-club-before-your-first-shift": ("Ask your club", "file"),
+    "get-help": ("Get help", "phone"),
+}
+
+
+def training_page(body):
+    """Adds the module rail, mark-done buttons, answer reveals and callout icons
+    to a state's dancer training. The page reads the same without JavaScript."""
+    body = body.replace('<p class="key">', f'<p class="key">{icon("bulb")}')
+    body = body.replace('<p class="tip">', f'<p class="tip">{icon("info")}')
+    body = re.sub(r'<div class="do"><p class="dd-title">',
+                  f'<div class="do"><p class="dd-title">{icon("check-circle")}', body)
+    body = re.sub(r'<div class="dont"><p class="dd-title">',
+                  f'<div class="dont"><p class="dd-title">{icon("x-circle")}', body)
+    body = body.replace('<p class="box-title">', f'<p class="box-title">{icon("alert")}')
+
+    parts = re.split(r'(?=<h2 id=")', body)
+    head, sections = parts[0], parts[1:]
+    rail, out = [], [head]
+    for sec in sections:
+        m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>', sec, re.S)
+        sid, text = m.group(1), re.sub(r"<[^>]+>", "", m.group(2))
+        mod = re.match(r"Module (\d+): (.*)", text)
+        if mod:
+            n = mod.group(1)
+            rail.append(f'<li data-module="{n}"><a href="#{sid}"><span class="num" aria-hidden="true">{n}</span>'
+                        f'<span class="lbl"><span class="sr">Module {n}: </span>{e(html.unescape(mod.group(2)))}'
+                        f'<span class="sr done-sr" hidden> (done)</span></span></a></li>')
+            sec = sec.rstrip() + (f'\n<p class="mark-done" hidden><button type="button" data-done="{n}" '
+                                  f'aria-pressed="false">{icon("check-circle")}<span>Mark module {n} done</span></button></p>\n')
+        elif sid in RAIL_EXTRA:
+            lbl, ic = RAIL_EXTRA[sid]
+            rail.append(f'<li><a href="#{sid}"><span class="num">{icon(ic)}</span><span class="lbl">{lbl}</span></a></li>')
+        if sid == "scenarios-what-would-you-do":
+            def scen(m):
+                q, a = m.group(1), m.group(2)
+                num = re.match(r"<strong>(\d+)\.", q)
+                which = f" to scenario {num.group(1)}" if num else ""
+                return (f'<div class="scenario"><p>{q.strip()}</p><details class="reveal"><summary>Show the answer'
+                        f'<span class="sr">{which}</span></summary><p>{a.strip()}</p></details></div>')
+            sec = re.sub(r"<p>(<strong>\d+\..*?)<em>Answer:</em>(.*?)</p>", scen, sec, flags=re.S)
+        if sid == "self-check-quiz":
+            count = [0]
+            def quiz(m):
+                count[0] += 1
+                return (f'<li><p>{m.group(1).strip()}</p><details class="reveal"><summary>Show the answer'
+                        f'<span class="sr"> to question {count[0]}</span></summary><p><strong>{m.group(2)}</strong></p>'
+                        f'</details></li>')
+            sec = re.sub(r"<li>((?:(?!</li>).)*)<strong>((?:(?!</strong>).)*)</strong></li>", quiz, sec, flags=re.S)
+        out.append(sec)
+    nav = ('<nav class="rail" aria-label="Training modules"><p class="rail-title">Your training'
+           '<span class="rail-count" hidden></span></p><ol>' + "".join(rail) + "</ol></nav>")
+    return f'{out[0]}<div class="training">{nav}<div class="lessons">{"".join(out[1:])}</div></div>'
+
+
 # ---------------------------------------------------------------------------
 # Page template
 # ---------------------------------------------------------------------------
@@ -775,6 +844,13 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
     nav = "".join(
         f'<li><a href="{href}"{current if href == out_name else ""}>{e(label)}</a></li>'
         for href, label in NAV)
+    listen = (f'<div class="listen" hidden><button type="button" class="btn-listen" data-listen-play>'
+              f'{icon("speaker")}<span>Listen</span></button>'
+              f'<button type="button" class="btn-listen" data-listen-stop hidden>{icon("stop")}<span>Stop</span></button>'
+              f'<label for="listen-rate">Speed</label> <select id="listen-rate" data-listen-rate><option value="0.75">0.75x</option>'
+              f'<option value="1" selected>1x</option><option value="1.25">1.25x</option>'
+              f'<option value="1.5">1.5x</option></select></div>')
+    body = re.sub(r"(</h1>)", lambda m: m.group(1) + "\n" + listen, body, count=1)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1346,13 +1422,14 @@ def dancer_reports_section(c):
     else:
         inner = (f"<p>Not enough reports yet. We show dancers' numbers for a club once {DANCER_REPORT_MIN} dancers "
                  f"have reported in the last {DANCER_REPORT_MONTHS} months.</p>")
-    ohio_training = ('<p>New to dancing in Ohio? Start with the <a href="dancer-training-ohio.html">new dancer training</a>.</p>\n'
-                     if c["state"] == "OH" else "")
+    st_name = e(STATE_NAMES.get(c["state"], c["state"]))
+    state_training = (f'<p>New to dancing in {st_name}? Start with the <a href="{TRAINING[c["state"]]}">new dancer training</a>.</p>\n'
+                     if c["state"] in TRAINING else "")
     return f"""<section aria-labelledby="dancers-say">
 <h2 id="dancers-say">What dancers report</h2>
 {inner}
 <p><a href="{report_link(c)}">Dance here? Report this club's fees anonymously</a></p>
-{ohio_training}</section>"""
+{state_training}</section>"""
 
 
 def report_link(c):
@@ -1495,9 +1572,10 @@ def state_page(st):
     else:
         laws = (f"<p>We haven't written up {e(name)}'s laws yet. Start with "
                 f'<a href="laws.html#federal-baseline">the federal rules that apply everywhere</a>.</p>')
-    extra = ('<p>Dancing in Ohio? Start with the <a href="dancer-training-ohio.html">new dancer training</a>: '
-             'money, customers, boundaries and Ohio law.</p>'
-             '<p>More on Ohio: <a href="ohio.html">our Ohio research notes</a>.</p>') if st == "OH" else ""
+    extra = (f'<p>Dancing in {e(name)}? Start with the <a href="{TRAINING[st]}">new dancer training</a>: '
+             f'money, customers, boundaries and {e(name)} law.</p>') if st in TRAINING else ""
+    if st == "OH":
+        extra += '<p>More on Ohio: <a href="ohio.html">our Ohio research notes</a>.</p>'
     records = ""
     if n_recs:
         records = (f'<section aria-labelledby="recs-h"><h2 id="recs-h">Public records</h2>'
@@ -1633,7 +1711,7 @@ def dancer_pay_page():
     body = f"""
 <h1>House fees and dancer pay</h1>
 <p class="lead">What clubs have charged dancers to work: house fees, required tips to staff, fines and quotas, by state. The numbers come from state law, court records and the news. A number from a lawsuit is what the dancers alleged, unless a court found it.</p>
-<p>New to dancing? The <a href="dancer-training-ohio.html#module-2-how-the-money-works">new dancer training for Ohio</a> shows how to work out your break-even and what to get in writing.</p>
+<p>New to dancing? The <a href="dancer-training.html">new dancer training for your state</a> shows how to work out your break-even and what to get in writing.</p>
 <div class="callout">{icon("scale")}<p><b>How to read this page.</b> &ldquo;Alleged in a lawsuit&rdquo; is the dancers' claim, not a finding. A settlement isn't an admission. &ldquo;Court finding&rdquo; is what a court ruled. &ldquo;Dancers' account&rdquo; is what dancers told reporters or a dancer group. No dancers are named here.</p></div>
 
 <section aria-labelledby="wa-h">
@@ -1734,7 +1812,7 @@ def home_page():
     doors = [(href, ic, t, sub) for href, (ic, t, sub) in ((h, r["door"]) for h, r in ROLES.items())]
     door_html = tiles(doors, "tiles doors")
     more_html = tiles([
-        ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "Money, customers, boundaries and Ohio law, in seven short modules"),
+        ("dancer-training.html", "checkbox", "New dancer training", "Pick your state: money, customers, boundaries and the law"),
         ("directory.html", "list", "Club directory", f"{len(CLUBS)} clubs with sources and public records"),
         ("trafficking.html", "shield", "Stop trafficking", "The signs, and what to do when you see them"),
         ("stay-away.html", "octagon", "Places to stay away from", "Closed or convicted over trafficking, with sources"),
@@ -1816,7 +1894,7 @@ def about_page():
 
 <h2 id="what">What we do</h2>
 <ul>
-<li>Plain-English guides on <a href="etiquette.html">etiquette</a>, <a href="dancers.html">dancer rights</a>, <a href="trafficking.html">trafficking</a> and <a href="laws.html">the law</a>, and a <a href="dancer-training-ohio.html">new dancer training for Ohio</a>.</li>
+<li>Plain-English guides on <a href="etiquette.html">etiquette</a>, <a href="dancers.html">dancer rights</a>, <a href="trafficking.html">trafficking</a> and <a href="laws.html">the law</a>, and a <a href="dancer-training.html">new dancer training for each state we cover</a>.</li>
 <li>A <a href="directory.html">directory</a> of clubs with a <a href="records.html">public record</a> of how they operate: lawsuits, settlements, permit actions and convictions, each linked to its source.</li>
 <li>A <a href="standard.html">Club Safety Standard</a> any club can meet, and a <a href="method.html">rating method</a> that judges clubs on records, not rumor.</li>
 </ul>
@@ -1866,7 +1944,10 @@ def main():
     pages = ["index.html", "directory.html", "records.html", "stay-away.html", "about.html"]
     for src, (out_name, _label, _icon) in MD_PAGES.items():
         title, desc, body = render_md(src)
-        write(out_name, page(out_name, title, desc, body))
+        is_training = out_name.startswith("dancer-training-")
+        if is_training:
+            body = training_page(body)
+        write(out_name, page(out_name, title, desc, body, wide=is_training))
         pages.append(out_name)
 
     for out_name, r in ROLES.items():
