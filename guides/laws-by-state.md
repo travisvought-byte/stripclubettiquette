@@ -15,6 +15,7 @@ Last verified: November 22, 2026
 - **No touching:** customers may not knowingly touch a nude or semi-nude employee or the employee's clothing, and nude or semi-nude employees may not touch customers or other employees, unless they're immediate family. It's a first-degree misdemeanor if a specified anatomical area (or the clothing over it) is touched, and a fourth-degree misdemeanor otherwise.
 - **Trafficking poster:** the state makes a hotline poster available and encourages, but doesn't require, adult entertainment establishments to display it.
 - **State hotline:** 844-END-OHHT (844-363-6448), run 24/7 by the Ohio Bureau of Criminal Investigation.
+- **For dancers:** the [new dancer training for Ohio](dancer-training-ohio.md#module-5-ohio-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 - **Local rules:** cities and townships zone and license adult businesses. Example: [Cincinnati Code Chapter 899](https://www.cincinnati-oh.gov/finance/linkservid/8D35B185-003D-BB43-494824B44B44EAA1/showMeta/0/).
 
 Sources: [ORC 2907.40](https://codes.ohio.gov/ohio-revised-code/section-2907.40), [ORC 5502.63](https://codes.ohio.gov/ohio-revised-code/section-5502.63), [Ohio Attorney General](https://ohioattorneygeneral.gov/ENDOHHT)

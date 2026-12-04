@@ -61,6 +61,7 @@ MD_PAGES = OrderedDict([
     ("guides/etiquette.md", ("etiquette.html", "Etiquette", "person")),
     ("guides/for-dancers.md", ("dancers.html", "For dancers", "heart")),
     ("guides/dancer-safety.md", ("dancer-safety.html", "Looking out for each other", "person")),
+    ("guides/dancer-training-ohio.md", ("dancer-training-ohio.html", "Ohio dancer training", "checkbox")),
     ("guides/human-trafficking.md", ("trafficking.html", "Stop trafficking", "shield")),
     ("guides/why-it-keeps-happening.md", ("why-it-keeps-happening.html", "Why it keeps happening", "alert")),
     ("guides/for-club-operators.md", ("operators.html", "For clubs", "building")),
@@ -164,6 +165,10 @@ ROLES = OrderedDict([
                 ("dancers.html#get-help-now", "phone", "Free help lines", "Wages, harassment and trafficking, with no cost to call"),
                 ("dancers.html#if-someone-else-is-in-control", "shield", "If someone else is in control", "The signs, and help that doesn't depend on immigration status"),
                 ("dancers.html#your-rights-at-a-glance", "scale", "Your rights at a glance", "Tips, fees, safety and speaking up, in short"),
+            ]),
+            ("New to dancing", [
+                ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "Money, customers, boundaries and Ohio law, in seven short modules"),
+                ("dancer-training-ohio.html#ask-your-club-before-your-first-shift", "list", "Ask your club first", "Fees, splits and rules to get in writing"),
             ]),
             ("Look out for each other", [
                 ("dancer-safety.html#a-buddy-system-at-work", "person", "Buddy system", "Check-ins, signals and leaving together"),
