@@ -4,6 +4,8 @@ A free training for dancers starting out in {{name}}: how the money works, what 
 
 This is the {{name}} version. Dancing somewhere else? [Pick your state](dancer-training.md).
 
+{{print}}
+
 <p class="tip">First night, or 18 to 20 and brand new? Start with <a href="baby-stripper.md">Baby stripper: start here</a>: three things to know, in about two minutes.</p>
 
 ## How this training works

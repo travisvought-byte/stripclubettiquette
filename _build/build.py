@@ -713,6 +713,8 @@ def resolve(src_rel, href):
         page = MD_PAGES[target][0]
     elif target in LINK_MAP:
         page = LINK_MAP[target]
+    elif target.startswith("_build/static/") and (ROOT / target).is_file():
+        page = target[len("_build/static/"):]
     else:
         raise SystemExit(f"{src_rel}: no site page for link {href!r}")
     if anchor and (target, anchor) not in DROP_ANCHORS:

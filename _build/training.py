@@ -136,6 +136,12 @@ def generate():
     template = TEMPLATE.read_text(encoding="utf-8")
     all_states = states()
     for d in all_states:
+        # The pocket booklet comes from print/pamphlet.py (run by print.yml on main). A new state gets
+        # its link on the first build after its booklet exists.
+        booklet = f"_build/static/print/dancer-training-{d['slug']}-booklet.pdf"
+        d["print"] = (f"Prefer paper? [Print the pocket version](../{booklet}) (PDF): one sheet, printed "
+                      "on both sides, then cut and folded into an 8-page booklet that fits a pocket."
+                      if (ROOT / booklet).is_file() else "")
         (GUIDES / f"dancer-training-{d['slug']}.md").write_text(fill(template, d), encoding="utf-8")
     (GUIDES / "dancer-training.md").write_text(picker(all_states), encoding="utf-8")
     laws = LAWS.read_text(encoding="utf-8")
