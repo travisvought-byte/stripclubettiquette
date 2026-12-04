@@ -110,7 +110,7 @@ A free training for dancers starting out: how the money works, what customers ar
 
 Every version has the same seven modules, scenarios, quiz and first-week checklist. The law module, and every answer that depends on the law, is written for that state and links to its official sources.
 
-Don't see your state? Modules 1 to 4, 6 and 7 work anywhere, so start with any version, and check [Laws by state](laws-by-state.md) for your state's rules.
+There's a version for all 50 states and DC. Your city or county may add its own rules, so ask your club which local rules apply, and see [Laws by state](laws-by-state.md) for a short summary of each state.
 
 Club owners: hand every new dancer the version for your state, and answer their [questions about your club](dancer-training-ohio.md#ask-your-club-before-your-first-shift) in writing.
 """
