@@ -4,6 +4,8 @@ A free training for dancers starting out in Texas: how the money works, what cus
 
 This is the Texas version. Dancing somewhere else? [Pick your state](dancer-training.md).
 
+Prefer paper? [Print the pocket version](../_build/static/print/dancer-training-texas-booklet.pdf) (PDF): one sheet, printed on both sides, then cut and folded into an 8-page booklet that fits a pocket.
+
 <p class="tip">First night, or 18 to 20 and brand new? Start with <a href="baby-stripper.md">Baby stripper: start here</a>: three things to know, in about two minutes.</p>
 
 ## How this training works

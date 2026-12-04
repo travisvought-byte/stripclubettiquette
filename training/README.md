@@ -38,3 +38,7 @@ It starts with `key: value` lines, then sections that each start with a line `@@
 - `checked` is the day the sources were read.
 - Say plainly when the state has no statewide rule, and name the big-city rules a dancer is likely to work under.
 - Plain words, short sentences. No legal advice, and no personal names.
+
+## Pocket booklets
+
+`print/pamphlet.py` makes a printable pocket booklet for every state file here (see `print/README.md`). The `print.yml` workflow runs it whenever `training/` changes on main, so a new state gets its booklet without anyone running the script. Each state's training page links its booklet ("Print the pocket version") on the first build after the booklet exists.

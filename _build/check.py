@@ -144,7 +144,7 @@ def main():
             target, _, anchor = href.partition("#")
             target = target.split("?", 1)[0]
             target_name = target or name
-            if target_name.endswith(".csv"):
+            if target_name.endswith((".csv", ".pdf")):
                 if not (SITE / target_name).exists():
                     failures.append(f"{name}: broken link {href}")
                 continue
