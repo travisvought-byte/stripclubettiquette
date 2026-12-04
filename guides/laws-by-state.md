@@ -32,10 +32,12 @@ The most detailed dancer protections in the country.
 - Allegations of trafficking, prostitution or violence against an entertainer must be recorded. When an allegation is backed by a sworn statement or other evidence, the customer is banned for at least 3 years, including at commonly owned clubs.
 - **Fees:** the same written fees for everyone, in effect for at least 3 months. In any 8-hour period, fees can't exceed the lesser of $150 or 30% of the entertainer's earnings outside private areas, plus 30% of private-area earnings. No late fees, missed-shift fees, interest or carried-forward balances, and fees can't exceed what the entertainer earned. The $150 cap adjusts for inflation every two years starting in 2027.
 - Signs in entertainer areas saying tips don't have to be handed over. Written reasons for termination within 10 business days.
-- Clubs can now get liquor licenses.
+- Clubs can now get liquor licenses, and the Liquor and Cannabis Board may not regulate nudity or sexual conduct at them.
+- **Local rules:** Seattle and King County may not enforce distance rules or limits on collecting payment as long as there's no contact. Dancers need a local entertainer license, and getting one requires the state's entertainer training. Seattle's costs $170 new.
 - Effective June 6, 2024, except the safety and fee sections, which took effect January 1, 2025.
+- **For dancers:** the [new dancer training for Washington](dancer-training-washington.md#module-5-washington-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
-Source: [ESSB 6105 session law](https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/6105-S.SL.htm)
+Sources: [ESSB 6105 session law](https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/6105-S.SL.htm), [RCW 49.17.470](https://app.leg.wa.gov/RCW/default.aspx?cite=49.17.470), [L&I adult entertainer standards](https://www.lni.wa.gov/workers-rights/industry-specific-requirements/adult-entertainer-safety-and-labor-standards-/), [City of Seattle](https://www.seattle.gov/business-regulations)
 
 ## Texas
 
@@ -128,6 +130,28 @@ Sources: [O.C.G.A. 15-21-209 (Georgia DOR rule)](https://dor.georgia.gov/documen
 
 Sources: [720 ILCS 5/11-14](https://www.ilga.gov/legislation/ilcs/documents/072000050K11-14.htm), [720 ILCS 5/10-9](https://www.ilga.gov/legislation/ilcs/documents/072000050K10-9.htm), [775 ILCS 50/5](https://www.ilga.gov/legislation/ilcs/documents/077500500K5.htm), [35 ILCS 175/10](https://www.ilga.gov/legislation/ilcs/documents/003501750K10.htm), [820 ILCS 115/2](https://www.ilga.gov/legislation/ilcs/documents/082001150K2.htm), [Chicago Municipal Code 16-16-110](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2680846)
 
+## Kentucky
+
+- **Club rules are local:** the Kentucky state statutes checked include no adult-club law and set no no-touch, distance or hours rule. Cities and counties license clubs and set those rules.
+- **Louisville:** everyone who works at an adult entertainment establishment needs a Louisville Metro employee license ($25 a year). Nobody under 18 may work there or enter, and clubs may not sell alcohol or let customers drink.
+- **Liquor licenses:** a licensed bar may not let its premises become disorderly, which includes letting any crime happen there.
+- **Prostitution:** engaging in, agreeing to or offering sex or any act of sexual gratification involving the sex organs for a fee is a Class B misdemeanor. Being a trafficking victim is a defense.
+- **Trafficking:** commercial sexual activity through force, fraud or coercion is a Class B felony. With anyone under 18, it's a Class A felony and no force is needed, and a sexually explicit performance counts.
+- **For dancers:** the [new dancer training for Kentucky](dancer-training-kentucky.md#module-5-kentucky-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Louisville Metro Code chapter 111](https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-10533), [KRS 529.010](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50287), [KRS 529.020](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=41843), [KRS 529.100](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54991), [KRS 244.120](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42520)
+
+## Maryland
+
+- **Local alcohol rules:** a local liquor board in each county, Baltimore City and Annapolis licenses bars and sets local alcohol rules. The state laws checked set no statewide no-touch, distance or hours rule for adult clubs.
+- **Baltimore City contact rules:** clubs must stop customers from touching a dancer's breasts, genitals or buttocks, and stop dancers from touching customers or each other there. A dancer with exposed breasts, genitals or buttocks must stay at least 6 feet from customers and can't mingle off stage.
+- **Baltimore City age and hours:** nobody under 21 may enter, except workers 18 and older and active-duty military. Adult entertainment businesses must close from 2 a.m. to noon and post a human trafficking sign.
+- **Prostitution:** sexual acts or sexual contact for hire is prostitution, a misdemeanor. Procuring or soliciting it is a separate misdemeanor. Being a trafficking victim is a defense.
+- **Trafficking:** sex trafficking involving a minor, force, threats, coercion or fraud is a felony with up to 25 years in prison.
+- **For dancers:** the [new dancer training for Maryland](dancer-training-maryland.md#module-5-maryland-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Baltimore liquor board adult entertainment rules](https://llb.baltimorecity.gov/sites/default/files/2024%20Adult%20Entertainment%20Rules%20and%20Regulations.pdf), [Maryland ATCC](https://atcc.maryland.gov/resources/local-alcohol-jurisdictions-in-maryland), [Md. Criminal Law 11-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=11-303&enactments=false), [Md. Criminal Law 11-306](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=11-306&enactments=false), [Md. Criminal Law 3-1102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=3-1102&enactments=false)
+
 ## Michigan
 
 - **Topless permits:** a club with a liquor license needs a Liquor Control Commission permit before allowing topless activity, with approval from local police and, in most places, the local council. Topless activity is limited to legal alcohol hours. Breasts covered only by see-through clothing or a body stocking count as topless.
@@ -139,6 +163,17 @@ Sources: [720 ILCS 5/11-14](https://www.ilga.gov/legislation/ilcs/documents/0720
 - **For dancers:** the [new dancer training for Michigan](dancer-training-michigan.md#module-5-michigan-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [MCL 436.1916](https://legislature.mi.gov/documents/mcl/pdf/MCL-436-1916.pdf), [Mich. Admin. Code R 436.1011](https://gsaindexed.apps.lara.state.mi.us/ORR/107_66_AdminCode.pdf), [MCL 750.462a](https://legislature.mi.gov/documents/mcl/pdf/MCL-750-462a.pdf), [MCL 752.1033](https://legislature.mi.gov/documents/mcl/pdf/MCL-752-1033.pdf), [Michigan Treasury](https://www.michigan.gov/taxes/citytax/what-cities-impose-an-income-tax)
+
+## Minnesota
+
+- **Local control:** Minnesota doesn't license adult clubs statewide. Cities and counties license and zone them, and can adopt stricter rules or opt out of the state law.
+- **Adults only:** an adult entertainment establishment is open only to adults (18 and older). Using anyone under 18 in a sexual performance is a felony.
+- **Default hours:** where a city or county hasn't set hours, clubs may open only from 10 a.m. to 10 p.m., Monday through Saturday, and not on Sundays or legal holidays.
+- **No statewide no-touch rule.** Prostitution is a misdemeanor for an adult seller and a gross misdemeanor for a buyer. Recruiting someone into prostitution or profiting from it is sex trafficking, with or without force.
+- **Minneapolis:** dancers get a written contract, managers can't take dancers' tips, security escorts must be available, and staff, not dancers, clean stages and poles.
+- **For dancers:** the [new dancer training for Minnesota](dancer-training-minnesota.md#module-5-minnesota-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Minn. Stat. 617.242](https://www.revisor.mn.gov/statutes/cite/617.242), [Minn. Stat. 609.322](https://www.revisor.mn.gov/statutes/cite/609.322), [Minn. Stat. 609.324](https://www.revisor.mn.gov/statutes/cite/609.324), [Minneapolis Know Your Rights sign](https://www2.minneapolismn.gov/media/content-assets/www2-documents/departments/Know-Your-Rights-sign.pdf)
 
 ## Nevada
 
@@ -152,6 +187,40 @@ Sources: [MCL 436.1916](https://legislature.mi.gov/documents/mcl/pdf/MCL-436-191
 
 Sources: [NRS chapter 201](https://www.leg.state.nv.us/NRS/NRS-201.html), [NRS 244.345](https://www.leg.state.nv.us/NRS/NRS-244.html#NRS244Sec345), [NRS 609.210](https://www.leg.state.nv.us/NRS/NRS-609.html#NRS609Sec210), [NRS 202.020](https://www.leg.state.nv.us/NRS/NRS-202.html#NRS202Sec020), [Nevada Department of Taxation](https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada)
 
+## New Jersey
+
+- **Employee test:** New Jersey's wage and hour law, wage payment law and unemployment use an ABC test. A worker is an employee unless the business proves all three parts. New labor department rules on the test took effect October 1, 2026.
+- **Prostitution:** sexual activity for anything of economic value, or offering or accepting an offer, is prostitution. Sexual activity includes touching of the genitals, buttocks or female breasts.
+- **Liquor clubs:** a licensee can be charged for indecent or immoral conduct on or around its premises and is responsible for its employees' and customers' conduct. Bar workers may not ask customers to buy them drinks.
+- **Age:** state child labor rules bar anyone under 18 from work involving indecent exposure and, with some exceptions, from working where alcohol is served.
+- **State hotline:** 855-END-NJHT (855-363-6548), run by the New Jersey State Police.
+- **For dancers:** the [new dancer training for New Jersey](dancer-training-new-jersey.md#module-5-new-jersey-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [N.J.S.A. 2C:34-1 (model jury charge)](https://www.njcourts.gov/sites/default/files/charges/propst.pdf), [N.J.A.C. 13:2 (ABC rules notice)](https://www.nj.gov/oag/abc/downloads/readoption_summary_oal_changes.pdf), [NJ Department of Labor, ABC test](https://nj.gov/labor/lwdhome/press/2026/20260505_ABC.shtml), [NJ Department of Labor, youth employment](https://www.nj.gov/labor/wageandhour/tools-resources/youth-employment), [NJ Attorney General](https://njoag.gov/?p=125227)
+
+## New York
+
+- **Liquor clubs:** a club with a liquor license can't let anyone show any part of the pubic area, anus, vulva or genitals, or let a woman show any part of the breast below the top of the areola. There's no exception for stage performers.
+- **Trafficking signs:** liquor licensees with topless entertainment or exotic dancing must post the State Liquor Authority's trafficking sign in English and Spanish, or face a fine of up to $100 a day.
+- **No state club law:** New York has no statewide license, minimum age, no-touch or distance rule for adult clubs. Cities and towns zone them and add rules.
+- **Prostitution:** doing, agreeing to or offering sexual conduct for a fee is a class B misdemeanor, and the customer commits patronizing. Being a trafficking victim is a defense.
+- **Trafficking:** profiting from prostitution through force, threats, debt, drugs, lies or taking someone's ID is a class B felony. Profiting from the prostitution of anyone under 18 is sex trafficking of a child.
+- **New York City:** zoning keeps adult clubs at least 500 feet from schools, houses of worship, residential districts and other adult businesses in most districts where they're allowed.
+- **For dancers:** the [new dancer training for New York](dancer-training-new-york.md#module-5-new-york-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [ABC Law 106](https://www.nysenate.gov/legislation/laws/ABC/106), [ABC Law 65-e](https://www.nysenate.gov/legislation/laws/ABC/65-E), [Penal Law 230.00](https://www.nysenate.gov/legislation/laws/PEN/230.00), [Penal Law 230.34](https://www.nysenate.gov/legislation/laws/PEN/230.34), [Penal Law 230.34-a](https://www.nysenate.gov/legislation/laws/PEN/230.34-A), [NYC Department of Buildings](https://www.nyc.gov/assets/buildings/pdf/code_notes_adult_establishment.pdf)
+
+## North Carolina
+
+- **ABC permit clubs:** a permittee and its staff may not knowingly allow or engage in conduct by anyone with exposed genitals (or see-through clothing showing them), real or simulated sex acts, or fondling of the breasts, buttocks, anus, vulva or genitals. Prostitution on the premises is also banned.
+- **Topless minors:** no one under 18 may work topless at a club with an ABC permit.
+- **Trafficking signs:** every adult establishment must post the state's human trafficking awareness sign, with the national hotline, where workers and customers can see it.
+- **Local rules:** we found no statewide dancer license. Cities and counties keep their power to regulate where adult clubs are and how they operate.
+- **Prostitution:** a Class 1 misdemeanor, and minors are immune. Soliciting and promoting prostitution are felonies. Human trafficking is a Class C felony, or B2 when the victim is under 18.
+- **For dancers:** the [new dancer training for North Carolina](dancer-training-north-carolina.md#module-5-north-carolina-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [G.S. 18B-1005.1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_18B/GS_18B-1005.1.html), [14B NCAC 15B](https://www.abc.nc.gov/legal/subchapter-b-rulespdf/open), [G.S. Chapter 14 Article 26A](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_26A.html), [G.S. Chapter 14 Article 27](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_27.html)
+
 ## Oregon
 
 - **Few state rules:** Oregon's constitution protects free expression, and in 2005 its Supreme Court struck down the state law against sexual conduct in live public shows. There's no state license for adult clubs or dancers and no statewide no-touch or distance rule.
@@ -162,6 +231,49 @@ Sources: [NRS chapter 201](https://www.leg.state.nv.us/NRS/NRS-201.html), [NRS 2
 - **For dancers:** the [new dancer training for Oregon](dancer-training-oregon.md#module-5-oregon-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [ORS 167 annotations](https://www.oregonlegislature.gov/bills_laws/ors/ano167.html), [ORS chapter 167](https://www.oregonlegislature.gov/bills_laws/ors/ors167.html), [OLCC rules](https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=3864), [HB 2743](https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2743), [Portland City Code Title 14](https://www.portland.gov/code/14)
+
+## Pennsylvania
+
+- **Private rooms:** a club with booths or rooms where dancers perform for customers is an "adult-oriented establishment." Those spaces must be visible from common areas, with no doors, curtains or drapes, and well lit.
+- **Age:** no one under 18 may hang around anywhere in an adult-oriented establishment, parking lot included. Admitting anyone under 18 to a nude show harmful to minors is a felony.
+- **No state contact rule:** Pennsylvania has no statewide no-touch, distance or closing-hour rule for clubs, and the Liquor Control Board's list of unlawful activities has no nudity rule. Sexual touching done as a business still counts as prostitution.
+- **Liquor clubs:** licensed bars need an amusement permit for dancing or floor shows, can be cited for any crime on the premises, and can't employ anyone to get customers to buy drinks.
+- **Trafficking signs:** adult entertainment businesses with nude or partly nude dancing must post the National Human Trafficking Hotline sign in English and Spanish.
+- **Philadelphia:** independent contractors need a Commercial Activity License and may owe the Net Profits Tax and the Business Income and Receipts Tax.
+- **For dancers:** the [new dancer training for Pennsylvania](dancer-training-pennsylvania.md#module-5-pennsylvania-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [68 Pa.C.S. Chapter 55](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=68&div=0&chpt=55), [18 Pa.C.S. 5902](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=18&div=0&chpt=59&sctn=2&subsctn=0), [18 Pa.C.S. Chapter 30](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=18&div=0&chpt=30), [PLCB unlawful activities](https://www.pa.gov/content/dam/copapwp-pagov/en/lcb/documents/licensing/resources-for-licensees/documents/plcb_2036_unlawful_activities.pdf), [Act 197 of 2012](https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2012/0/0197..HTM), [City of Philadelphia](https://www.phila.gov/2025-10-29-five-things-to-know-as-an-independent-contractor-working-in-philadelphia/)
+
+## Washington
+
+- **Age:** no one under 18 on the premises of an adult club, and no one under 21 where alcohol is served.
+- **Safety (since January 1, 2025):** panic buttons in private rooms, restrooms and dressing rooms, a dedicated security worker during all open hours, keypad-locked dressing rooms, staff training every two years, and a ban of at least three years for customers when a report of trafficking, prostitution or violence is backed by evidence.
+- **Fees (since January 1, 2025):** one written fee schedule for all dancers, in place at least three months. Fees in any 8-hour period are capped at the lesser of $150 or 30 percent of earnings outside private areas, plus 30 percent of private-area earnings, and never more than the dancer earned. No late fees, missed-shift fees, interest or carried-over balances. The $150 cap adjusts for inflation starting in 2027.
+- **Liquor:** clubs can now hold liquor licenses, and the Liquor and Cannabis Board may not regulate nudity or sexual conduct at them.
+- **Local rules:** Seattle and King County may not enforce distance rules or limits on collecting payment as long as there's no contact. Dancers need a local entertainer license, and getting one requires the state's entertainer training. Seattle's costs $170 new.
+- **For dancers:** the [new dancer training for Washington](dancer-training-washington.md#module-5-washington-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [ESSB 6105 session law](https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/Senate/6105-S.SL.htm), [RCW 49.17.470](https://app.leg.wa.gov/RCW/default.aspx?cite=49.17.470), [L&I adult entertainer standards](https://www.lni.wa.gov/workers-rights/industry-specific-requirements/adult-entertainer-safety-and-labor-standards-/), [City of Seattle](https://www.seattle.gov/business-regulations)
+
+## West Virginia
+
+- **Few state rules:** West Virginia lets county commissions and cities limit where businesses may offer "exotic entertainment" (nude or seminude dancing for profit). We found no statewide license, closing time or no-touch rule for clubs.
+- **Liquor and beer licensees:** may not permit obscene, lewd, immoral or improper entertainment or conduct. For private clubs, a violation is a misdemeanor with a $500 to $1,000 fine, up to a year in jail, or both.
+- **Age:** no one under 21 may buy or drink alcohol at a licensed club, and on-site beer licensees may not let anyone under 18 loiter without a parent or guardian.
+- **Prostitution:** a first offense for engaging in or soliciting it can mean 60 days to 6 months in jail. Minor trafficking victims can't be prosecuted for it. Human trafficking is a felony carrying 3 to 15 years, or 5 to 20 when the victim is a minor.
+- **For dancers:** the [new dancer training for West Virginia](dancer-training-west-virginia.md#module-5-west-virginia-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [W. Va. Code 60-7-12](https://code.wvlegislature.gov/60-7-12/), [W. Va. Code 11-16-18](https://code.wvlegislature.gov/11-16-18/), [W. Va. Code 7-1-3jj](https://code.wvlegislature.gov/7-1-3JJ/), [W. Va. Code 61-8-5](https://code.wvlegislature.gov/61-8-5/), [W. Va. Code 61-14-2](https://code.wvlegislature.gov/61-14-2/)
+
+## Wisconsin
+
+- **Local control:** Wisconsin has no statewide license or no-touch rule for adult clubs that we found. Cities, villages and towns issue liquor licenses and may add their own rules for alcohol sales, with fines, suspension or revocation.
+- **Age 21 for bars:** 21 is the age to drink and to be on licensed premises, unless accompanied by a parent, guardian or spouse who is 21 or older, with a few narrow exceptions.
+- **Trafficking:** human trafficking for labor or commercial sex by force, fraud, debt bondage or similar means is a Class D felony. Taking a share of someone's prostitution or commercial sex earnings is a Class F felony.
+- **Milwaukee:** clubs with a public entertainment premises license must keep performers' nipples, areolas, genitals, pubic hair and buttocks cleavage covered with costumes that aren't see-through.
+- **For dancers:** the [new dancer training for Wisconsin](dancer-training-wisconsin.md#module-5-wisconsin-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Wis. Stat. 125.10](https://docs.legis.wisconsin.gov/document/statutes/125.10), [Wisconsin DOR on underage persons](https://www.revenue.wi.gov/Pages/FAQS/ise-atundrg.aspx), [Wis. Stat. 940.302](https://docs.legis.wisconsin.gov/document/statutes/940.302), [Milwaukee Code ch. 108](https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH108.pdf)
 
 <!-- End of generated state sections. -->
 

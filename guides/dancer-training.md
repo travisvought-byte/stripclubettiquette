@@ -9,11 +9,21 @@ A free training for dancers starting out: how the money works, what customers ar
 <li><a href="dancer-training-florida.md">Florida</a></li>
 <li><a href="dancer-training-georgia.md">Georgia</a></li>
 <li><a href="dancer-training-illinois.md">Illinois</a></li>
+<li><a href="dancer-training-kentucky.md">Kentucky</a></li>
+<li><a href="dancer-training-maryland.md">Maryland</a></li>
 <li><a href="dancer-training-michigan.md">Michigan</a></li>
+<li><a href="dancer-training-minnesota.md">Minnesota</a></li>
 <li><a href="dancer-training-nevada.md">Nevada</a></li>
+<li><a href="dancer-training-new-jersey.md">New Jersey</a></li>
+<li><a href="dancer-training-new-york.md">New York</a></li>
+<li><a href="dancer-training-north-carolina.md">North Carolina</a></li>
 <li><a href="dancer-training-ohio.md">Ohio</a></li>
 <li><a href="dancer-training-oregon.md">Oregon</a></li>
+<li><a href="dancer-training-pennsylvania.md">Pennsylvania</a></li>
 <li><a href="dancer-training-texas.md">Texas</a></li>
+<li><a href="dancer-training-washington.md">Washington</a></li>
+<li><a href="dancer-training-west-virginia.md">West Virginia</a></li>
+<li><a href="dancer-training-wisconsin.md">Wisconsin</a></li>
 </ul>
 
 Every version has the same seven modules, scenarios, quiz and first-week checklist. The law module, and every answer that depends on the law, is written for that state and links to its official sources.
