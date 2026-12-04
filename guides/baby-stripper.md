@@ -2,7 +2,7 @@
 
 First night? Or 18, 19 or 20 and brand new to this? Start here. Three things, about two minutes, and you're ready to walk in. The full training can wait until you've got a shift or two behind you.
 
-<p class="key"><strong>Adults only.</strong> You have to be at least 18 to dance, and 21 in some states, like Texas and Florida. Check yours in the <a href="dancer-training.md">training for your state</a>. If you're younger, this isn't for you yet. If someone is pressuring you to dance anyway, that's a warning sign, and these <a href="for-dancers.md#get-help-now">free, confidential help lines</a> can talk it through with you.</p>
+<p class="key"><strong>Adults only.</strong> You have to be at least 18 to dance, and 21 in some states, like Texas, Florida, Louisiana and Utah. Check yours in the <a href="dancer-training.md">training for your state</a>. If you're younger, this isn't for you yet. If someone is pressuring you to dance anyway, that's a warning sign, and these <a href="for-dancers.md#get-help-now">free, confidential help lines</a> can talk it through with you.</p>
 
 <figure class="art"><img src="assets/training/start-here.svg" alt="Stick figure drawing: a new dancer wearing a name tag that says New waves and carries a bag. Next to the dancer, three steps: 1, bring what you need. 2, relax, and have your person. 3, know what's going on." width="640" height="240" loading="lazy"><figcaption>Three things. That's your whole first night.</figcaption></figure>
 
