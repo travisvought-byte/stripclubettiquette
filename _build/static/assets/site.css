@@ -216,6 +216,7 @@ article.sa .why { font-weight: 600; }
 .btn-listen { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0.35rem 1rem; border: 2px solid var(--link); border-radius: 999px; background: var(--paper); color: var(--link); font: inherit; font-weight: 700; cursor: pointer; }
 .btn-listen.playing { background: var(--link); color: var(--paper); }
 .listen label { color: var(--ink-2); font-weight: 600; margin-left: 0.25rem; }
+.listen-credit { font-size: 0.85rem; color: var(--ink-2); }
 .listen select { min-height: 44px; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 0.2rem 0.5rem; }
 ::highlight(listen) { background-color: #ffe08a; color: #1c1a24; }
 .reading { background: #ffe08a; color: #1c1a24; border-radius: 4px; }
