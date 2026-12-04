@@ -216,6 +216,10 @@ article.sa .why { font-weight: 600; }
 .btn-listen { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0.35rem 1rem; border: 2px solid var(--link); border-radius: 999px; background: var(--paper); color: var(--link); font: inherit; font-weight: 700; cursor: pointer; }
 .btn-listen.playing { background: var(--link); color: var(--paper); }
 .listen label { color: var(--ink-2); font-weight: 600; margin-left: 0.25rem; }
+.sec-listen { margin: 0.1rem 0 0.75rem; }
+.sec-listen button { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 36px; padding: 0.2rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--link); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+.sec-listen button .ic { width: 1.1em; height: 1.1em; }
+.sec-listen button:hover { border-color: var(--link); }
 .listen-credit { font-size: 0.85rem; color: var(--ink-2); }
 .listen select { min-height: 44px; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 0.2rem 0.5rem; }
 ::highlight(listen) { background-color: #ffe08a; color: #1c1a24; }
@@ -285,7 +289,7 @@ details.reveal > p { margin: 0 0 0.6rem; padding: 0.5rem 0.75rem; background: va
 .mark-done { margin: 1.25rem 0 2rem; }
 .mark-done button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.4rem 1rem; border: 2px solid var(--ok); border-radius: 999px; background: var(--paper); color: var(--ok); font: inherit; font-weight: 700; cursor: pointer; }
 .mark-done button[aria-pressed="true"] { background: var(--ok); color: var(--paper); }
-@media print { .listen, .mark-done, .rail { display: none !important; } .training { display: block; } }
+@media print { .listen, .sec-listen, .mark-done, .rail { display: none !important; } .training { display: block; } }
 
 /* Main pages: a lighter version of the training's look. A colored stripe on
    section headings, and a stick-figure picture beside the page title. */
