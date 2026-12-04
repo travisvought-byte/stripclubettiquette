@@ -818,9 +818,10 @@ def training_page(body):
             def quiz(m):
                 count[0] += 1
                 return (f'<li><p>{m.group(1).strip()}</p><details class="reveal"><summary>Show the answer'
-                        f'<span class="sr"> to question {count[0]}</span></summary><p><strong>{m.group(2)}</strong></p>'
+                        f'<span class="sr"> to question {count[0]}</span></summary><p>{m.group(2).strip()}</p>'
                         f'</details></li>')
-            sec = re.sub(r"<li>((?:(?!</li>).)*)<strong>((?:(?!</strong>).)*)</strong></li>", quiz, sec, flags=re.S)
+            sec = re.sub(r"<li>((?:(?!</li>).)*)(<strong>(?:(?!</strong>).)*</strong>(?:(?!</li>|<strong>).)*)</li>",
+                         quiz, sec, flags=re.S)
         out.append(sec)
     nav = ('<nav class="rail" aria-label="Training modules"><p class="rail-title">Your training'
            '<span class="rail-count" hidden></span></p><ol>' + "".join(rail) + "</ol></nav>")

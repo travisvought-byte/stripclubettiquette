@@ -3,7 +3,17 @@
 A free training for dancers starting out: how the money works, what customers are really paying for, how to hold your boundaries, and what your state's law says. Pick your state.
 
 <ul class="statelist">
+<li><a href="dancer-training-arizona.md">Arizona</a></li>
+<li><a href="dancer-training-california.md">California</a></li>
+<li><a href="dancer-training-colorado.md">Colorado</a></li>
+<li><a href="dancer-training-florida.md">Florida</a></li>
+<li><a href="dancer-training-georgia.md">Georgia</a></li>
+<li><a href="dancer-training-illinois.md">Illinois</a></li>
+<li><a href="dancer-training-michigan.md">Michigan</a></li>
+<li><a href="dancer-training-nevada.md">Nevada</a></li>
 <li><a href="dancer-training-ohio.md">Ohio</a></li>
+<li><a href="dancer-training-oregon.md">Oregon</a></li>
+<li><a href="dancer-training-texas.md">Texas</a></li>
 </ul>
 
 Every version has the same seven modules, scenarios, quiz and first-week checklist. The law module, and every answer that depends on the law, is written for that state and links to its official sources.
