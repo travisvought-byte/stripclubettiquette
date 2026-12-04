@@ -159,6 +159,8 @@
     var prevBtn = listen.querySelector("[data-listen-prev]");
     var nextBtn = listen.querySelector("[data-listen-next]");
     var rateSel = listen.querySelector("[data-listen-rate]");
+    // The icon sheet's address, version tag included, as the page wrote it.
+    var icons = (playBtn.querySelector("use").getAttribute("href") || "assets/icons.svg").split("#")[0];
     var main = document.getElementById("main");
     var BLOCKS = "h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,td,th,caption,blockquote";
     var SKIP = "script,style,svg,nav,button,select,noscript,.listen,.sr,.mark-done,[hidden],[aria-hidden='true']";
@@ -264,7 +266,7 @@
     var setButton = function (playing) {
       playBtn.classList.toggle("playing", playing);
       playBtn.querySelector("span").textContent = playing ? "Pause" : (state === "paused" ? "Resume" : "Listen");
-      playBtn.querySelector("use").setAttribute("href", "assets/icons.svg#" + (playing ? "pause" : "speaker"));
+      playBtn.querySelector("use").setAttribute("href", icons + "#" + (playing ? "pause" : "speaker"));
       stopBtn.hidden = prevBtn.hidden = nextBtn.hidden = state === "stopped";
     };
     // Plays from sentence `at`: the recording where this part has one, else the browser's voice.
@@ -416,7 +418,7 @@
       var b = document.createElement("button");
       b.type = "button";
       b.innerHTML = playBtn.querySelector("svg").outerHTML + "<span>Listen to this section</span>";
-      b.querySelector("use").setAttribute("href", "assets/icons.svg#speaker");
+      b.querySelector("use").setAttribute("href", icons + "#speaker");
       b.addEventListener("click", function () {
         if (!list) { list = collect(); buildTracks(); }
         var n = heads.indexOf(h);

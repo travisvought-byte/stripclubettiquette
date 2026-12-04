@@ -11,6 +11,7 @@ JavaScript. Edit the Markdown and CSV files, not the generated HTML.
 """
 
 import csv
+import hashlib
 import html
 import re
 import shutil
@@ -25,6 +26,11 @@ import training
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 STATIC = Path(__file__).resolve().parent / "static"
+# A short hash of the shared script, styles and icons. Pages ask for
+# "assets/site.js?v=<hash>", so a browser fetches the new file after each
+# change instead of using a cached copy for up to ten minutes.
+ASSET_V = hashlib.sha256(b"".join(
+    (STATIC / "assets" / f).read_bytes() for f in ("site.js", "site.css", "icons.svg"))).hexdigest()[:10]
 
 # ---------------------------------------------------------------------------
 # Settings. Fill these in at launch.
@@ -372,7 +378,7 @@ e = html.escape
 
 def icon(name, cls="ic"):
     return (f'<svg class="{cls}" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" '
-            f'focusable="false"><use href="assets/icons.svg#{name}"/></svg>')
+            f'focusable="false"><use href="assets/icons.svg?v={ASSET_V}#{name}"/></svg>')
 
 
 def badge(text, icon_name, tone):
@@ -871,7 +877,7 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
 <meta property="og:description" content="{e(desc[:300])}">
 <meta name="theme-color" content="#231b4d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v={ASSET_V}">
 {head_extra}
 </head>
 <body>
@@ -904,7 +910,7 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
     <li><a href="about.html#privacy">Privacy</a></li>
   </ul>
 </footer>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v={ASSET_V}" defer></script>
 </body>
 </html>
 """
