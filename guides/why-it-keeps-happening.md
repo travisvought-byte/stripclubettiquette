@@ -119,7 +119,7 @@ What breaks it is what the records show working: closing the property, not just 
 - **Unpaid wages, illegal fees or tip deductions:** the Labor Department's Wage and Hour Division takes calls at [1-866-487-9243](https://www.dol.gov/newsroom/releases/sol/sol20250113) in more than 200 languages.
 - **A record from being trafficked:** ask a legal aid lawyer whether your state's vacatur law covers it.
 
-More: [help lines for dancers](for-dancers.md#get-help-now) and [how to report trafficking](human-trafficking.md#get-help-or-report).
+More: [help lines for dancers](for-dancers.md#get-help-now), [how to report trafficking](human-trafficking.md#get-help-or-report), and for new dancers in Ohio, the [new dancer training](dancer-training-ohio.md).
 
 ## Sources
 

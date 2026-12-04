@@ -46,7 +46,7 @@ Other common revenue: bottle service, special events, and surcharges when custom
 
 Most clubs have historically treated dancers as independent contractors who get no wage. Instead, dancers often pay the club: a house fee or stage rental per shift, mandatory tip-outs to the DJ, house mom or security, and at some clubs fines for showing up late or missing shifts. In the Philadelphia Penthouse Club case, the federal judge described dancers putting their costume costs, stage rental fee and mandatory tip-outs at risk for the chance to earn several hundred dollars in a six-hour shift.
 
-On a slow night, a dancer can go home with less than they paid to work. That's the core complaint behind most dancer wage suits, and the reason Washington State now caps what clubs can charge.
+On a slow night, a dancer can go home with less than they paid to work. That's the core complaint behind most dancer wage suits, and the reason Washington State now caps what clubs can charge. For the dancer's side of the money in detail, see the [new dancer training for Ohio](dancer-training-ohio.md#module-2-how-the-money-works).
 
 ## The contractor vs. employee fight
 

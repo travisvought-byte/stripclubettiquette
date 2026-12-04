@@ -20,6 +20,7 @@ Peer safety for dancers: how to have each other's backs during a shift and on th
 - **Charge your phone** and carry a small charger.
 - **Plan your ride home** before you start, so you're not deciding at 3 a.m. when you're tired.
 - **Know the club.** Where are the panic buttons? Who's on security tonight? Which exits lead to the parking lot? A well-run club shows you on your first shift. See [what a club should provide](model-policies.md#what-every-dancer-can-expect).
+- **New to dancing in Ohio?** The [new dancer training](dancer-training-ohio.md) covers the money, customers, boundaries and Ohio law.
 
 ## A buddy system at work
 
