@@ -100,6 +100,18 @@ Sources: [Ala. Admin. Code 20-X-6-.11](https://admincode.alaleg.gov/api/chapter/
 
 Sources: [ARS 13-1422](https://www.azleg.gov/ars/13/01422.htm), [ARS 4-112](https://www.azleg.gov/ars/4/00112.htm), [ARS 13-3214](https://www.azleg.gov/ars/13/03214.htm), [ARS 13-1307](https://www.azleg.gov/ars/13/01307.htm), [Phoenix City Code 10-148](https://phoenix.municipal.codes/CC/10-148), [Phoenix City Code 6-15](https://phoenix.municipal.codes/CC/6-15)
 
+## Arkansas
+
+- **Alcohol permit rules:** a bar's entertainment must be approved by the ABC Director, and lewd or improper entertainment is a permit violation. In 2025 the ABC fined a bar for an entertainer's touching and lap dances.
+- **Hotline notices:** strip clubs and other sexually oriented businesses must post the human trafficking notice in restrooms and near the entrance.
+- **Under 21:** no one under 21 may buy, have or drink alcohol at a bar.
+- **Prostitution:** sexual activity for a fee is a Class B misdemeanor for a first offense. Customers can be charged with sexual solicitation. Being a trafficking victim is a defense.
+- **Trafficking:** trafficking of persons is a Class A felony, or Class Y when the victim is a minor.
+- **Taxes:** Arkansas income tax rates run from 0 to 3.9 percent for 2026.
+- **For dancers:** the [new dancer training for Arkansas](dancer-training-arkansas.md#module-5-arkansas-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Arkansas ABC Board violation resume](https://www.dfa.arkansas.gov/wp-content/uploads/violations202506.pdf), [Ark. Code 12-19-102](https://labor.arkansas.gov/wp-content/uploads/2025-Revised-Human-Trafficking-Poster.pdf), [Arkansas Department of Public Safety compilation](https://dps.arkansas.gov/wp-content/uploads/HT-Investigative-Statutes.pdf), [Act 987 of 2025](https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=987.pdf&ddBienniumSession=2025%2F2025R)
+
 ## Colorado
 
 - **No statewide adult-club law:** cities and counties license adult clubs and set their own rules on age, hours and conduct.
@@ -123,6 +135,17 @@ Sources: [Colorado liquor rule 47-900](https://sbg.colorado.gov/sites/sbg/files/
 
 Sources: [Conn. Gen. Stat. 53a-82](https://prdext2.cga.ct.gov/2016/ACT/PA/2016PA-00071-R00HB-05621-PA.htm), [Conn. Gen. Stat. 53a-192a](https://prdext2.cga.ct.gov/2021/ACT/PA/PDF/2021PA-00103-R00HB-06657-PA.PDF), [Conn. Gen. Stat. 54-234a](https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00098-R00SB-00116-PA.PDF), [Conn. Gen. Stat. chapter 545](https://www.cga.ct.gov/current/pub/chap_545.htm), [Department of Consumer Protection](https://portal.ct.gov/dcp/knowledge-base/articles/liquor-control/2026/enforcement-and-complaints/other-routine-charges)
 
+## District of Columbia
+
+- **Nude dancing is grandfathered:** only a nightclub or theater that regularly offered nude dancing before December 15, 1993 may have nude dancers. Topless counts as nude.
+- **Stage rule:** nude dancers perform only on a stage at least 18 inches high and at least 3 feet from the nearest customer.
+- **Prostitution:** a sexual act or sexual contact for anything of value. Contact includes touching the buttocks, inner thigh or groin, even through clothing, to arouse.
+- **Under 18:** minors can't be prosecuted for prostitution and are referred to services for trafficking victims.
+- **Taxes:** DC residents pay DC income tax at 4 to 10.75 percent.
+- **For dancers:** the [new dancer training for District of Columbia](dancer-training-district-of-columbia.md#module-5-district-of-columbia-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [D.C. Code 25-371](https://code.dccouncil.gov/us/dc/council/code/sections/25-371), [D.C. Code 25-372](https://code.dccouncil.gov/us/dc/council/code/sections/25-372), [D.C. Code 22-2701.01](https://code.dccouncil.gov/us/dc/council/code/sections/22-2701.01), [D.C. Code 22-3001](https://code.dccouncil.gov/us/dc/council/code/sections/22-3001), [ABCA nightclub guide](https://abca.dc.gov/sites/default/files/dc/sites/abra/publication/attachments/QG_Nightclubs_2_0.pdf)
+
 ## Georgia
 
 - **Safe Harbor fee:** a business where alcohol is sold or consumed and that has nude or substantially nude dancing, or charges customers for personal contact, is an "adult entertainment establishment." Each pays the state a yearly assessment of the greater of $5,000 or 1 percent of gross revenue, for the Safe Harbor for Sexually Exploited Children Fund.
@@ -133,6 +156,17 @@ Sources: [Conn. Gen. Stat. 53a-82](https://prdext2.cga.ct.gov/2016/ACT/PA/2016PA
 - **For dancers:** the [new dancer training for Georgia](dancer-training-georgia.md#module-5-georgia-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [O.C.G.A. 15-21-209 (Georgia DOR rule)](https://dor.georgia.gov/document/regulation/rule-560-2-20-01-adult-entertainment-state-operation-assessmentpdf/download), [O.C.G.A. 16-5-47 (SB 370)](https://gov.georgia.gov/document/2024-signed-legislation/sb-370/download), [Ga. Comp. R. & Regs. 560-2-2-.27](https://rules.sos.ga.gov/gac/560-2-2), [Atlanta Police Department](https://www.atlantapd.org/business/adult-entertainment-permits), [Georgia CJCC](https://cjcc.georgia.gov/node/871)
+
+## Hawaii
+
+- **County rules:** each Hawaii county has its own liquor commission. In Honolulu, dancers at liquor-licensed clubs must be 21 and carry a Green liquor card.
+- **Honolulu lap dancing clubs:** at clubs without a liquor license, customers and lap dancers must be 21, and dancers and customers may not touch each other's intimate parts, clothed or not.
+- **Prostitution:** sexual conduct for a fee, including touching intimate parts through clothing, is a petty misdemeanor with a $500 to $1,000 fine. Customers can be charged with commercial sexual exploitation.
+- **Trafficking:** forcing or inducing someone into prostitution, or profiting from a minor's prostitution, is sex trafficking, a class A felony.
+- **Taxes:** Hawaii income tax, plus a 4.5 percent general excise tax on services.
+- **For dancers:** the [new dancer training for Hawaii](dancer-training-hawaii.md#module-5-hawaii-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Honolulu Liquor Commission rules](https://www.honolulu.gov/liq/wp-content/uploads/sites/9/2026/10/LIQ-Rules-FINAL-for-publication-website-100326.pdf), [Honolulu liquor card](https://www.honolulu.gov/liq/services/get-a-liquor-card/), [ROH 41-40.4](https://codelibrary.amlegal.com/codes/honolulu/latest/honolulu/0-0-0-37924), [HRS 712-1200](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1200.htm), [HRS 712-1202](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1202.htm)
 
 ## Illinois
 
@@ -156,6 +190,29 @@ Sources: [720 ILCS 5/11-14](https://www.ilga.gov/legislation/ilcs/documents/0720
 - **For dancers:** the [new dancer training for Indiana](dancer-training-indiana.md#module-5-indiana-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [IC 7.1-3-23-20.5](https://www.in.gov/dA/40b1e97418/Human_Trafficking_Alcohol_Retailer_Responsibilites.pdf?language_id=1), [IC 35-45-4-2](https://iga.in.gov/ic/2026/Title_35/Article_45.pdf), [Indiana State Police guide](https://www.in.gov/isp/files/LE-Guide-Oct-2024.pdf), [Indiana Department of Revenue](https://www.in.gov/dor/files/dn01.pdf)
+
+## Iowa
+
+- **What a club may allow:** a business that needs a sales tax permit may not let an entertainer expose the genitals or a female nipple, or allow a real or simulated public sex act. Places mainly devoted to the arts are exempt.
+- **Age 18:** no business may let anyone under 18 perform in a live act meant to arouse customers.
+- **Liquor licensees:** may not knowingly allow prostitution or the conduct the indecent exposure law bans.
+- **Prostitution:** selling or buying services as a partner in a sex act, including hand-to-genital contact, is an aggravated misdemeanor.
+- **Trafficking:** includes forcing someone into a sexually explicit performance for money. Iowa's Department of Public Safety runs a trafficking tip line.
+- **Taxes:** a flat 3.8 percent Iowa income tax for 2026, plus any school district surtax.
+- **For dancers:** the [new dancer training for Iowa](dancer-training-iowa.md#module-5-iowa-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Iowa Code 728.5](https://www.legis.iowa.gov/docs/code/728.5.pdf), [Iowa Code 725.1](https://www.legis.iowa.gov/docs/code/725.1.pdf), [Iowa Code 710A.1](https://www.legis.iowa.gov/docs/code/710A.1.pdf), [Iowa Admin. Code r. 185-4.7](https://www.legis.iowa.gov/docs/iac/rule/09-20-2023.185.4.7.pdf), [Iowa Department of Revenue](https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates)
+
+## Kansas
+
+- **No statewide club rules:** Kansas defines sexually oriented businesses but leaves no-touch, distance and hours rules to cities and counties.
+- **Age 18:** using anyone under 18 in a nude or lewd performance is sexual exploitation of a child, a felony.
+- **Trafficking notices:** every sexually oriented business must post a notice offering help to trafficking victims where the public can see it.
+- **Prostitution:** selling sexual relations, including stimulating genitals by hand for hire, is a misdemeanor. Buying them is a felony with a fine of at least $2,000.
+- **Taxes:** Kansas income tax of 5.2 and 5.58 percent for 2026. The state return has no city or county income tax line.
+- **For dancers:** the [new dancer training for Kansas](dancer-training-kansas.md#module-5-kansas-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [K.S.A. 12-770](https://www.ksrevisor.gov/statutes/chapters/ch12/012_007_0070.html), [K.S.A. 75-759](https://www.ksrevisor.gov/statutes/chapters/ch75/075_007_0059.html), [K.S.A. 21-5510](https://www.ksrevisor.gov/statutes/chapters/ch21/021_055_0010.html), [K.S.A. 21-6419](https://www.ksrevisor.gov/statutes/chapters/ch21/021_064_0019.html), [K.S.A. 79-32,110](https://ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html)
 
 ## Kentucky
 
@@ -190,6 +247,17 @@ Sources: [R.S. 26:90](https://legis.la.gov/legis/Law.aspx?d=156667), [R.S. 26:28
 
 Sources: [Baltimore liquor board adult entertainment rules](https://llb.baltimorecity.gov/sites/default/files/2024%20Adult%20Entertainment%20Rules%20and%20Regulations.pdf), [Maryland ATCC](https://atcc.maryland.gov/resources/local-alcohol-jurisdictions-in-maryland), [Md. Criminal Law 11-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=11-303&enactments=false), [Md. Criminal Law 11-306](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=11-306&enactments=false), [Md. Criminal Law 3-1102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=3-1102&enactments=false)
 
+## Massachusetts
+
+- **Likely employees:** Massachusetts's three-part test treats most workers as employees. A club calling dancers contractors must prove all three parts.
+- **Local licenses:** each city or town licenses dancing and shows at bars and clubs and can set conditions, including on nudity. There's no statewide no-touch rule.
+- **Tips:** the club, its owners and managers can't keep any part of an employee's tips.
+- **Sexual conduct for a fee:** offering or agreeing is a crime even if nothing happens. Paying carries a fine of at least $1,000.
+- **Trafficking:** recruiting someone for commercial sex or a sexually explicit performance carries at least 5 years in state prison.
+- **For dancers:** the [new dancer training for Massachusetts](dancer-training-massachusetts.md#module-5-massachusetts-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Mass. G.L. c. 149 s. 148B](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section148B), [Mass. G.L. c. 140 s. 183A](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section183A), [Attorney General advisory on tips](https://www.mass.gov/doc/attorney-generals-advisory-on-tips/download), [Mass. G.L. c. 272 s. 53A](https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section53A), [Mass. G.L. c. 265 s. 50](https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter265/Section50)
+
 ## Michigan
 
 - **Topless permits:** a club with a liquor license needs a Liquor Control Commission permit before allowing topless activity, with approval from local police and, in most places, the local council. Topless activity is limited to legal alcohol hours. Breasts covered only by see-through clothing or a body stocking count as topless.
@@ -213,6 +281,41 @@ Sources: [MCL 436.1916](https://legislature.mi.gov/documents/mcl/pdf/MCL-436-191
 
 Sources: [Minn. Stat. 617.242](https://www.revisor.mn.gov/statutes/cite/617.242), [Minn. Stat. 609.322](https://www.revisor.mn.gov/statutes/cite/609.322), [Minn. Stat. 609.324](https://www.revisor.mn.gov/statutes/cite/609.324), [Minneapolis Know Your Rights sign](https://www2.minneapolismn.gov/media/content-assets/www2-documents/departments/Know-Your-Rights-sign.pdf)
 
+## Mississippi
+
+- **No stripping at permitted bars:** Mississippi's alcohol rules ban erotic dancers, strippers, topless dancers, nudity, and touching or fondling of private areas as entertainment at bars with an alcohol permit.
+- **No sitting with customers:** on-duty staff at a permitted bar may not sit at tables with customers or take drinks from them for a commission.
+- **Age:** 18 to serve tables at a permitted bar, and 21 to tend bar or drink.
+- **Prostitution:** paying for sex is a misdemeanor for a first offense and a felony after that. Being trafficked counts in your favor.
+- **Trafficking:** trafficking for forced labor or services carries up to 20 years with an adult victim. Commercial sex or a sexually explicit performance with a minor carries 20 years to life.
+- **Report line:** the state's Statewide Human Trafficking Coordinator at the Mississippi Bureau of Investigation takes reports.
+- **For dancers:** the [new dancer training for Mississippi](dancer-training-mississippi.md#module-5-mississippi-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Miss. Admin. Code Title 35, Part II, 2.07](https://www.sos.ms.gov/adminsearch/ACCode/00000296c.pdf), [Miss. Code 97-29-51](https://billstatus.ls.state.ms.us/documents/2025/html/HB/0100-0199/HB0158IN.htm), [Miss. Code 97-3-54.1](https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/1500-1599/HB1546SG.pdf), [Mississippi Department of Public Safety](https://www.dps.ms.gov/humantrafficking/)
+
+## Missouri
+
+- **Strict statewide law:** in a sexually oriented business, no nudity. Semi-nude dancers stay on a stage at least 18 inches high and 6 feet from customers, and may not touch them.
+- **No alcohol, early close:** no alcohol on the premises, closed from midnight to 6 a.m., and nobody under 18 inside.
+- **Liquor bars:** a bar with a liquor license may not allow any part of the areola to show, or touching of the breast, buttocks, anus or genitals.
+- **Prostitution:** sexual conduct for something of value, including touching the genitals or breast through clothing, is a crime. Paying for it is a felony.
+- **Posters:** strip clubs must post the national trafficking hotline poster near the bathrooms or entrance.
+- **Taxes:** Missouri income tax up to 4.7 percent, plus a 1 percent earnings tax in Kansas City and St. Louis.
+- **For dancers:** the [new dancer training for Missouri](dancer-training-missouri.md#module-5-missouri-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [RSMo 573.531](https://revisor.mo.gov/main/OneSection.aspx?section=573.531), [RSMo 573.010](https://revisor.mo.gov/main/OneSection.aspx?section=573.010), [Missouri ATC circular](https://atc.dps.mo.gov/IndustryCircular/sexually-oriented-businesses.pdf), [11 CSR 70-2](https://www.sos.mo.gov/cmsimages/adrules/csr/current/11csr/11c70-2.pdf), [RSMo 567.020](https://revisor.mo.gov/main/OneSection.aspx?section=567.020), [RSMo 595.120](https://revisor.mo.gov/main/OneSection.aspx?section=595.120)
+
+## Nebraska
+
+- **Liquor license rules:** no one under 19 may provide sexually explicit entertainment at a licensed bar. Kissing or touching of the breast, buttock or genital areas between staff and customers counts as a disturbance the bar must stop.
+- **License at risk:** a bar can lose its license if staff commit or knowingly allow prostitution there, even without a conviction.
+- **Trafficking posters:** state law requires human trafficking posters in strip clubs.
+- **Prostitution:** sexual contact for money, including touching intimate parts over clothing, is a Class II misdemeanor for a first offense. Trafficking victims and anyone under 18 are immune.
+- **Trafficking:** getting an adult into commercial sex or a sexually explicit performance without consent is a Class II felony. With anyone under 18, consent doesn't matter.
+- **For dancers:** the [new dancer training for Nebraska](dancer-training-nebraska.md#module-5-nebraska-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Nebraska LCC rules](https://lcc.nebraska.gov/sites/default/files/Rules%20and%20Regulations%209-12-24.pdf), [Neb. Rev. Stat. 48-3901](https://www.nebraskalegislature.gov/laws/statutes.php?statute=48-3901), [Neb. Rev. Stat. 28-801](https://www.nebraskalegislature.gov/laws/statutes.php?statute=28-801), [Neb. Rev. Stat. 28-831](https://www.nebraskalegislature.gov/laws/statutes.php?statute=28-831)
+
 ## Nevada
 
 - **Prostitution:** legal only inside a licensed house of prostitution. Anywhere else it's a misdemeanor for the worker and for the customer, and offering or asking counts. A strip club is never a licensed brothel.
@@ -235,6 +338,17 @@ Sources: [NRS chapter 201](https://www.leg.state.nv.us/NRS/NRS-201.html), [NRS 2
 - **For dancers:** the [new dancer training for New Jersey](dancer-training-new-jersey.md#module-5-new-jersey-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [N.J.S.A. 2C:34-1 (model jury charge)](https://www.njcourts.gov/sites/default/files/charges/propst.pdf), [N.J.A.C. 13:2 (ABC rules notice)](https://www.nj.gov/oag/abc/downloads/readoption_summary_oal_changes.pdf), [NJ Department of Labor, ABC test](https://nj.gov/labor/lwdhome/press/2026/20260505_ABC.shtml), [NJ Department of Labor, youth employment](https://www.nj.gov/labor/wageandhour/tools-resources/youth-employment), [NJ Attorney General](https://njoag.gov/?p=125227)
+
+## New Mexico
+
+- **No statewide club law:** New Mexico has no statewide no-touch or distance rule for dancers. Cities and counties set local rules.
+- **Age:** a bar's restricted area is for people 21 and older, but entertainers 18 and older may be there while working.
+- **Albuquerque:** sexually oriented businesses need a city license, may not have VIP rooms, must keep performances in view of a non-entertainer employee, and must keep ID records on every entertainer. No one under 18 may be inside.
+- **Prostitution:** a sexual act for hire, including masturbation of another person, is a petty misdemeanor for a first offense. Customers can be charged with patronizing prostitutes.
+- **Trafficking:** using force, fraud or coercion to get labor, services or commercial sexual activity, including a sexually explicit exhibition, is a felony. With anyone under 18, no force is needed.
+- **For dancers:** the [new dancer training for New Mexico](dancer-training-new-mexico.md#module-5-new-mexico-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [15.10.33 NMAC](https://srca.nm.gov/parts/title15/15.010.0033.html), [NMSA 30-9-2](https://www.nmlegis.gov/sessions/13%20Regular/bills/senate/SB0512.HTML), [NMSA 30-52-1](https://www.nmlegis.gov/Sessions/08%20Regular/final/SB0071.html), [Albuquerque Code 13-15](https://codelibrary.amlegal.com/codes/albuquerque/latest/albuquerque_nm/0-0-0-132465)
 
 ## New York
 
