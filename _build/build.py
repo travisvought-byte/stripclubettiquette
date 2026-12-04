@@ -851,6 +851,8 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
         for href, label in NAV)
     listen = (f'<div class="listen" hidden><button type="button" class="btn-listen" data-listen-play>'
               f'{icon("speaker")}<span>Listen</span></button>'
+              f'<button type="button" class="btn-listen" data-listen-prev hidden>{icon("prev")}<span>Previous section</span></button>'
+              f'<button type="button" class="btn-listen" data-listen-next hidden>{icon("next")}<span>Next section</span></button>'
               f'<button type="button" class="btn-listen" data-listen-stop hidden>{icon("stop")}<span>Stop</span></button>'
               f'<label for="listen-rate">Speed</label> <select id="listen-rate" data-listen-rate><option value="0.75">0.75x</option>'
               f'<option value="1" selected>1x</option><option value="1.25">1.25x</option>'

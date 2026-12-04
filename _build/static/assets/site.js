@@ -156,6 +156,8 @@
     var synth = hasSpeech ? window.speechSynthesis : null;
     var playBtn = listen.querySelector("[data-listen-play]");
     var stopBtn = listen.querySelector("[data-listen-stop]");
+    var prevBtn = listen.querySelector("[data-listen-prev]");
+    var nextBtn = listen.querySelector("[data-listen-next]");
     var rateSel = listen.querySelector("[data-listen-rate]");
     var main = document.getElementById("main");
     var BLOCKS = "h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,td,th,caption,blockquote";
@@ -163,6 +165,9 @@
     var canMark = window.CSS && CSS.highlights && window.Highlight;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var list = null, at = 0, run = 0, state = "stopped", marked = null;
+    // stopAt: where reading pauses (the end of the page, or of one section).
+    // heads[n] is the heading that starts section n; each sentence has its section number.
+    var stopAt = 0, heads = [];
     var manifest = null, tracks = {}, audio = null, track = null, waiting = null;
     try { var saved = localStorage.getItem("listen-rate"); if (saved) { rateSel.value = saved; } } catch (err) { /* storage blocked */ }
     var rate = function () { return parseFloat(rateSel.value) || 1; };
@@ -171,7 +176,8 @@
     var collect = function () {
       var out = [];
       var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
-      var group = null, sec = null;
+      var group = null, sec = null, secNo = 0, curH2 = null;
+      heads = [null];
       var flush = function () {
         if (!group) { return; }
         var text = group.text;
@@ -184,7 +190,7 @@
           var r = document.createRange();
           var a = locate(group.map, s), b = locate(group.map, s + t.length);
           r.setStart(a.node, a.off); r.setEnd(b.node, b.off);
-          out.push({ text: t, range: r, el: group.el, sec: group.sec });
+          out.push({ text: t, range: r, el: group.el, sec: group.sec, n: group.n });
         }
         group = null;
       };
@@ -198,14 +204,14 @@
       while ((n = walker.nextNode())) {
         var p = n.parentElement;
         if (!p) { continue; }
-        var h2 = p.closest("h2[id]");
-        if (h2) { sec = h2.id; }
         if (p.closest(SKIP)) { continue; }
+        var h2 = p.closest("h2");
+        if (h2 && h2 !== curH2) { curH2 = h2; secNo += 1; heads[secNo] = h2; sec = h2.id || null; }
         var d = p.closest("details");
         if (d && (!d.open || p.closest("summary"))) { continue; }
         var el = p.closest(BLOCKS) || main;
         if (group && group.el !== el) { flush(); }
-        if (!group) { group = { el: el, text: "", map: [], sec: sec }; }
+        if (!group) { group = { el: el, text: "", map: [], sec: sec, n: secNo }; }
         group.map.push({ node: n, start: group.text.length });
         group.text += n.data;
       }
@@ -259,17 +265,42 @@
       playBtn.classList.toggle("playing", playing);
       playBtn.querySelector("span").textContent = playing ? "Pause" : (state === "paused" ? "Resume" : "Listen");
       playBtn.querySelector("use").setAttribute("href", "assets/icons.svg#" + (playing ? "pause" : "speaker"));
-      stopBtn.hidden = state === "stopped";
+      stopBtn.hidden = prevBtn.hidden = nextBtn.hidden = state === "stopped";
     };
     // Plays from sentence `at`: the recording where this part has one, else the browser's voice.
     var play = function () {
-      while (at < list.length) {
+      while (at < stopAt) {
         var t = tracks[list[at].sec];
         if (t) { playTrack(t); return; }
         if (synth) { speak(); return; }
         at += 1;
       }
-      stop();
+      if (at < list.length) { endSection(); } else { stop(); }
+    };
+    // After one section, wait at the start of the next; Resume reads on from there.
+    var endSection = function () {
+      run += 1; halt(); track = null; state = "paused"; stopAt = list.length;
+      unmark(); setButton(false);
+    };
+    var sectionStart = function (n) {
+      for (var i = 0; i < list.length; i += 1) { if (list[i].n >= n) { return i; } }
+      return list.length;
+    };
+    // Starts reading at sentence i: to the end of the page, or only to the end of its section.
+    var readFrom = function (i, oneSection) {
+      ensureAudio();
+      run += 1; halt(); track = null;
+      at = i;
+      stopAt = oneSection ? sectionStart(list[i].n + 1) : list.length;
+      state = "playing"; setButton(true); play();
+    };
+    var jump = function (dir) {
+      if (!list || !list.length) { return; }
+      var n = list[Math.min(at, list.length - 1)].n;
+      var start = sectionStart(n);
+      var target = dir > 0 ? sectionStart(n + 1) : (at > start + 1 ? start : sectionStart(Math.max(n - 1, 0)));
+      if (target >= list.length) { stop(); return; }
+      readFrom(target, stopAt < list.length);
     };
     var speak = function () {
       var token = run;
@@ -321,6 +352,7 @@
         while (j + 1 < track.starts.length && track.starts[j + 1] <= now) { j += 1; }
         while (j > 0 && track.map[j] === null) { j -= 1; }
         var d = track.map[j];
+        if (d !== null && d >= stopAt) { at = stopAt; endSection(); return; }
         if (d !== null && d !== at) { at = d; mark(list[d]); }
       });
       audio.addEventListener("ended", function () {
@@ -354,7 +386,7 @@
       if (audio) { audio.pause(); }
     };
     var stop = function () {
-      run += 1; state = "stopped"; at = 0; list = null; track = null; waiting = null;
+      run += 1; state = "stopped"; at = 0; stopAt = 0; list = null; track = null; waiting = null;
       halt(); unmark(); setButton(false);
     };
     playBtn.addEventListener("click", function () {
@@ -363,7 +395,7 @@
       }
       ensureAudio();
       var resume = state === "paused" && track && audio && audio.getAttribute("src") === track.src && audio.currentTime > 0;
-      if (!list) { list = collect(); at = startAt(); buildTracks(); }
+      if (!list) { list = collect(); at = startAt(); stopAt = list.length; buildTracks(); }
       run += 1; state = "playing"; setButton(true);
       if (resume) {
         audio.playbackRate = rate();
@@ -374,6 +406,27 @@
       halt(); track = null; play();
     });
     stopBtn.addEventListener("click", stop);
+    prevBtn.addEventListener("click", function () { jump(-1); });
+    nextBtn.addEventListener("click", function () { jump(1); });
+    // A "Listen to this section" button under each section heading.
+    Array.prototype.forEach.call(main.querySelectorAll("h2"), function (h) {
+      if (h.closest(SKIP) || h.closest("details:not([open])") || !/[A-Za-z0-9]/.test(h.textContent)) { return; }
+      var wrap = document.createElement("p");
+      wrap.className = "sec-listen";
+      var b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = playBtn.querySelector("svg").outerHTML + "<span>Listen to this section</span>";
+      b.querySelector("use").setAttribute("href", "assets/icons.svg#speaker");
+      b.addEventListener("click", function () {
+        if (!list) { list = collect(); buildTracks(); }
+        var n = heads.indexOf(h);
+        if (n < 1) { return; }
+        var i = sectionStart(n);
+        if (i < list.length && list[i].n === n) { readFrom(i, true); }
+      });
+      wrap.appendChild(b);
+      h.parentNode.insertBefore(wrap, h.nextSibling);
+    });
     rateSel.addEventListener("change", function () {
       try { localStorage.setItem("listen-rate", rateSel.value); } catch (err) { /* storage blocked */ }
       if (audio) { audio.playbackRate = rate(); }
