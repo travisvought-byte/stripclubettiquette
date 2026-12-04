@@ -61,12 +61,6 @@ Sources: [SB 315](https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00315F.H
 
 Sources: [Fla. Stat. 787.30](https://www.flsenate.gov/Laws/Statutes/2026/0787.30), [Fla. Stat. 787.29](https://www.flsenate.gov/Laws/Statutes/2026/0787.29), [Fla. Stat. 562.131](https://www.flsenate.gov/Laws/Statutes/2026/562.131), [Jacksonville Sheriff's Office](https://www.jaxsheriff.org/Resources/PerformerWorkIDs.aspx), [Palm Beach County](https://discover.pbc.gov/publicsafety/consumeraffairs/Pages/AE_ID_Requirements.aspx), [NBC News](https://www.nbcnews.com/news/us-news/florida-age-restriction-adult-entertainment-free-speech-lawsuit-rcna160328), [WUSF](https://www.wusf.org/courts-law/2025-05-29/challenge-to-floridas-stripper-age-law-dropped-judge-closes-case)
 
-## Louisiana
-
-- Entertainers whose breasts or buttocks are exposed at alcohol-licensed venues must be at least 21 (2016 law). The Fifth Circuit upheld it in November 2018.
-
-Sources: [Doe v. Landry, 5th Cir. 2018](https://law.justia.com/cases/federal/appellate-courts/ca5/17-30292/17-30292-2018-11-16.html), [AP via Arkansas Democrat-Gazette](https://www.arkansasonline.com/news/2018/nov/17/louisiana-age-limit-dancers-upheld/)
-
 ## California
 
 - Under the state's ABC test for employment (Dynamex, 2018, and AB 5, 2019), dancers are generally employees. AB 5 did not exempt exotic dancers. Many clubs reclassified dancers, and dancers are split on whether it helped.
@@ -83,6 +77,17 @@ Sources: [Labor Commissioner, ABC test](https://www.dir.ca.gov/dlse/faq_independ
 Lawmakers in Texas, Florida and Louisiana said raising the minimum age protects young women from trafficking and exploitation. Dancers and clubs who sued argued these laws restrict lawful work and expression, and Florida's challengers argued the state hadn't shown a link between adult clubs and trafficking. Federal appeals courts have so far upheld the laws. Sources: [CBS Miami](https://www.cbsnews.com/miami/news/florida-stripper-law-challenge-put-on-hold), [Courthouse News](https://www.courthousenews.com/sex-shops-ask-fifth-circuit-to-strip-texas-age-limit-on-workers/)
 
 <!-- State sections below are generated from training/states. Edit them there. -->
+
+## Alabama
+
+- **ABC license rules:** at a club with an ABC license, no bottomless dancing, no topless dancing that shows the breast below the top of the nipple, and no sex acts, real or simulated.
+- **No touching:** customers may not touch any part of a performer's body or clothing, and performers may not touch customers or other performers.
+- **Under 21:** under the liquor rules, anyone under 21 is a minor and may not serve, dispense or drink alcohol at a licensed club.
+- **Hotline signs:** topless and striptease businesses must post the National Human Trafficking Hotline sign in English and Spanish.
+- **Prostitution and trafficking:** prostitution is a Class A misdemeanor. Human trafficking is a Class A or Class B felony.
+- **For dancers:** the [new dancer training for Alabama](dancer-training-alabama.md#module-5-alabama-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Ala. Admin. Code 20-X-6-.11](https://admincode.alaleg.gov/api/chapter/20-X-6), [Ala. Code 13A-6-170](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2012RS/PrintFiles/SB50-Enr.pdf), [Ala. Code 13A-12-121 and 13A-12-122](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB158-int.pdf), [Ala. Code 13A-6-153](https://alaleg.gov/files/pdf/SearchableInstruments/2025RS/HB94-enr.pdf)
 
 ## Arizona
 
@@ -107,6 +112,17 @@ Sources: [ARS 13-1422](https://www.azleg.gov/ars/13/01422.htm), [ARS 4-112](http
 
 Sources: [Colorado liquor rule 47-900](https://sbg.colorado.gov/sites/sbg/files/documents/DR%208501%20Street%20Officers%27%20Guide.pdf), [SB26-097 fiscal note](https://leg.colorado.gov/bill_files/113017/download), [Colorado Bureau of Investigation](https://cbi.colorado.gov/sections/investigations/human-trafficking), [Colorado Springs City Code](https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-2917), [Denver Excise and Licenses](https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Business-Licensing/Business-licenses/Liquor/Cabaret)
 
+## Connecticut
+
+- **Club rules are local:** the Connecticut statutes checked include no adult-club law and set no no-touch, distance or hours rule. Cities and towns set those rules.
+- **Under 21:** a minor under the liquor law is anyone under 21. Minors may not loiter at a place with a liquor permit or sit at a bar without a parent.
+- **Trafficking notice:** as of October 1, 2026, businesses with a liquor permit for drinking on site, and adult businesses, must post a human trafficking notice.
+- **Prostitution:** engaging in, agreeing to or offering sexual conduct for a fee is a class A misdemeanor. Being a trafficking victim is a defense. Paying for it is a class A misdemeanor too.
+- **Trafficking:** making someone have sexual contact or work through force, fraud or coercion is a class A felony. With anyone under 18, no force is needed.
+- **For dancers:** the [new dancer training for Connecticut](dancer-training-connecticut.md#module-5-connecticut-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Conn. Gen. Stat. 53a-82](https://prdext2.cga.ct.gov/2016/ACT/PA/2016PA-00071-R00HB-05621-PA.htm), [Conn. Gen. Stat. 53a-192a](https://prdext2.cga.ct.gov/2021/ACT/PA/PDF/2021PA-00103-R00HB-06657-PA.PDF), [Conn. Gen. Stat. 54-234a](https://prdext2.cga.ct.gov/2026/act/Pa/pdf/2026PA-00098-R00SB-00116-PA.PDF), [Conn. Gen. Stat. chapter 545](https://www.cga.ct.gov/current/pub/chap_545.htm), [Department of Consumer Protection](https://portal.ct.gov/dcp/knowledge-base/articles/liquor-control/2026/enforcement-and-complaints/other-routine-charges)
+
 ## Georgia
 
 - **Safe Harbor fee:** a business where alcohol is sold or consumed and that has nude or substantially nude dancing, or charges customers for personal contact, is an "adult entertainment establishment." Each pays the state a yearly assessment of the greater of $5,000 or 1 percent of gross revenue, for the Safe Harbor for Sexually Exploited Children Fund.
@@ -130,6 +146,17 @@ Sources: [O.C.G.A. 15-21-209 (Georgia DOR rule)](https://dor.georgia.gov/documen
 
 Sources: [720 ILCS 5/11-14](https://www.ilga.gov/legislation/ilcs/documents/072000050K11-14.htm), [720 ILCS 5/10-9](https://www.ilga.gov/legislation/ilcs/documents/072000050K10-9.htm), [775 ILCS 50/5](https://www.ilga.gov/legislation/ilcs/documents/077500500K5.htm), [35 ILCS 175/10](https://www.ilga.gov/legislation/ilcs/documents/003501750K10.htm), [820 ILCS 115/2](https://www.ilga.gov/legislation/ilcs/documents/082001150K2.htm), [Chicago Municipal Code 16-16-110](https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2680846)
 
+## Indiana
+
+- **Alcohol permit rules:** a bar that offers adult entertainment must check that every performer is at least 18 with a government ID, see proof of legal US residence, and keep a face photo for at least 3 years.
+- **Trafficking awareness:** those bars must hang trafficking posters, and every performer and employee must sign a trafficking awareness form. The bar can lose its permit for breaking these rules.
+- **Club rules are local:** we found no Indiana statute with a no-touch or distance rule. Cities, counties and clubs set those rules.
+- **Prostitution:** sex, other sexual conduct or fondling the genitals for money is a Class A misdemeanor, and offering or agreeing counts. Being a trafficking victim is a defense.
+- **Taxes:** Indiana's flat 2.95 percent income tax for 2026, plus a county income tax in every county.
+- **For dancers:** the [new dancer training for Indiana](dancer-training-indiana.md#module-5-indiana-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [IC 7.1-3-23-20.5](https://www.in.gov/dA/40b1e97418/Human_Trafficking_Alcohol_Retailer_Responsibilites.pdf?language_id=1), [IC 35-45-4-2](https://iga.in.gov/ic/2026/Title_35/Article_45.pdf), [Indiana State Police guide](https://www.in.gov/isp/files/LE-Guide-Oct-2024.pdf), [Indiana Department of Revenue](https://www.in.gov/dor/files/dn01.pdf)
+
 ## Kentucky
 
 - **Club rules are local:** the Kentucky state statutes checked include no adult-club law and set no no-touch, distance or hours rule. Cities and counties license clubs and set those rules.
@@ -140,6 +167,17 @@ Sources: [720 ILCS 5/11-14](https://www.ilga.gov/legislation/ilcs/documents/0720
 - **For dancers:** the [new dancer training for Kentucky](dancer-training-kentucky.md#module-5-kentucky-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [Louisville Metro Code chapter 111](https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-10533), [KRS 529.010](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50287), [KRS 529.020](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=41843), [KRS 529.100](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=54991), [KRS 244.120](https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42520)
+
+## Louisiana
+
+- **Age 21 at liquor clubs:** entertainers whose breasts or buttocks are exposed must be 21 or older. The Fifth Circuit upheld the rule in 2018.
+- **Stage and distance:** those entertainers may perform only on a stage at least 18 inches high and at least 3 feet from the nearest customer.
+- **Touching and costumes:** clubs with a liquor permit may not allow touching of the breasts, buttocks, anus or genitals, or the display of nipples, pubic hair or genitals. Anyone who serves drinks or mingles with customers must stay covered.
+- **Drinks and prostitution:** a club can lose its permit for letting workers solicit drinks for a commission, or for allowing prostitution on the premises.
+- **Trafficking:** using anyone under 21 for commercial sex is trafficking, even without force. Strip clubs must post the national hotline in English, Louisiana French and Spanish, including in bathroom stalls.
+- **For dancers:** the [new dancer training for Louisiana](dancer-training-louisiana.md#module-5-louisiana-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [R.S. 26:90](https://legis.la.gov/legis/Law.aspx?d=156667), [R.S. 26:286](https://www.legis.la.gov/Legis/LawPrint.aspx?d=84686), [Doe v. Landry](https://www.ca5.uscourts.gov/Opinions/pub/17/17-30292-CV1.pdf), [R.S. 14:46.2](https://legis.la.gov/legis/law.aspx?d=320889), [R.S. 15:541.1](https://legis.la.gov/Legis/Law.aspx?d=814465)
 
 ## Maryland
 
@@ -221,6 +259,17 @@ Sources: [ABC Law 106](https://www.nysenate.gov/legislation/laws/ABC/106), [ABC 
 
 Sources: [G.S. 18B-1005.1](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_18B/GS_18B-1005.1.html), [14B NCAC 15B](https://www.abc.nc.gov/legal/subchapter-b-rulespdf/open), [G.S. Chapter 14 Article 26A](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_26A.html), [G.S. Chapter 14 Article 27](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_14/Article_27.html)
 
+## Oklahoma
+
+- **Liquor clubs:** the ABLE Commission can suspend and fine a club with a liquor license for permitting sex acts, fondling of private parts, nudity, or prostitution on the premises. Its rules also bar lewdness and immoral displays.
+- **Age 21 bars:** a licensed place where drinking is the main activity must post a sign at the entrance saying no one under 21 is permitted.
+- **Closing time:** no one but staff restocking or cleaning may stay in a bar area after the 2 a.m. closing time.
+- **Local rules:** we found no statewide touching or distance rule. Cities set their own.
+- **Trafficking hotline:** the Oklahoma Bureau of Narcotics runs its own human trafficking hotline.
+- **For dancers:** the [new dancer training for Oklahoma](dancer-training-oklahoma.md#module-5-oklahoma-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [ABLE Commission rules](https://www.oklahoma.gov/content/dam/ok/en/able-commission/documents/Title_45..pdf), [ABLE penalty schedule](https://www.oklahoma.gov/content/dam/ok/en/able-commission/documents/Penalty%20Schedule%20A%20-%20Redlined%20Revisions%20-%20Final.pdf), [Oklahoma Bureau of Narcotics](https://obndd.ok.gov/programs-services/human-trafficking)
+
 ## Oregon
 
 - **Few state rules:** Oregon's constitution protects free expression, and in 2005 its Supreme Court struck down the state law against sexual conduct in live public shows. There's no state license for adult clubs or dancers and no statewide no-touch or distance rule.
@@ -243,6 +292,62 @@ Sources: [ORS 167 annotations](https://www.oregonlegislature.gov/bills_laws/ors/
 - **For dancers:** the [new dancer training for Pennsylvania](dancer-training-pennsylvania.md#module-5-pennsylvania-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
 
 Sources: [68 Pa.C.S. Chapter 55](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=68&div=0&chpt=55), [18 Pa.C.S. 5902](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=18&div=0&chpt=59&sctn=2&subsctn=0), [18 Pa.C.S. Chapter 30](https://www.palegis.us/statutes/consolidated/view-statute?txtType=PDF&ttl=18&div=0&chpt=30), [PLCB unlawful activities](https://www.pa.gov/content/dam/copapwp-pagov/en/lcb/documents/licensing/resources-for-licensees/documents/plcb_2036_unlawful_activities.pdf), [Act 197 of 2012](https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2012/0/0197..HTM), [City of Philadelphia](https://www.phila.gov/2025-10-29-five-things-to-know-as-an-independent-contractor-working-in-philadelphia/)
+
+## Rhode Island
+
+- **Age:** no one under 18 may work in a commercial adult entertainment establishment, in any job.
+- **Local rules:** we found no statewide no-touch or distance rule. Cities and towns that issue Class B liquor licenses can limit or ban entertainment, and Providence licenses live entertainment.
+- **Prostitution:** a misdemeanor for both seller and buyer. Since July 2025, people who report a crime they witnessed or suffered can't be charged with prostitution connected to it.
+- **Sexual servitude:** coercing an adult into commercial sex is a felony with up to 20 years in prison, and up to 50 years when the victim is a minor.
+- **Trafficking signs:** strip clubs and other sexually oriented businesses must post the human trafficking awareness sign with hotline information.
+- **For dancers:** the [new dancer training for Rhode Island](dancer-training-rhode-island.md#module-5-rhode-island-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [R.I. Gen. Laws 28-3-9.1](https://webserver.rilegislature.gov/Statutes/TITLE28/28-3/28-3-9.1.htm), [R.I. Gen. Laws 3-7-7.3](https://webserver.rilegislature.gov/Statutes/TITLE3/3-7/3-7-7.3.htm), [R.I. Gen. Laws 11-34.1-15](https://webserver.rilegislature.gov/Statutes/TITLE11/11-34.1/11-34.1-15.htm), [R.I. Gen. Laws 11-67.1-20](https://webserver.rilegislature.gov/Statutes/TITLE11/11-67.1/11-67.1-20.htm)
+
+## South Carolina
+
+- **Under 18:** employing anyone under 18 to appear in sexually explicit nudity in public, topless included, is a felony, and a mistake about age is no defense.
+- **Beer and wine permits:** clubs may not knowingly permit lewd, immoral or improper entertainment, including exposed genitals, pubic area or buttocks cavity. A first violation is a $2,500 fine, and repeat violations can suspend or revoke the permit.
+- **Local rules:** we found no statewide no-touch or distance rule. Cities and counties set their own.
+- **Prostitution:** rewritten in 2026. Selling sex is a misdemeanor, minors are immune, and people who were coerced or trafficked have a defense. Buyers face higher fines.
+- **Trafficking posters:** adult businesses with nude or seminude performers must post the National Human Trafficking Hotline poster.
+- **For dancers:** the [new dancer training for South Carolina](dancer-training-south-carolina.md#module-5-south-carolina-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [S.C. Code 61-4-580](https://www.scstatehouse.gov/code/t61c004.php), [S.C. Code Title 16 Chapter 15](https://www.scstatehouse.gov/code/t16c015.php), [South Carolina Attorney General](https://www.scag.gov/human-trafficking/awareness-prevention-education)
+
+## Tennessee
+
+- **No state income tax:** Tennessee has no state income tax on earned income.
+- **Adult cabaret:** topless, exotic and similar dancing that is harmful to minors may not take place on public property or anywhere someone who isn't an adult could see it.
+- **Statewide registration law:** Tennessee has an Adult-Oriented Establishment Registration Act. This guide couldn't read its current text on the state's official code site, so ask your club what it requires.
+- **Sex for money:** paying for sex is a crime (patronizing prostitution).
+- **Trafficking:** the Tennessee Bureau of Investigation runs a 24/7 state human trafficking hotline.
+- **For dancers:** the [new dancer training for Tennessee](dancer-training-tennessee.md#module-5-tennessee-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Blount Pride, Inc. v. Desmond](https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2025/pr25-54-opinion.pdf), [1998 Public Chapter 1090](https://sharetngov.tnsosfiles.com/sos/acts/100/pub/PUBC1090.htm), [TBI human trafficking response guide](https://www.tn.gov/content/dam/tn/tbi/documents/TBI%20HT%20Response%20Guide.pdf), [Tennessee Department of Revenue GEN-34](https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding)
+
+## Utah
+
+- **Bars and taverns only:** seminude dancing is allowed only at a club with a bar or tavern license. No nudity, no sex acts, and dancers perform only on an approved stage.
+- **No touching:** dancers may not touch customers, and customers may not touch dancers or put tips on or in a costume.
+- **Age 21:** no one under 21 may be inside a bar or tavern with seminude dancers. Off stage, dancers must cover up from the top of the breast to the knee.
+- **Salt Lake City:** everyone who works at a sexually oriented business needs a city employee license. At a seminude dancing bar, the stage must be at least 3 feet from customers.
+- **Prostitution:** sexual activity for a fee, including touching the genitals or breast to arouse, is a class B misdemeanor. Offering or agreeing is sexual solicitation.
+- **Trafficking:** a commercial sex act or sexually explicit performance through force, fraud or coercion is a felony. With anyone under 18, no force is needed.
+- **For dancers:** the [new dancer training for Utah](dancer-training-utah.md#module-5-utah-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Utah Code 32B-1-505](https://le.utah.gov/xcode/Title32B/Chapter1/C32B-1-S505_2017050920170509.html), [Utah Code 32B-1-102](https://le.utah.gov/xcode/Title32B/Chapter1/C32B-1-S102_2026050620260506.pdf), [Salt Lake City Code chapter 5.61](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-47289), [Utah Code Title 76, Chapter 5d](https://le.utah.gov/xcode/Title76/Chapter5D/C76-5d_2025050720250507.pdf), [Utah Code 76-5-308.1](https://le.utah.gov/xcode/Title76/Chapter5/C76-5-S308.1_2026050620260506.xml)
+
+## Virginia
+
+- **Liquor clubs:** a club with a mixed beverage license may not allow striptease acts, or anyone connected with the business to appear nude or partially nude. Entertainers must fully cover the genitals, pubic hair, buttocks and the breast below the top of the areola, even on stage. Violations are a Class 1 misdemeanor.
+- **No fondling:** at any club with an ABC license, no one may fondle or caress their own or another person's breast, genitals or buttocks, and no real or simulated sex acts are allowed.
+- **Beer and wine clubs:** a dancer on a stage with no body contact with customers may show more, but never the genitals, pubic hair, anus or areola.
+- **Age:** child labor law bars anyone under 18 from working at most places that sell alcohol to drink on site. We found no statewide age rule for customers.
+- **Trafficking notices:** businesses with striptease or topless entertainment must post the human trafficking hotline notice.
+- **For dancers:** the [new dancer training for Virginia](dancer-training-virginia.md#module-5-virginia-law-in-plain-words) explains these rules in plain words, with what they mean on a shift.
+
+Sources: [Va. Code 4.1-325](https://law.lis.virginia.gov/vacode/title4.1/chapter3/section4.1-325/), [3VAC5-50-140](https://law.lis.virginia.gov/admincode/title3/agency5/chapter50/section140/), [Va. Code 40.1-100](https://law.lis.virginia.gov/vacode/title40.1/chapter5/section40.1-100/), [Va. Code 40.1-11.3](https://law.lis.virginia.gov/vacode/title40.1/chapter1/section40.1-11.3/)
 
 ## Washington
 
