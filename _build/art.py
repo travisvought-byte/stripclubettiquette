@@ -1,13 +1,16 @@
-"""Draws the stick-figure pictures for the new dancer training.
+"""Draws the stick-figure pictures for the new dancer training and the main pages.
 
 Run by hand after changing a picture:  python3 _build/art.py
-It writes _build/static/assets/training/*.svg. Each picture carries its own
+It writes _build/static/assets/training/*.svg (the training) and
+_build/static/assets/art/*.svg (the home page and the start pages). Each picture carries its own
 light and dark colors, so it follows the reader's color scheme. The alt text
-and caption live in training/template.md, next to where each picture is used.
+and caption live in training/template.md for the training, and in ROLES and
+home_page() in build.py for the main pages.
 """
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent / "static/assets/training"
+ART = Path(__file__).resolve().parent / "static/assets/art"
 
 STYLE = """<style>
 .k{fill:none;stroke:#1c1a24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
@@ -36,10 +39,12 @@ STYLE = """<style>
 </style>"""
 
 
-def svg(name, w, h, body):
+def svg(name, w, h, body, out=None):
+    out = out or OUT
+    out.mkdir(parents=True, exist_ok=True)
     text = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
             f"{STYLE}{''.join(body)}</svg>\n")
-    (OUT / f"{name}.svg").write_text(text, encoding="utf-8")
+    (out / f"{name}.svg").write_text(text, encoding="utf-8")
 
 
 def face(x, hy, mood="smile"):
@@ -316,4 +321,37 @@ svg("think", 480, 210, [
     label(336, 61, "What would you do?", "tb"),
 ])
 
-print("Wrote", len(list(OUT.glob("*.svg"))), "pictures to", OUT)
+# Main pages: the home page and the start pages for visitors and the curious.
+svg("welcome", 560, 240, [
+    person(110, 205, "customer", left=(-22, 30), right=(26, -34), mood="grin"),
+    person(280, 205, "dancer", left=(-26, -34), right=(26, -34), mood="grin"),
+    person(450, 205, "staff", left=(-26, -34), right=(22, 30), mood="grin"),
+    star(195, 60, 8, "fd"), star(365, 52, 7, "fs"), heart(280, 30, 0.9, "fd"),
+    label(110, 232, "Customers", "ts"), label(280, 232, "Dancers", "ts"), label(450, 232, "Club staff", "ts"),
+], ART)
+
+checks = []
+for i, text in enumerate(["ID", "Cash and a budget", "Ask the prices first"]):
+    y = 70 + i * 50
+    checks.append(f'<rect class="k thin fp" x="250" y="{y-16}" width="24" height="24" rx="4"/>' + check(262, y - 4))
+    checks.append(f'<text class="t" x="288" y="{y+1}">{text}</text>')
+svg("visit", 520, 240, [
+    person(120, 215, "customer", left=(-22, 30), right=(100, -8), mood="smile"),
+    hand(222, 119),
+    '<rect class="k fw" x="228" y="24" width="270" height="176" rx="12"/>',
+    label(363, 46, "Before you go", "tb"),
+    *checks,
+], ART)
+
+svg("learn", 520, 240, [
+    person(110, 215, "customer", left=(-22, 30), right=(70, -30), mood="o"),
+    '<path class="k" d="M180 97l26 -12"/><circle class="k fp" cx="226" cy="70" r="24"/>',
+    '<rect class="k fp" x="266" y="24" width="240" height="176" rx="12"/>',
+    '<path class="k thin" d="M286 170h200"/>',
+    '<rect class="k fv" x="300" y="120" width="28" height="50"/><rect class="k fm" x="346" y="90" width="28" height="80"/>'
+    '<rect class="k fw" x="392" y="60" width="28" height="110"/><rect class="k fr" x="438" y="104" width="28" height="66"/>',
+    label(386, 48, "Where the facts come from", "ts"),
+    label(386, 194, "Every claim has a source", "ts"),
+], ART)
+
+print("Wrote", len(list(OUT.glob("*.svg"))) + len(list(ART.glob("*.svg"))), "pictures")

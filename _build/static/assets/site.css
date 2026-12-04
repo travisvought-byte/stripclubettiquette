@@ -286,3 +286,16 @@ details.reveal > p { margin: 0 0 0.6rem; padding: 0.5rem 0.75rem; background: va
 .mark-done button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.4rem 1rem; border: 2px solid var(--ok); border-radius: 999px; background: var(--paper); color: var(--ok); font: inherit; font-weight: 700; cursor: pointer; }
 .mark-done button[aria-pressed="true"] { background: var(--ok); color: var(--paper); }
 @media print { .listen, .mark-done, .rail { display: none !important; } .training { display: block; } }
+
+/* Main pages: a lighter version of the training's look. A colored stripe on
+   section headings, and a stick-figure picture beside the page title. */
+#main h2 { position: relative; padding-left: 0.85rem; }
+#main h2::before { content: ""; position: absolute; left: 0; top: 0.65rem; bottom: 0.15rem; width: 5px; border-radius: 3px; background: linear-gradient(var(--link), var(--green)); }
+#main .lessons > h2, #main .callout h2 { padding-left: 0.6rem; }
+#main .lessons > h2::before, #main .callout h2::before { content: none; }
+#main .callout h2 { padding-left: 0; }
+.role-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }
+.role-head > div { flex: 1 1 20rem; min-width: 0; }
+.role-art { flex: 0 1 18rem; width: 18rem; max-width: 100%; height: auto; padding: 0.4rem; box-sizing: border-box; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
+@media (max-width: 40rem) { .role-art { flex-basis: 100%; width: 100%; max-width: 22rem; margin: 0 auto 0.5rem; } }
+@media print { .role-art { display: none; } #main h2::before { content: none; } }
