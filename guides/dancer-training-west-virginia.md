@@ -4,6 +4,8 @@ A free training for dancers starting out in West Virginia: how the money works, 
 
 This is the West Virginia version. Dancing somewhere else? [Pick your state](dancer-training.md).
 
+<p class="tip">First night, or 18 to 20 and brand new? Start with <a href="baby-stripper.md">Baby stripper: start here</a>: three things to know, in about two minutes.</p>
+
 ## How this training works
 
 - Seven short modules, about 10 minutes each, then scenarios, a quiz and a first-week checklist.

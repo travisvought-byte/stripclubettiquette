@@ -2,7 +2,9 @@
 
 Your rights at work, what fair treatment looks like, and where to get help. This is general information, not legal advice. Laws differ by state, so check the linked source or talk to a lawyer before you act.
 
-New to dancing? Start with the [new dancer training](dancer-training.md) for your state: how the money works, what customers are paying for, your boundaries, and your state's law.
+<p class="tip">First night, or 18 to 20 and brand new? Start with <a href="baby-stripper.md">Baby stripper: start here</a>: three things to know, in about two minutes.</p>
+
+New to dancing? Take the [new dancer training](dancer-training.md) for your state: how the money works, what customers are paying for, your boundaries, and your state's law.
 
 ## Get help now
 
