@@ -142,12 +142,18 @@
       });
     }
   }
-  // Read aloud. Uses the browser's own voice; nothing plays until the reader
-  // presses Listen. It reads the visible text from where the reader is on the
-  // page and highlights each sentence as it goes.
+  // Read aloud. Nothing plays until the reader presses Listen. It reads the
+  // visible text from where the reader is on the page and highlights each
+  // sentence as it goes. Training modules that have recorded narration
+  // (assets/audio/, made by _build/narrate.py) play that recording; everything
+  // else uses the browser's own voice.
   var listen = document.querySelector(".listen");
-  if (listen && "speechSynthesis" in window && window.SpeechSynthesisUtterance) {
-    var synth = window.speechSynthesis;
+  var hasSpeech = "speechSynthesis" in window && !!window.SpeechSynthesisUtterance;
+  var pageName = location.pathname.split("/").pop() || "index.html";
+  if (!/\.html$/.test(pageName)) { pageName += ".html"; }
+  var mayHaveAudio = typeof window.Audio === "function" && !!window.fetch && /^dancer-training-/.test(pageName);
+  if (listen && (hasSpeech || mayHaveAudio)) {
+    var synth = hasSpeech ? window.speechSynthesis : null;
     var playBtn = listen.querySelector("[data-listen-play]");
     var stopBtn = listen.querySelector("[data-listen-stop]");
     var rateSel = listen.querySelector("[data-listen-rate]");
@@ -157,12 +163,15 @@
     var canMark = window.CSS && CSS.highlights && window.Highlight;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var list = null, at = 0, run = 0, state = "stopped", marked = null;
+    var manifest = null, tracks = {}, audio = null, track = null, waiting = null;
     try { var saved = localStorage.getItem("listen-rate"); if (saved) { rateSel.value = saved; } } catch (err) { /* storage blocked */ }
+    var rate = function () { return parseFloat(rateSel.value) || 1; };
+    var keyOf = function (t) { return t.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 32); };
 
     var collect = function () {
       var out = [];
       var walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
-      var group = null;
+      var group = null, sec = null;
       var flush = function () {
         if (!group) { return; }
         var text = group.text;
@@ -175,7 +184,7 @@
           var r = document.createRange();
           var a = locate(group.map, s), b = locate(group.map, s + t.length);
           r.setStart(a.node, a.off); r.setEnd(b.node, b.off);
-          out.push({ text: t, range: r, el: group.el });
+          out.push({ text: t, range: r, el: group.el, sec: group.sec });
         }
         group = null;
       };
@@ -188,17 +197,42 @@
       var n;
       while ((n = walker.nextNode())) {
         var p = n.parentElement;
-        if (!p || p.closest(SKIP)) { continue; }
+        if (!p) { continue; }
+        var h2 = p.closest("h2[id]");
+        if (h2) { sec = h2.id; }
+        if (p.closest(SKIP)) { continue; }
         var d = p.closest("details");
         if (d && (!d.open || p.closest("summary"))) { continue; }
         var el = p.closest(BLOCKS) || main;
         if (group && group.el !== el) { flush(); }
-        if (!group) { group = { el: el, text: "", map: [] }; }
+        if (!group) { group = { el: el, text: "", map: [], sec: sec }; }
         group.map.push({ node: n, start: group.text.length });
         group.text += n.data;
       }
       flush();
       return out;
+    };
+    // Match each recorded sentence to a sentence on the page, so the page can
+    // highlight along. A recording that no longer matches the page is not used.
+    var buildTracks = function () {
+      tracks = {};
+      if (!manifest) { return; }
+      var secs = manifest.pages[pageName];
+      Object.keys(secs).forEach(function (sec) {
+        var f = manifest.files[secs[sec]];
+        if (!f || !f.keys || !f.starts) { return; }
+        var idx = [];
+        list.forEach(function (it, i) { if (it.sec === sec) { idx.push(i); } });
+        if (!idx.length) { return; }
+        var map = [], p = 0, hits = 0;
+        f.keys.forEach(function (k) {
+          var found = -1;
+          for (var q = p; q < idx.length && q < p + 8; q += 1) { if (keyOf(list[idx[q]].text) === k) { found = q; break; } }
+          if (found === -1) { map.push(null); } else { map.push(idx[found]); p = found + 1; hits += 1; }
+        });
+        if (hits < 0.8 * Math.max(f.keys.length, idx.length)) { return; }
+        tracks[sec] = { src: "assets/audio/" + secs[sec] + ".mp3", starts: f.starts, map: map, last: idx[idx.length - 1] };
+      });
     };
     var unmark = function () {
       if (canMark) { CSS.highlights.delete("listen"); }
@@ -227,18 +261,87 @@
       playBtn.querySelector("use").setAttribute("href", "assets/icons.svg#" + (playing ? "pause" : "speaker"));
       stopBtn.hidden = state === "stopped";
     };
+    // Plays from sentence `at`: the recording where this part has one, else the browser's voice.
+    var play = function () {
+      while (at < list.length) {
+        var t = tracks[list[at].sec];
+        if (t) { playTrack(t); return; }
+        if (synth) { speak(); return; }
+        at += 1;
+      }
+      stop();
+    };
     var speak = function () {
-      if (at >= list.length) { stop(); return; }
       var token = run;
       var item = list[at];
       var u = new SpeechSynthesisUtterance(item.text);
       var v = voice();
       if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = "en-US"; }
-      u.rate = parseFloat(rateSel.value) || 1;
+      u.rate = rate();
       u.onstart = function () { if (token === run) { mark(item); } };
-      u.onend = function () { if (token === run && state === "playing") { at += 1; speak(); } };
-      u.onerror = function () { if (token === run && state === "playing") { at += 1; speak(); } };
+      u.onend = function () { if (token === run && state === "playing") { at += 1; play(); } };
+      u.onerror = function () { if (token === run && state === "playing") { at += 1; play(); } };
       synth.speak(u);
+    };
+    var playTrack = function (t) {
+      var j0 = -1;
+      for (var j = 0; j < t.map.length; j += 1) { if (t.map[j] !== null && t.map[j] >= at) { j0 = j; break; } }
+      if (j0 === -1) { at = t.last + 1; play(); return; }
+      track = t;
+      at = t.map[j0];
+      mark(list[at]);
+      var token = run;
+      var seek = function () {
+        if (token !== run) { return; }
+        try { audio.currentTime = t.starts[j0] || 0; } catch (err) { /* not seekable yet */ }
+      };
+      if (audio.getAttribute("src") !== t.src) {
+        audio.setAttribute("src", t.src);
+        waiting = seek;
+      } else { seek(); }
+      // play() is called straight away, inside the press, so phones allow it.
+      audio.playbackRate = rate();
+      var pr = audio.play();
+      if (pr && pr.catch) { pr.catch(function () { if (token === run) { failTrack(); } }); }
+    };
+    var failTrack = function () {
+      if (!track) { return; }
+      delete tracks[list[at].sec];
+      track = null;
+      if (state === "playing") { play(); }
+    };
+    var ensureAudio = function () {
+      if (audio || !mayHaveAudio) { return; }
+      audio = new Audio();
+      audio.preload = "auto";
+      audio.addEventListener("loadedmetadata", function () { var w = waiting; waiting = null; if (w) { w(); } });
+      audio.addEventListener("timeupdate", function () {
+        if (!track || state !== "playing") { return; }
+        var now = audio.currentTime + 0.05, j = 0;
+        while (j + 1 < track.starts.length && track.starts[j + 1] <= now) { j += 1; }
+        while (j > 0 && track.map[j] === null) { j -= 1; }
+        var d = track.map[j];
+        if (d !== null && d !== at) { at = d; mark(list[d]); }
+      });
+      audio.addEventListener("ended", function () {
+        if (!track || state !== "playing") { return; }
+        at = track.last + 1; track = null; play();
+      });
+      audio.addEventListener("error", function () { if (state === "playing") { failTrack(); } });
+    };
+    var loadManifest = function () {
+      if (!mayHaveAudio || manifest !== null) { return; }
+      manifest = false;
+      window.fetch("assets/audio/manifest.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
+        if (m && m.pages && m.pages[pageName] && m.files) {
+          manifest = m;
+          if (list) { buildTracks(); }
+          var credit = document.createElement("span");
+          credit.className = "listen-credit";
+          credit.textContent = "Voice by ElevenLabs";
+          listen.appendChild(credit);
+        }
+      }).catch(function () { /* no recordings; the browser's voice reads it */ });
     };
     var startAt = function () {
       for (var i = 0; i < list.length; i += 1) {
@@ -246,24 +349,39 @@
       }
       return 0;
     };
+    var halt = function () {
+      if (synth) { synth.cancel(); }
+      if (audio) { audio.pause(); }
+    };
     var stop = function () {
-      run += 1; state = "stopped"; at = 0; list = null;
-      synth.cancel(); unmark(); setButton(false);
+      run += 1; state = "stopped"; at = 0; list = null; track = null; waiting = null;
+      halt(); unmark(); setButton(false);
     };
     playBtn.addEventListener("click", function () {
       if (state === "playing") {
-        run += 1; state = "paused"; synth.cancel(); setButton(false); return;
+        run += 1; state = "paused"; halt(); setButton(false); return;
       }
-      if (!list) { list = collect(); at = startAt(); }
-      run += 1; state = "playing"; synth.cancel(); setButton(true); speak();
+      ensureAudio();
+      var resume = state === "paused" && track && audio && audio.getAttribute("src") === track.src && audio.currentTime > 0;
+      if (!list) { list = collect(); at = startAt(); buildTracks(); }
+      run += 1; state = "playing"; setButton(true);
+      if (resume) {
+        audio.playbackRate = rate();
+        var token = run, pr = audio.play();
+        if (pr && pr.catch) { pr.catch(function () { if (token === run) { failTrack(); } }); }
+        return;
+      }
+      halt(); track = null; play();
     });
     stopBtn.addEventListener("click", stop);
     rateSel.addEventListener("change", function () {
       try { localStorage.setItem("listen-rate", rateSel.value); } catch (err) { /* storage blocked */ }
-      if (state === "playing") { run += 1; synth.cancel(); speak(); }
+      if (audio) { audio.playbackRate = rate(); }
+      if (state === "playing" && !track && synth) { run += 1; synth.cancel(); speak(); }
     });
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && state !== "stopped") { stop(); } });
-    window.addEventListener("pagehide", function () { synth.cancel(); });
+    window.addEventListener("pagehide", halt);
+    loadManifest();
     listen.hidden = false;
   }
 
