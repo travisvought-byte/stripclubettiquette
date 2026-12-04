@@ -64,6 +64,10 @@ Train every server and bartender in responsible service. It cuts violence and li
 
 Give dancers a way to report problems that doesn't run through the person they're reporting, and give written reasons when you let someone go.
 
+### 10. Orient every new dancer
+
+On the first shift, walk new dancers through the fee schedule, the house rules, security and how to report a problem. Ohio clubs can hand them the free [new dancer training](dancer-training-ohio.md), which covers the money, customers, boundaries and Ohio law. Pair it with the [new dancer checklist](model-policies.md#new-dancer-checklist).
+
 ## How this directory rates you, and how to improve your listing
 
 - Ratings come from public records: court cases, permit actions, criminal cases, and your own published policies. See [METHODOLOGY.md](../METHODOLOGY.md).

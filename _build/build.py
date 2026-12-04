@@ -222,7 +222,7 @@ ROLES = OrderedDict([
         "groups": [
             ("Start here", [
                 ("operators.html#why-this-matters-to-your-bottom-line", "dollar", "Why it pays", "What wage suits and bad nights cost a club"),
-                ("operators.html#the-playbook", "list", "The playbook", "Nine practices that cut risk"),
+                ("operators.html#the-playbook", "list", "The playbook", "Ten practices that cut risk"),
                 ("standard.html", "checkbox", "Club Safety Standard", "The checklist any club can meet"),
                 ("model-policies.html", "file", "Model policies", "A policy and procedure template to adopt"),
                 ("whats-working.html", "check-circle", "What's working", "Fee rules, safety steps and business models with a record"),
@@ -234,6 +234,7 @@ ROLES = OrderedDict([
                 ("about.html#corrections", "file", "Correct or respond", "Fix a listing or answer a record"),
             ]),
             ("Protect your dancers", [
+                ("dancer-training-ohio.html", "checkbox", "Train new dancers", "A free Ohio onboarding training to hand every new hire"),
                 ("model-policies.html#roles-and-responsibilities", "person", "Roles and responsibilities", "Safety duties for owners, managers, security, house moms, DJs and bar staff"),
                 ("model-policies.html#3-customer-conduct-warnings-ejection-and-bans", "octagon", "Customer conduct and bans", "Warnings, removal and the ban list"),
                 ("model-policies.html#5-incident-reports-and-records", "file", "Incident reports", "What to write down, and the form"),
@@ -265,6 +266,7 @@ ROLES = OrderedDict([
             ("How it works", [
                 ("how-clubs-work.html", "dollar", "How clubs work", "Who earns what, and where the money goes"),
                 ("how-clubs-work.html#the-contractor-vs-employee-fight", "scale", "The contractor fight", "Why clubs keep ending up in court"),
+                ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "The job from a dancer's side: money, customers, boundaries and the law"),
                 ("laws.html", "scale", "Laws by state", "What each state allows and requires"),
                 ("laws.html#the-age-21-debate", "person", "The age-21 debate", "Laws raising the minimum age to dance"),
                 ("whats-working.html", "check-circle", "What's working", "What the record shows helps dancers and clubs"),
@@ -1344,11 +1346,13 @@ def dancer_reports_section(c):
     else:
         inner = (f"<p>Not enough reports yet. We show dancers' numbers for a club once {DANCER_REPORT_MIN} dancers "
                  f"have reported in the last {DANCER_REPORT_MONTHS} months.</p>")
+    ohio_training = ('<p>New to dancing in Ohio? Start with the <a href="dancer-training-ohio.html">new dancer training</a>.</p>\n'
+                     if c["state"] == "OH" else "")
     return f"""<section aria-labelledby="dancers-say">
 <h2 id="dancers-say">What dancers report</h2>
 {inner}
 <p><a href="{report_link(c)}">Dance here? Report this club's fees anonymously</a></p>
-</section>"""
+{ohio_training}</section>"""
 
 
 def report_link(c):
@@ -1491,7 +1495,9 @@ def state_page(st):
     else:
         laws = (f"<p>We haven't written up {e(name)}'s laws yet. Start with "
                 f'<a href="laws.html#federal-baseline">the federal rules that apply everywhere</a>.</p>')
-    extra = '<p>More on Ohio: <a href="ohio.html">our Ohio research notes</a>.</p>' if st == "OH" else ""
+    extra = ('<p>Dancing in Ohio? Start with the <a href="dancer-training-ohio.html">new dancer training</a>: '
+             'money, customers, boundaries and Ohio law.</p>'
+             '<p>More on Ohio: <a href="ohio.html">our Ohio research notes</a>.</p>') if st == "OH" else ""
     records = ""
     if n_recs:
         records = (f'<section aria-labelledby="recs-h"><h2 id="recs-h">Public records</h2>'
@@ -1627,6 +1633,7 @@ def dancer_pay_page():
     body = f"""
 <h1>House fees and dancer pay</h1>
 <p class="lead">What clubs have charged dancers to work: house fees, required tips to staff, fines and quotas, by state. The numbers come from state law, court records and the news. A number from a lawsuit is what the dancers alleged, unless a court found it.</p>
+<p>New to dancing? The <a href="dancer-training-ohio.html#module-2-how-the-money-works">new dancer training for Ohio</a> shows how to work out your break-even and what to get in writing.</p>
 <div class="callout">{icon("scale")}<p><b>How to read this page.</b> &ldquo;Alleged in a lawsuit&rdquo; is the dancers' claim, not a finding. A settlement isn't an admission. &ldquo;Court finding&rdquo; is what a court ruled. &ldquo;Dancers' account&rdquo; is what dancers told reporters or a dancer group. No dancers are named here.</p></div>
 
 <section aria-labelledby="wa-h">
@@ -1809,7 +1816,7 @@ def about_page():
 
 <h2 id="what">What we do</h2>
 <ul>
-<li>Plain-English guides on <a href="etiquette.html">etiquette</a>, <a href="dancers.html">dancer rights</a>, <a href="trafficking.html">trafficking</a> and <a href="laws.html">the law</a>.</li>
+<li>Plain-English guides on <a href="etiquette.html">etiquette</a>, <a href="dancers.html">dancer rights</a>, <a href="trafficking.html">trafficking</a> and <a href="laws.html">the law</a>, and a <a href="dancer-training-ohio.html">new dancer training for Ohio</a>.</li>
 <li>A <a href="directory.html">directory</a> of clubs with a <a href="records.html">public record</a> of how they operate: lawsuits, settlements, permit actions and convictions, each linked to its source.</li>
 <li>A <a href="standard.html">Club Safety Standard</a> any club can meet, and a <a href="method.html">rating method</a> that judges clubs on records, not rumor.</li>
 </ul>

@@ -14,6 +14,7 @@ Last updated: November 22, 2026
 - [ORC 5502.63](https://codes.ohio.gov/ohio-revised-code/section-5502.63): the state encourages, but doesn't require, adult entertainment establishments to post the human trafficking hotline poster.
 - Local licensing and zoning vary. Example: [Cincinnati Code Chapter 899](https://www.cincinnati-oh.gov/finance/linkservid/8D35B185-003D-BB43-494824B44B44EAA1/showMeta/0/).
 - More in [guides/laws-by-state.md](../guides/laws-by-state.md#ohio).
+- For dancers, in plain words: [new dancer training, Ohio law module](../guides/dancer-training-ohio.md#module-5-ohio-law-in-plain-words).
 
 ## Best sources for verifying clubs
 

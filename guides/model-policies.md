@@ -175,7 +175,7 @@ The full list is in [Stop trafficking](human-trafficking.md#signs-to-watch-for).
 | First aid | Security and managers | Within 30 days of hire, then on the certification schedule |
 | Responsible alcohol service | Bartenders and servers | Before serving, as your state requires |
 
-Washington requires the trafficking, harassment and assault, de-escalation and first-aid training for all non-dancer staff, repeated at least every two years, and lets dancers opt in. Yearly is better. The U.S. Department of Homeland Security's Blue Campaign has online trafficking-awareness courses, including one for the general public. Keep a signed record of who completed what, and when.
+Washington requires the trafficking, harassment and assault, de-escalation and first-aid training for all non-dancer staff, repeated at least every two years, and lets dancers opt in. Yearly is better. The U.S. Department of Homeland Security's Blue Campaign has online trafficking-awareness courses, including one for the general public. For dancers' own orientation in Ohio, hand new hires the free [new dancer training](dancer-training-ohio.md): fees, boundaries, Ohio law and safety. Keep a signed record of who completed what, and when.
 
 ### 10. Complaints, no retaliation and firing
 
@@ -241,6 +241,7 @@ Washington requires the trafficking, harassment and assault, de-escalation and f
 - [ ] Told who to report problems to, including the second contact
 - [ ] Told security will walk them to their car on request
 - [ ] Given the hotline numbers
+- [ ] Given a plain-language orientation to the job. In Ohio, use the free [new dancer training](dancer-training-ohio.md).
 
 ## Sources
 
