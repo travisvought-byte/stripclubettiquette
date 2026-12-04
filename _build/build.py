@@ -1727,6 +1727,7 @@ def home_page():
     doors = [(href, ic, t, sub) for href, (ic, t, sub) in ((h, r["door"]) for h, r in ROLES.items())]
     door_html = tiles(doors, "tiles doors")
     more_html = tiles([
+        ("dancer-training-ohio.html", "checkbox", "New dancer training: Ohio", "Money, customers, boundaries and Ohio law, in seven short modules"),
         ("directory.html", "list", "Club directory", f"{len(CLUBS)} clubs with sources and public records"),
         ("trafficking.html", "shield", "Stop trafficking", "The signs, and what to do when you see them"),
         ("stay-away.html", "octagon", "Places to stay away from", "Closed or convicted over trafficking, with sources"),
