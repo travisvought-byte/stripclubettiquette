@@ -1,0 +1,50 @@
+name: Print booklets
+
+# Rebuilds the pocket booklets of the new dancer training (print/pamphlet.py)
+# whenever the training, the booklet code or the drawings change on main, so a
+# new state gets its PDFs without anyone running the script. Commits the PDFs
+# to _build/static/print/ and then publishes the site, because a push made by
+# this workflow doesn't start other workflows on its own.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["training/**", "print/**", "_build/static/assets/training/**", "_build/static/assets/art/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: print
+  cancel-in-progress: false
+
+jobs:
+  booklets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Make the booklets
+        run: |
+          pip install -r print/requirements.txt
+          python3 print/pamphlet.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save them and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A _build/static/print
+          if git diff --cached --quiet; then
+            echo "The booklets are up to date."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update the printable training booklets"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep 5
+          done
+          gh workflow run site.yml --ref main
