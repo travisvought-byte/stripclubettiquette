@@ -916,7 +916,21 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
 """
 
 
+_PIC_V = {}
+
+
+def _pic_v(m):
+    """Tag a picture with a short hash of its file, so a redrawn picture shows at once."""
+    rel = m.group(2)
+    if rel not in _PIC_V:
+        f = STATIC / rel
+        _PIC_V[rel] = hashlib.sha256(f.read_bytes()).hexdigest()[:10] if f.is_file() else ""
+    v = _PIC_V[rel]
+    return f'{m.group(1)}{rel}?v={v}"' if v else m.group(0)
+
+
 def write(name, content):
+    content = re.sub(r'(src=")(assets/(?:training|art)/[\w-]+\.svg)"', _pic_v, content)
     path = OUT / name
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")

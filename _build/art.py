@@ -7,6 +7,7 @@ light and dark colors, so it follows the reader's color scheme. The alt text
 and caption live in training/template.md for the training, and in ROLES and
 home_page() in build.py for the main pages.
 """
+import math
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent / "static/assets/training"
@@ -62,16 +63,96 @@ def face(x, hy, mood="smile"):
     return eyes + mouths[mood]
 
 
-def person(x, fy, role="dancer", left=(-22, 30), right=(22, 30), mood="smile", lean=0):
-    """A stick figure standing with its feet at y=fy. Arms are (dx, dy) from the shoulder."""
+def cap(hx, hy):
+    """Hair over the top of the head, stopping just above the eyes."""
+    return f'<path class="fd" d="M{hx-12.6} {hy-6}A14 14 0 0 1 {hx+12.6} {hy-6}z"/>'
+
+
+def hair(style, hx, hy):
+    """A dancer's hair, a different silly style in each picture. Returns (behind, front):
+    'behind' is drawn before the head (the face covers it), 'front' after it."""
+    if style == "poof":  # a giant cloud
+        dots = [(17, a) for a in range(-180, 1, 30)] + [(27, a) for a in (-150, -120, -90, -60, -30)]
+        behind = "".join(f'<circle class="fd" cx="{hx + r * math.cos(math.radians(a)):.1f}" '
+                         f'cy="{hy + r * math.sin(math.radians(a)):.1f}" r="11"/>' for r, a in dots)
+        return behind, cap(hx, hy)
+    if style == "beehive":  # far too tall, and a bee has moved in
+        behind = (f'<path class="fd" d="M{hx-14} {hy-2}C{hx-21} {hy-40} {hx-12} {hy-64} {hx} {hy-64}'
+                  f'C{hx+12} {hy-64} {hx+21} {hy-40} {hx+14} {hy-2}z"/>'
+                  f'<path class="k thin" d="M{hx-9} {hy-26}q9 6 18 0M{hx-8} {hy-40}q8 5 16 0M{hx-6} {hy-52}q6 4 12 0"/>')
+        bee = (f'<path class="k thin dash" d="M{hx+10} {hy-60}q14 -12 22 -2"/>'
+               f'<ellipse class="k thin fp" cx="{hx+34}" cy="{hy-70}" rx="4" ry="3"/>'
+               f'<ellipse class="k thin fp" cx="{hx+40}" cy="{hy-70}" rx="4" ry="3"/>'
+               f'<ellipse class="k thin fw" cx="{hx+37}" cy="{hy-63}" rx="6" ry="4.5"/>'
+               f'<path class="k thin" d="M{hx+36} {hy-67}v8"/>')
+        return behind, cap(hx, hy) + bee
+    if style == "spacebuns":
+        behind = (f'<circle class="fd" cx="{hx-12}" cy="{hy-13}" r="9"/>'
+                  f'<circle class="fd" cx="{hx+12}" cy="{hy-13}" r="9"/>')
+        return behind, cap(hx, hy)
+    if style == "pony":  # a ponytail that sprays up like a fountain
+        front = (cap(hx, hy) +
+                 f'<path class="d" d="M{hx} {hy-16}Q{hx-8} {hy-46} {hx-19} {hy-22}'
+                 f'M{hx} {hy-16}Q{hx-2} {hy-50} {hx+5} {hy-46}'
+                 f'M{hx} {hy-16}Q{hx+5} {hy-46} {hx+12} {hy-27}"/>'
+                 f'<ellipse class="k thin fw" cx="{hx}" cy="{hy-16}" rx="6" ry="3.5"/>')
+        return "", front
+    if style == "pigtails":  # stiff braids that stick straight out, with bows
+        def side(d):
+            links = "".join(f'<ellipse class="fd" cx="{hx + d * (17 + i * 7)}" cy="{hy - 7 - i * 2}" rx="5" ry="4.5"/>'
+                            for i in range(6))
+            ex, ey = hx + d * 58, hy - 18
+            return (links + f'<path class="k thin fr" d="M{ex} {ey}l{d*-8} -8v16zM{ex} {ey}l{d*8} -8v16z"/>'
+                    f'<circle class="k thin fr" cx="{ex}" cy="{ey}" r="3"/>')
+        return side(-1) + side(1), cap(hx, hy) + f'<path class="k thin" d="M{hx} {hy-14}v7"/>'
+    if style == "mohawk":  # spikes on top, one side shaved
+        behind = (f'<path class="fd" d="M{hx-9} {hy-8}L{hx-8} {hy-31}L{hx-3} {hy-14}L{hx+1} {hy-38}'
+                  f'L{hx+4} {hy-14}L{hx+9} {hy-31}L{hx+9} {hy-8}z"/>')
+        front = (f'<path class="fd" d="M{hx-6} {hy-13}A14 14 0 0 1 {hx+12.6} {hy-6}H{hx-6}z"/>'
+                 f'<path class="k thin" d="M{hx-12} {hy-6}l2 -2M{hx-10} {hy-10}l2 -2M{hx-7} {hy-12}l2 -2"/>')
+        return behind, front
+    if style == "bow":  # a neat bob under an enormous bow
+        behind = f'<path class="fd" d="M{hx-17} {hy+10}V{hy-1}A17 17 0 0 1 {hx+17} {hy-1}V{hy+10}z"/>'
+        front = (cap(hx, hy) +
+                 f'<path class="k thin fr" d="M{hx} {hy-17}l-20 -13v26zM{hx} {hy-17}l20 -13v26z"/>'
+                 f'<circle class="k thin fr" cx="{hx}" cy="{hy-17}" r="4.5"/>')
+        return behind, front
+    if style == "braid":  # one braid that reaches the knees
+        links = "".join(f'<ellipse class="fd" cx="{hx + 13 + i*1.2:.1f}" cy="{hy + 6 + i*9}" rx="5" ry="5.5"/>'
+                        for i in range(9))
+        front = (cap(hx, hy) + links +
+                 f'<path class="d" d="M{hx+24} {hy+86}l-3 8m3 -8l3 8"/>'
+                 f'<ellipse class="k thin fw" cx="{hx+24}" cy="{hy+85}" rx="4" ry="2.5"/>')
+        return "", front
+    if style == "pencilbun":  # a messy bun with a pencil stuck through it
+        behind = (f'<circle class="fd" cx="{hx}" cy="{hy-21}" r="11"/>'
+                  f'<path class="d" d="M{hx+6} {hy-30}q9 -3 6 -10"/>')
+        front = (cap(hx, hy) +
+                 f'<path class="k thin fw" d="M{hx-17} {hy-26}L{hx+11} {hy-12}l2 -4L{hx-15} {hy-30}z"/>'
+                 f'<path class="k thin fk" d="M{hx+11} {hy-12}l6 1l-4 -5z"/>')
+        return behind, front
+    if style == "curls":  # a ring of curls
+        behind = "".join(
+            f'<circle class="fd" cx="{hx + 15 * math.cos(math.radians(a)):.1f}" '
+            f'cy="{hy + 15 * math.sin(math.radians(a)):.1f}" r="6.5"/>'
+            f'<circle class="fp" cx="{hx + 15 * math.cos(math.radians(a)):.1f}" '
+            f'cy="{hy + 15 * math.sin(math.radians(a)):.1f}" r="2"/>'
+            for a in range(-205, 26, 23))
+        return behind, cap(hx, hy)
+    raise ValueError(style)
+
+
+def person(x, fy, role="dancer", left=(-22, 30), right=(22, 30), mood="smile", lean=0, do="spacebuns"):
+    """A stick figure standing with its feet at y=fy. Arms are (dx, dy) from the shoulder.
+    A dancer's hairdo is 'do' (see hair())."""
     cls = {"dancer": "d", "customer": "c", "staff": "s"}[role]
     hx, hy = x + lean, fy - 112
     sx, sy = x + lean * 0.7, fy - 88
     parts = []
-    if role == "dancer":  # hair: a bun and a ponytail
-        parts.append(f'<circle class="fd" cx="{hx+11}" cy="{hy-11}" r="7"/>'
-                     f'<path class="d" d="M{hx+14} {hy-6}q12 10 6 30"/>')
-    parts.append(f'<circle class="k" cx="{hx}" cy="{hy}" r="14"/>')
+    behind, front = hair(do, hx, hy) if role == "dancer" else ("", "")
+    parts.append(behind)
+    parts.append(f'<circle class="k fp" cx="{hx}" cy="{hy}" r="14"/>')
+    parts.append(front)
     if role == "customer":  # a ball cap
         parts.append(f'<path class="fc" d="M{hx-14} {hy-4}a14 14 0 0 1 28 0z"/>'
                      f'<path class="c" d="M{hx+12} {hy-5}h12"/>')
@@ -153,7 +234,7 @@ svg("time", 520, 230, [
     bill(195, 82),
     clock(265, 80, 46),
     label(265, 150, "Your time", "tb"),
-    person(410, 205, "dancer", left=(-84, -22), right=(22, 30), mood="grin"),
+    person(410, 205, "dancer", left=(-84, -22), right=(22, 30), mood="grin", do="beehive"),
     label(110, 225, "Customer", "ts"), label(410, 225, "You", "ts"),
 ])
 
@@ -161,7 +242,7 @@ svg("time", 520, 230, [
 svg("money-flow", 640, 300, [
     person(70, 250, "customer", right=(55, -8)),
     bill(140, 172), arrow(162, 172, 222, 172),
-    person(270, 250, "dancer", left=(-24, 20), right=(30, -6), mood="grin"),
+    person(270, 250, "dancer", left=(-24, 20), right=(30, -6), mood="grin", do="curls"),
     label(70, 280, "Customer pays", "ts"), label(270, 280, "You", "ts"),
     arrow(310, 158, 420, 52), arrow(312, 168, 420, 125), arrow(312, 178, 420, 198), arrow(310, 188, 420, 268),
     # club
@@ -232,7 +313,7 @@ svg("customer-types", 720, 240, [
 svg("boundary", 560, 250, [
     person(160, 225, "customer", mood="o"),
     '<path class="k thin dash" d="M280 40v190"/>', label(280, 246, "Your line", "ts"),
-    person(400, 225, "dancer", left=(-58, -18), right=(22, 30), mood="flat"),
+    person(400, 225, "dancer", left=(-58, -18), right=(22, 30), mood="flat", do="pigtails"),
     hand(342, 119),
     bubble(370, 20, 180, "Not something I do.", tail="left"),
     bubble(40, 40, 110, "Oh, OK.", tail="right", cls="ts"),
@@ -247,7 +328,7 @@ for i, (reach, title, mark) in enumerate([(4, "Song 1", "ok"), (24, "Song 2", "s
     panels.append(label(x0 + 100, 34, title, "t"))
     panels.append(person(x0 + 55, 190, "customer", right=(reach + 20, 14), mood="smile"))
     panels.append(person(x0 + 150, 190, "dancer", left=(-26 if mark != "stop" else -40, 30 if mark != "stop" else -14),
-                         mood="flat" if mark == "stop" else "smile"))
+                         mood="flat" if mark == "stop" else "smile", do="pony"))
     if mark == "ok":
         panels.append(check(x0 + 178, 50))
     elif mark == "stop":
@@ -279,8 +360,8 @@ svg("walk-out", 640, 250, [
     '<path class="k thin dash" d="M80 60l-30 150"/>',
     person(170, 230, "staff", right=(34, -4), mood="smile"),
     '<path class="s" d="M204 138h12"/><path class="k thin dash" d="M216 132l60 -16M216 144l60 12"/>',
-    person(300, 230, "dancer", left=(-20, 30), right=(28, 24), mood="smile"),
-    person(380, 230, "dancer", left=(-28, 24), right=(22, 30), mood="grin"),
+    person(300, 230, "dancer", left=(-20, 30), right=(28, 24), mood="smile", do="mohawk"),
+    person(380, 230, "dancer", left=(-28, 24), right=(22, 30), mood="grin", do="spacebuns"),
     '<path class="k fv" d="M470 220v-28q0 -10 10 -14l24 -14q8 -4 18 -4h42q10 0 16 8l18 22q10 2 10 14v16z"/>',
     '<circle class="k fp" cx="500" cy="222" r="12"/><circle class="k fp" cx="580" cy="222" r="12"/>',
     label(240, 248, "Security walks you out", "ts"), label(530, 248, "Your car", "ts"),
@@ -288,8 +369,8 @@ svg("walk-out", 640, 250, [
 
 # 9. Buddy check
 svg("buddy", 560, 240, [
-    person(170, 215, "dancer", right=(30, -26), mood="grin"),
-    person(390, 215, "dancer", left=(-30, -26), mood="grin"),
+    person(170, 215, "dancer", right=(30, -26), mood="grin", do="bow"),
+    person(390, 215, "dancer", left=(-30, -26), mood="grin", do="braid"),
     bubble(36, 28, 120, "Start of shift", tail="right", cls="ts"),
     bubble(410, 28, 116, "End of shift", tail="left", cls="ts"),
     '<path class="k thin dash" d="M220 140q60 -40 120 0"/>',
@@ -315,7 +396,7 @@ svg("team", 700, 240, body)
 
 # 11. What would you do?
 svg("think", 480, 210, [
-    person(150, 200, "dancer", left=(-22, 30), right=(14, -40), mood="flat"),
+    person(150, 200, "dancer", left=(-22, 30), right=(14, -40), mood="flat", do="pencilbun"),
     '<circle class="k thin" cx="190" cy="80" r="4"/><circle class="k thin" cx="206" cy="64" r="6"/>',
     '<path class="k fp" d="M226 20h220a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-220a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14z"/>',
     label(336, 61, "What would you do?", "tb"),
@@ -324,7 +405,7 @@ svg("think", 480, 210, [
 # Main pages: the home page and the start pages for visitors and the curious.
 svg("welcome", 560, 240, [
     person(110, 205, "customer", left=(-22, 30), right=(26, -34), mood="grin"),
-    person(280, 205, "dancer", left=(-26, -34), right=(26, -34), mood="grin"),
+    person(280, 205, "dancer", left=(-26, -34), right=(26, -34), mood="grin", do="poof"),
     person(450, 205, "staff", left=(-26, -34), right=(22, 30), mood="grin"),
     star(195, 60, 8, "fd"), star(365, 52, 7, "fs"), heart(280, 30, 0.9, "fd"),
     label(110, 232, "Customers", "ts"), label(280, 232, "Dancers", "ts"), label(450, 232, "Club staff", "ts"),
