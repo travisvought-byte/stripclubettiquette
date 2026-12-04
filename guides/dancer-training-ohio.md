@@ -2,7 +2,7 @@
 
 A free training for dancers starting out in Ohio: how the money works, what customers are really paying for, how to hold your boundaries, and what Ohio law says. It's general information, not legal or tax advice.
 
-This is the Ohio version. Modules 1 to 4, 6 and 7 apply in any state. For another state's law, see [Laws by state](laws-by-state.md).
+This is the Ohio version. Dancing somewhere else? [Pick your state](dancer-training.md).
 
 ## How this training works
 
@@ -26,7 +26,11 @@ Then: [scenarios](#scenarios-what-would-you-do), a [self-check quiz](#self-check
 
 ## Module 1: The business you're in
 
+<p class="key"><strong>Key idea:</strong> Your time is what you sell. You decide who gets it, and you know your break-even before you walk in.</p>
+
 **Your time is the product.** A customer isn't buying you. They're buying your time and attention: a song, a conversation, half an hour in VIP. Everything in this training comes back to that. Your time has a price, it runs out every night, and you decide who gets it.
+
+<figure class="art"><img src="assets/training/time.svg" alt="Stick figure drawing: a customer holds out cash, and the dancer holds out a clock labeled Your time." width="520" height="230" loading="lazy"><figcaption>The customer pays for your time, not for you.</figcaption></figure>
 
 **You're running a small business.** In most Ohio clubs you work as an independent contractor. That means:
 
@@ -43,6 +47,8 @@ Example only, not any club's real prices:
 - Ride home: $20
 - **Break-even: $90.** Everything after that is income, before taxes.
 
+<div class="breakeven" aria-hidden="true"><div class="be-bar"><span class="be-fee" style="flex:40">House fee $40</span><span class="be-tip" style="flex:30">Tip-outs $30</span><span class="be-ride" style="flex:20">Ride $20</span><span class="be-earn" style="flex:45">Income starts here</span></div></div>
+
 If a dance pays you $20 after the club's cut, your first four or five dances just cover the night. Knowing that changes how you work the first hours of a shift.
 
 **Pick your numbers.** Decide what a good night is in dollars, and the least you'll accept per hour. Track it every shift (Module 2). After a month you'll know your best nights, your best hours and which customers are worth your time.
@@ -55,7 +61,11 @@ If a dance pays you $20 after the club's cut, your first four or five dances jus
 
 ## Module 2: How the money works
 
+<p class="key"><strong>Key idea:</strong> Get every fee and split in writing, count your money in private, and set aside taxes every night.</p>
+
 Every club does this differently. Get your club's version **in writing** before your first shift. If it isn't written down, ask until it is.
+
+<figure class="art"><img src="assets/training/money-flow.svg" alt="Stick figure drawing: a customer pays the dancer, and arrows show the money splitting four ways: the house fee, tip-outs to staff, a tax jar, and a wallet that is yours to keep." width="640" height="300" loading="lazy"><figcaption>Where a night's money goes. What's left after the club, tip-outs and taxes is yours.</figcaption></figure>
 
 **What you pay the club**
 
@@ -74,10 +84,10 @@ Every club does this differently. Get your club's version **in writing** before 
 
 **Cash safety**
 
-- Don't count money on the floor. Count it in the dressing room or at your locker.
-- Keep large bills out of sight. Move cash to your locker during the night.
-- Don't carry the whole night's take to your car alone. Walk out with security or a coworker.
-- Deposit regularly instead of keeping a stash at home.
+<div class="dodont">
+<div class="do"><p class="dd-title">Do</p><ul><li>Count money in the dressing room or at your locker.</li><li>Move cash to your locker during the night.</li><li>Walk out with security or a coworker.</li><li>Deposit regularly.</li></ul></div>
+<div class="dont"><p class="dd-title">Don't</p><ul><li>Count money on the floor.</li><li>Flash large bills.</li><li>Carry the whole night's take to your car alone.</li><li>Keep a stash at home.</li></ul></div>
+</div>
 
 **Keep a record every shift.** A notes app is enough:
 
@@ -100,6 +110,8 @@ Every club does this differently. Get your club's version **in writing** before 
 
 ## Module 3: What customers are really buying
 
+<p class="key"><strong>Key idea:</strong> Customers pay for attention, comfort and someone to relate to. Honest selling earns more than tricks.</p>
+
 Most customers aren't there for what people assume. They come for:
 
 - **Attention:** being noticed, being listened to, someone remembering their name.
@@ -107,6 +119,8 @@ Most customers aren't there for what people assume. They come for:
 - **Someone to relate to:** a real conversation with someone who isn't judging them.
 - **Fun:** a birthday, a bachelor party, a night out with friends.
 - **A fantasy, inside clear limits:** feeling wanted for a few songs.
+
+<figure class="art"><img src="assets/training/what-they-buy.svg" alt="Stick figure drawing: a customer thinking about five things: attention, comfort, someone to relate to, fun, and a fantasy with limits." width="640" height="280" loading="lazy"><figcaption>What a customer is really paying for.</figcaption></figure>
 
 None of that requires lying. The dancers who earn steadily are good at giving people a real version of it.
 
@@ -118,6 +132,8 @@ None of that requires lying. The dancers who earn steadily are good at giving pe
 
 **Read the room**
 
+<figure class="art"><img src="assets/training/customer-types.svg" alt="Six stick figure customers in a row: a nervous first-timer, a celebrating guest in a party hat, a regular saying hi again, a negotiator asking for a discount, a boundary pusher reaching out, and a customer too drunk to stand straight." width="720" height="240" loading="lazy"><figcaption>Six customers you'll meet in your first week.</figcaption></figure>
+
 - **First-timer:** nervous. Explain how it works, prices included. Clarity puts them at ease, and relaxed customers spend.
 - **Celebration group:** the organizer usually pays. Sell dances for the guest of honor through them.
 - **Regular:** your steadiest income. Be consistent and treat them well.
@@ -127,9 +143,10 @@ None of that requires lying. The dancers who earn steadily are good at giving pe
 
 **Honest selling works better**
 
-- Say the price before the dance, not after. A dispute costs you more than the sale.
-- Don't promise what you won't do ("maybe after," "we'll see," "I'll meet you later"). False promises make angry customers, and angry customers become safety problems.
-- "I'd love another song with you" is selling. Inventing a sick child to get money is a con, and it follows you.
+<div class="dodont">
+<div class="do"><p class="dd-title">Do</p><ul><li>Say the price before the dance. A dispute costs you more than the sale.</li><li>Count songs out loud: "That's two. Want to keep going?"</li><li>Sell honestly: "I'd love another song with you."</li></ul></div>
+<div class="dont"><p class="dd-title">Don't</p><ul><li>Promise what you won't do ("maybe after," "I'll meet you later"). Angry customers become safety problems.</li><li>Invent a sad story to get money. That's a con, and it follows you.</li></ul></div>
+</div>
 
 **Ending time well.** Your time is the product, so you need to be able to end it without losing the customer:
 
@@ -146,11 +163,15 @@ None of that requires lying. The dancers who earn steadily are good at giving pe
 
 ## Module 4: Boundaries that protect your income
 
+<p class="key"><strong>Key idea:</strong> Decide your limits before the shift, and stop the slow push the first time.</p>
+
 Boundaries aren't only about safety. They keep you working, keep the club open and keep customers coming back.
 
 **Set them before you need them.** Decide in advance what you will and won't do, and the words you'll use. Under pressure, people agree to things they planned to refuse.
 
 **Say no without a fight**
+
+<figure class="art"><img src="assets/training/boundary.svg" alt="Stick figure drawing: a dancer holds up a hand at a dashed line on the floor and says Not something I do. The customer on the other side says Oh, OK." width="560" height="250" loading="lazy"><figcaption>Decide where your line is before the shift, and say it the same way every time.</figcaption></figure>
 
 - "That's not something I do. Want another song?"
 - "The rules here are strict, and I like working here."
@@ -158,11 +179,14 @@ Boundaries aren't only about safety. They keep you working, keep the club open a
 
 **Watch for the slow push.** Boundary pushers rarely ask for the big thing first. A hand that moves a little further every song is a test. Stop it the first time.
 
+<figure class="art"><img src="assets/training/slow-push.svg" alt="Three comic panels. Song 1: the customer's hand stays down. Song 2: the customer reaches out and the dancer stops the hand, marked Stop it here. Song 3: the customer's arm reaches all the way to the dancer, crossed out and marked Not this far." width="670" height="240" loading="lazy"><figcaption>The slow push. Stop it at song 2, not song 3.</figcaption></figure>
+
 **Outside the club**
 
-- Don't give out your real name, home address or personal number. Use a stage name and a separate number (a second phone or a calling app).
-- Meeting a customer outside the club is one of the riskiest things a new dancer can do. If money is involved, it can be a crime (Module 5). Even if it isn't, it can be dangerous.
-- "Private parties" or "hosting" at hotels or homes that someone else books for you are a red flag. Say no until you've talked to someone you trust.
+<div class="dodont">
+<div class="do"><p class="dd-title">Do</p><ul><li>Use a stage name and a separate number (a second phone or a calling app).</li><li>Invite a customer you like to your next shift.</li><li>Talk to someone you trust before saying yes to any outside booking.</li></ul></div>
+<div class="dont"><p class="dd-title">Don't</p><ul><li>Give out your real name, home address or personal number.</li><li>Meet a customer outside the club. If money is involved, it can be a crime (Module 5). Even if it isn't, it can be dangerous.</li><li>Go to "private parties" or "hosting" at hotels or homes that someone else books for you.</li></ul></div>
+</div>
 
 **Don't let others put you in a compromising position**
 
@@ -177,6 +201,10 @@ Boundaries aren't only about safety. They keep you working, keep the club open a
 3. A customer's hand moves a little further each song. When do you stop it?
 
 ## Module 5: Ohio law in plain words
+
+<p class="key"><strong>Key idea:</strong> The law doesn't change behind a curtain. If a rule is broken in VIP, you can be the one charged.</p>
+
+<figure class="art"><img src="assets/training/law.svg" alt="Drawing of a set of scales next to a curtained VIP room, labeled Same rules here and here." width="520" height="230" loading="lazy"><figcaption>The same law applies on the floor and in VIP.</figcaption></figure>
 
 Checked against Ohio's official code (codes.ohio.gov) on December 4, 2026. This is a summary, not legal advice. Cities and townships can add their own licensing and rules. Ask your club which local rules apply where you work.
 
@@ -230,18 +258,19 @@ More on Ohio and other states: [Laws by state](laws-by-state.md#ohio).
 
 ## Module 6: Staying safe
 
+<p class="key"><strong>Key idea:</strong> Walk out with someone, guard your drink and your privacy, and know the signs that someone is being controlled.</p>
+
 Full guide: [Looking out for each other](dancer-safety.md). The short version:
 
 **Getting home**
+
+<figure class="art"><img src="assets/training/walk-out.svg" alt="Stick figure drawing at night: a security guard with a flashlight walks two dancers to their car." width="640" height="250" loading="lazy"><figcaption>Walk out with security or a coworker, every shift.</figcaption></figure>
 
 - Walk out with security or a coworker. Know where your car is before you go in.
 - Watch for anyone following you, and vary your route. If someone follows you, drive to a police station or a busy, well-lit place, not home.
 - With rideshare, check the plate and the driver's name before you get in.
 
-**Drinks**
-
-- Pace yourself. Club soda with lime looks like a drink.
-- Never leave your drink. If it tastes off, or you feel drunker than you should, tell security and a coworker right away.
+<p class="tip"><strong>Drinks:</strong> pace yourself, and club soda with lime looks like a drink. Never leave your drink. If it tastes off, or you feel drunker than you should, tell security and a coworker right away.</p>
 
 **Privacy**
 
@@ -250,16 +279,12 @@ Full guide: [Looking out for each other](dancer-safety.md). The short version:
 
 **Buddy system**
 
+<figure class="art"><img src="assets/training/buddy.svg" alt="Two stick figure dancers wave to each other, one saying Start of shift and the other End of shift." width="560" height="240" loading="lazy"><figcaption>Check in with one coworker at the start and end of every shift.</figcaption></figure>
+
 - Pick one coworker to check in with at the start and end of every shift.
 - Agree on a signal that means "come get me."
 
-**Signs someone is being controlled** (you or a coworker)
-
-- Someone else drives them to and from every shift, holds their ID, phone or money, or takes their earnings.
-- They owe a debt that keeps growing.
-- They have a quota to hit, or they're punished if they don't.
-- They can't talk freely, seem afraid, or give answers that sound scripted.
-- They have a tattoo or brand that marks someone else as "owning" them.
+<div class="box warn"><p class="box-title">Signs someone is being controlled (you or a coworker)</p><ul><li>Someone else drives them to and from every shift, holds their ID, phone or money, or takes their earnings.</li><li>They owe a debt that keeps growing.</li><li>They have a quota to hit, or they're punished if they don't.</li><li>They can't talk freely, seem afraid, or give answers that sound scripted.</li><li>They have a tattoo or brand that marks someone else as "owning" them.</li></ul></div>
 
 If you see it, don't confront the person in control. That can make things worse for the person being controlled. Call the trafficking hotline (see [Get help](#get-help)). If someone is in danger right now, or seems to be under 18, call 911.
 
@@ -271,7 +296,11 @@ If you see it, don't confront the person in control. That can make things worse 
 
 ## Module 7: Working with staff and management
 
+<p class="key"><strong>Key idea:</strong> Know who does what, keep your own records, and treat pressure to break the law as a red flag.</p>
+
 **Who's who** (titles vary by club)
+
+<figure class="art"><img src="assets/training/team.svg" alt="Five stick figure staff members: a manager with a clipboard, a house mom with a heart and a sewing needle, a DJ in headphones, security with a flashlight, and a bartender with a glass." width="700" height="240" loading="lazy"><figcaption>The people who run a shift with you.</figcaption></figure>
 
 - **Manager:** sets rules, schedule and fines. Contract and fee questions go here.
 - **House mom:** costumes, the dressing room, and usually knows everything. Treat them well.
@@ -286,12 +315,7 @@ If you see it, don't confront the person in control. That can make things worse 
 - Ask before you assume. Every club's rules are a little different.
 - Don't badmouth coworkers to customers. It always gets back.
 
-**Red flags in management**
-
-- Fees, fines or rules that change without notice or aren't written down.
-- Being told to break the law "just this once" or for a "special customer."
-- Someone offering to "manage" you or get you better shifts for a cut of your money.
-- Fees that grow into a debt you can't pay off.
+<div class="box warn"><p class="box-title">Red flags in management</p><ul><li>Fees, fines or rules that change without notice or aren't written down.</li><li>Being told to break the law "just this once" or for a "special customer."</li><li>Someone offering to "manage" you or get you better shifts for a cut of your money.</li><li>Fees that grow into a debt you can't pay off.</li></ul></div>
 
 If you see these, write down what happened and when, talk to someone you trust, and read [For dancers](for-dancers.md), which covers wage complaints and where to file them.
 
@@ -303,7 +327,9 @@ If you see these, write down what happened and when, talk to someone you trust, 
 
 ## Scenarios: what would you do?
 
-Try each one before reading the answer.
+<figure class="art"><img src="assets/training/think.svg" alt="A stick figure dancer, hand on chin, thinking: What would you do?" width="480" height="210" loading="lazy"><figcaption>Decide what you'd do, then open the answer.</figcaption></figure>
+
+Try each one before you open the answer.
 
 **1. "A little extra."** In VIP, a customer offers you $300 for "a little more." *Answer:* Decline kindly and clearly: "That's not something I do, but I'd love to keep you company." It's a crime for you in Ohio (Module 5), and the customer could be testing you or could be law enforcement. If they keep pushing, end the session and tell security.
 
@@ -369,6 +395,7 @@ Every club is different. Ask for these in writing, and keep a copy where the clu
 - [ ] The VIP price, how long a session lasts, and your share
 - [ ] The fee for cashing out club dollars or card payments
 - [ ] Whether the club has a liquor permit, and its costume rules
+- [ ] Whether you need a city or county entertainer license or work card, and who pays for it
 - [ ] How scheduling works and how to ask for shifts
 - [ ] The signal that brings security
 - [ ] Who to call with a problem, on and off shift

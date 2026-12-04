@@ -2,7 +2,7 @@
 
 Your rights at work, what fair treatment looks like, and where to get help. This is general information, not legal advice. Laws differ by state, so check the linked source or talk to a lawyer before you act.
 
-New to dancing in Ohio? Start with the [new dancer training](dancer-training-ohio.md): how the money works, what customers are paying for, your boundaries, and Ohio law.
+New to dancing? Start with the [new dancer training](dancer-training.md) for your state: how the money works, what customers are paying for, your boundaries, and your state's law.
 
 ## Get help now
 

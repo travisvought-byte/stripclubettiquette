@@ -66,7 +66,7 @@ Give dancers a way to report problems that doesn't run through the person they'r
 
 ### 10. Orient every new dancer
 
-On the first shift, walk new dancers through the fee schedule, the house rules, security and how to report a problem. Ohio clubs can hand them the free [new dancer training](dancer-training-ohio.md), which covers the money, customers, boundaries and Ohio law. Pair it with the [new dancer checklist](model-policies.md#new-dancer-checklist).
+On the first shift, walk new dancers through the fee schedule, the house rules, security and how to report a problem. Hand them the free [new dancer training](dancer-training.md) for your state, which covers the money, customers, boundaries and the state's law. Pair it with the [new dancer checklist](model-policies.md#new-dancer-checklist).
 
 ## How this directory rates you, and how to improve your listing
 
