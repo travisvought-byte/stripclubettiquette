@@ -148,6 +148,11 @@ tr[hidden] { display: none; }
 
 /* Checklists (Club Safety Standard) */
 .checklist { list-style: none; padding-left: 0; }
+details.help-lines { margin: 0.75rem 0 1.25rem; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+details.help-lines summary { display: flex; align-items: center; min-height: 44px; padding: 0.3rem 0.9rem; font-weight: 600; color: var(--ink); cursor: pointer; }
+details.help-lines[open] summary { border-bottom: 1px solid var(--line); }
+details.help-lines ul { margin: 0.6rem 0; padding: 0 1rem 0.4rem 2.2rem; }
+details.help-lines li { margin: 0.35rem 0; }
 .checklist li { display: flex; gap: 0.6rem; align-items: flex-start; }
 .checklist .box { flex: none; width: 1.1rem; height: 1.1rem; margin-top: 0.3rem; border: 2px solid var(--ink-2); border-radius: 3px; }
 
