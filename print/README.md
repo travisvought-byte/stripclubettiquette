@@ -5,10 +5,11 @@ each state that has a training in `training/states/`. One letter sheet,
 printed on both sides, makes one booklet: no staples, no binding.
 
 Pages: a cover with a QR code to the full training, one page for each of
-modules 1 to 6 (module 7's red flags sit on the safety page), and a back page
-with three scenarios, help lines and a QR code to the state picker. Each module
-page has a QR code to that module online, where the reader can read the whole
-module or tap Listen.
+modules 1 to 6 (module 7's red flags sit on the safety page), and a back cover
+with a 2-inch QR code to the full training and the help lines. The back code
+scans from a couple of feet, so the booklet works lying face down on a table.
+Each module page has a QR code to that module online, where the reader can
+read the whole module or tap Listen.
 
 ## Files
 
@@ -17,6 +18,9 @@ The PDFs live in `_build/static/print/`, so the site serves them at
 
 - `dancer-training-<state>-booklet.pdf`: the print file. Two letter-size
   pages, front and back of one sheet, four booklet pages on each side.
+- `dancer-training-<state>-booklet-bleed.pdf`: the same sheet on 8.75 x 11.25
+  inches with a 0.125-inch white bleed and a trim box, for print shops that
+  ask for bleed (Helloprint does).
 - `dancer-training-<state>-pages.pdf`: the eight pages in reading order at
   their real size. For reading on screen, and for print shops that make
   saddle-stitched booklets themselves.
@@ -53,7 +57,7 @@ A new state gets its booklet without anyone running the script.
 The text comes from the same `training/states/<state>.md` files as the online
 training. Most of the booklet's wording is in `pamphlet.py` itself, kept short
 to fit the page. `print/states/<state>.md`, when it exists, holds shorter
-wording for a state's taxes, law page, law note and VIP scenario; without it,
+wording for a state's taxes, law page and law note; without it,
 the law page shows four of the state's quiz questions with their answers. When
 a state's law changes, edit `training/states/<state>.md` first, then the
 override if there is one.

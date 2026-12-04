@@ -3,8 +3,8 @@
 
 The booklet is eight quarter-letter pages (4.25 x 5.5 in): a cover, one page
 for each of modules 1 to 6 (module 7's red flags sit on the safety page), and
-a back page with three scenarios, help lines and the state picker. Every
-module page has a QR code to that module online, where the reader can read
+a back cover with a large QR code to the full training and the help lines.
+Every module page has a QR code to that module online, where the reader can read
 the full version or tap Listen.
 
 For each state in training/states/ it writes, to _build/static/print/:
@@ -13,6 +13,8 @@ For each state in training/states/ it writes, to _build/static/print/:
   front and back of one sheet, four booklet pages on each side. Print it
   double-sided (flip on long edge), cut across the middle, fold each half
   and put the half with pages 3 to 6 inside the other.
+- dancer-training-<slug>-booklet-bleed.pdf: the same sheet on 8.75 x 11.25 in,
+  with a 0.125 in white bleed and a trim box, for print shops that ask for bleed.
 - dancer-training-<slug>-pages.pdf: the same eight pages in reading order at
   their real size, for reading on screen and for print shops that make
   booklets themselves.
@@ -22,7 +24,7 @@ eight pages in one picture (needs pdftoppm and Pillow).
 
 State text comes from training/states/<slug>.md, the same files the online
 training is built from. print/states/<slug>.md, when it exists, holds
-shorter wording for the booklet (taxes, law, law_note, scenario1). Without it
+shorter wording for the booklet (taxes, law, law_note). Without it
 the law page shows the state's law questions from the online quiz.
 
 Usage: python3 print/pamphlet.py [--preview] [state-slug ...]
@@ -61,6 +63,10 @@ SITE_SHORT = "stripclubguide.org"
 # Page size and the area text may use. 72 points = 1 inch.
 W, H = 4.25 * 72, 5.5 * 72
 ML, MR, MT, MB = 20, 20, 20, 28
+BACK_QR = 144  # back cover code, 2 inches
+BLEED = 9      # 0.125 in, for the print shop copy
+# Booklet page, column, row on each side of the sheet: 8|1 over 6|3 on the front, 2|7 over 4|5 on the back.
+SIDES = ([(7, 0, 1), (0, 1, 1), (5, 0, 0), (2, 1, 0)], [(1, 0, 1), (6, 1, 1), (3, 0, 0), (4, 1, 0)])
 
 # The site's own colors (light theme). All text pairs pass WCAG AA on white.
 INK = HexColor("#1c1a24")
@@ -134,21 +140,10 @@ def state_data(slug):
         "quiz": [d["quiz1"], d["quiz2"], d["quiz6"], d["quiz9"]],
         "law_note": (extra.get("law_note") or
                      "Checked against {{code_label}} on {{checked}}. Cities and counties can add rules. Not legal advice."),
-        "scenario1": extra.get("scenario1") or own_scenario(d) or (
-            "Decline kindly: \"That's not something I do.\" It's a crime for you in " + name +
-            ", and they may be testing you. If they push, end it and tell security."),
         "help": [strip_html(li) for li in re.findall(r"<li>(.*?)</li>", d["help"], re.S)],
     }
     out["law_note"] = out["law_note"].replace("{{code_label}}", d["code_label"]).replace("{{checked}}", d["checked"])
     return out
-
-
-def own_scenario(d):
-    """The state's own wording of the VIP scenario, when its training file has one."""
-    if d["scenario1"] == training.DEFAULTS["scenario1"]:
-        return ""
-    text = d["scenario1"].replace(" (Module 5)", "")
-    return text.replace(', but I\'d love to keep you company."', '."').replace("Decline kindly and clearly", "Decline kindly")
 
 
 def shorten(text, limit):
@@ -320,6 +315,35 @@ class QRRow(Flowable):
             self.small.drawOn(c, x, top - self.ph - 2 - self.sh)
 
 
+class BigQR(Flowable):
+    """A large QR code, centred, with words under it. Big enough to scan from a couple of feet."""
+
+    def __init__(self, data, text, st, size=144, small=None):
+        super().__init__()
+        self.data, self.size = data, size
+        fs = st["lab"].fontSize + 2
+        self.para = Paragraph(text, ParagraphStyle("bigqr", parent=st["lab"], fontSize=fs, leading=fs * 1.2,
+                                                   alignment=TA_CENTER))
+        self.small = Paragraph(small, st["smallc"]) if small else None
+        # Keep a quiet zone of four modules between the code and the words.
+        self.gap = round(size / 33 * 4)
+
+    def wrap(self, aw, ah):
+        self.aw = aw
+        self.ph = self.para.wrap(aw, ah)[1]
+        self.sh = self.small.wrap(aw, ah)[1] if self.small else 0
+        self.height = self.size + self.gap + self.ph + (3 + self.sh if self.small else 0)
+        return aw, self.height
+
+    def draw(self):
+        c = self.canv
+        renderPDF.draw(qr_drawing(self.data, self.size), c, (self.aw - self.size) / 2, self.height - self.size)
+        y = self.height - self.size - self.gap - self.ph
+        self.para.drawOn(c, 0, y)
+        if self.small:
+            self.small.drawOn(c, 0, y - 3 - self.sh)
+
+
 class BreakEven(Flowable):
     """The site's break-even bar: house fee, tip-outs and ride, then income."""
     PARTS = [(("House fee", "$40"), 40, PURPLE), (("Tip-outs", "$30"), 30, TEAL), (("Ride", "$20"), 22, ORANGE),
@@ -488,18 +512,11 @@ def page_back(d, st):
         "**Crisis or overwhelmed:** call or text 988",
     ]
     return [
-        Heading(None, "What would you do?", st), sp(3),
-        B(f'**"$300 for a little more" in VIP?** {d["scenario1"]}', st),
-        B("**A manager's \"special customer\" wants dancers at a hotel?** Say no. The club's rules and security "
-          "don't come with you.", st),
-        B("**A coworker is always dropped off and never has their own money?** Be friendly, don't confront. "
-          "Call the hotline.", st),
-        sp(5),
+        BigQR(url(f"dancer-training-{d['slug']}.html"), "Scan for the full free training", st, size=BACK_QR,
+              small=f"Tap Listen to hear any part read aloud. Another state? {SITE_SHORT}/dancer-training.html"),
+        sp(10),
         Box([Paragraph("Get help: free and confidential", st["lab"])] +
             [Paragraph(inline(h), st["body"]) for h in help_lines]),
-        sp(6),
-        QRRow(url("dancer-training.html"), "Dancing in another state?", st, size=54,
-              small="Scan for your state's version of the training."),
     ]
 
 
@@ -569,7 +586,26 @@ def build(slug, preview=False):
                       initialFontName=FONT)
     set_meta(c, dict(meta, subject=meta["subject"] + " Print double-sided, flip on long edge, cut across the "
                      "middle, fold each half, and put the half with pages 3 to 6 inside the other."))
-    for side in ([(7, 0, 1), (0, 1, 1), (5, 0, 0), (2, 1, 0)], [(1, 0, 1), (6, 1, 1), (3, 0, 0), (4, 1, 0)]):
+    for side in SIDES:
+        for n, col, row in side:
+            items, _ = fit(PAGES[n], d)
+            c.saveState()
+            c.translate(col * W, row * H)
+            draw_page(c, n, items, d)
+            c.restoreState()
+        marks(c)
+        c.showPage()
+    c.save()
+
+    # The same sheet with a white bleed, for print shops that ask for one.
+    bleed_pdf = OUT / f"dancer-training-{d['slug']}-booklet-bleed.pdf"
+    c = canvas.Canvas(str(bleed_pdf), pagesize=(2 * W + 2 * BLEED, 2 * H + 2 * BLEED), pageCompression=1,
+                      invariant=1, initialFontName=FONT)
+    set_meta(c, dict(meta, subject=meta["subject"] + " Print shop copy: 0.125 in bleed, trim to 8.5 x 11 in."))
+    for side in SIDES:
+        c.setTrimBox((BLEED, BLEED, 2 * W + BLEED, 2 * H + BLEED))
+        c.setBleedBox((0, 0, 2 * W + 2 * BLEED, 2 * H + 2 * BLEED))
+        c.translate(BLEED, BLEED)
         for n, col, row in side:
             items, _ = fit(PAGES[n], d)
             c.saveState()
@@ -640,7 +676,7 @@ def main(argv):
             print(f"skipped: {err}")
     if not wanted:  # a full run also drops booklets for states that are gone or no longer fit
         for pdf in OUT.glob("dancer-training-*.pdf"):
-            slug = re.sub(r"^dancer-training-(.+)-(booklet|pages)$", r"\1", pdf.stem)
+            slug = re.sub(r"^dancer-training-(.+)-(booklet-bleed|booklet|pages)$", r"\1", pdf.stem)
             if slug not in built:
                 pdf.unlink()
                 print(f"removed {pdf.name}")

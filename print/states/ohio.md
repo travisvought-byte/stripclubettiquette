@@ -16,6 +16,3 @@ Nothing is withheld. You owe federal income tax, self-employment tax, Ohio incom
 
 @@ law_note
 Checked against Ohio's official code (ORC 2907.24, 2907.25, 2907.39, 2907.40; OAC 4301:1-1-52) on {{checked}}. Cities can add rules. Not legal advice.
-
-@@ scenario1
-Decline kindly: "That's not something I do." It's a crime for you in Ohio, and they may be testing you. If they push, end it and tell security.
