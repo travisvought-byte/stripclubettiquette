@@ -53,7 +53,7 @@ A national directory of U.S. strip clubs, a public-records method for judging ho
 
 1. Every listing and every claim about a club links to a source.
 2. Allegations are labeled as allegations. A settlement is not an admission. Charged is not convicted.
-3. No personal information about dancers, staff or customers. No stage names, no photos of people.
+3. No personal information about dancers, staff or customers in listings, records or reports. No stage names, no photos of people. The one exception is our own team, credited only by the name and links each person chooses.
 4. Clubs can correct their listing or respond to any record. See [METHODOLOGY.md](METHODOLOGY.md#corrections-and-responses).
 5. Ratings are never for sale.
 6. Most dancers are adults working by choice, and dancing is not trafficking. The goal is safer, fairer clubs, and real trafficking that's easier to spot and stop.

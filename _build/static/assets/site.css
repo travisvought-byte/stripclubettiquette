@@ -158,6 +158,8 @@ details.help-lines li { margin: 0.35rem 0; }
 
 /* Footer */
 footer.site { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 2.5rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-2); }
+.credit { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+.credit .ic { margin-top: 0.15rem; color: var(--link); }
 .footlinks { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; padding: 0; }
 .footlinks a { display: inline-block; min-height: 44px; padding-top: 0.6rem; }
 
