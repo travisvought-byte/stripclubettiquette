@@ -62,6 +62,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
           NARRATE_STATES: ${{ github.event.inputs.states }}
+          NARRATE_MAX: "40000"
         run: python3 _build/narrate.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Save the audio and publish
         if: steps.key.outputs.set == 'true'
