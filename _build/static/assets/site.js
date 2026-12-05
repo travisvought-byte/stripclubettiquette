@@ -304,6 +304,12 @@
       if (target >= list.length) { stop(); return; }
       readFrom(target, stopAt < list.length);
     };
+    // About a second of silence after a heading before the text under it, and a short beat between sections,
+    // so the reading doesn't run on. Used by the browser's voice and by the recordings.
+    var gapAfter = function (item, next) {
+      if (/^H[1-5]$/.test(item.el.tagName)) { return /^H[12]$/.test(item.el.tagName) ? 1000 : 800; }
+      return next && next.n !== item.n ? 500 : 0;
+    };
     var speak = function () {
       var token = run;
       var item = list[at];
@@ -315,11 +321,7 @@
       u.onend = function () {
         if (token !== run || state !== "playing") { return; }
         at += 1;
-        // A heading gets about a second of silence before the text under it, and a new section a short beat,
-        // so the reading doesn't run on.
-        var next = list[at], gap = 0;
-        if (/^H[1-5]$/.test(item.el.tagName)) { gap = /^H[12]$/.test(item.el.tagName) ? 1000 : 800; }
-        else if (next && next.n !== item.n) { gap = 500; }
+        var gap = gapAfter(item, list[at]);
         if (!gap) { play(); return; }
         pauseTimer = setTimeout(function () { if (token === run && state === "playing") { play(); } }, gap / rate());
       };
@@ -366,11 +368,27 @@
         while (j > 0 && track.map[j] === null) { j -= 1; }
         var d = track.map[j];
         if (d !== null && d >= stopAt) { at = stopAt; endSection(); return; }
-        if (d !== null && d !== at) { at = d; mark(list[d]); }
+        if (d !== null && d !== at) {
+          var gap = d > at ? gapAfter(list[at], list[d]) : 0;
+          at = d; mark(list[d]);
+          if (gap) {
+            // Hold at the start of the next sentence for the pause after a heading, then carry on.
+            var token = run, t = track;
+            audio.pause();
+            try { audio.currentTime = t.starts[j]; } catch (err) { /* keep the current spot */ }
+            pauseTimer = setTimeout(function () {
+              if (token !== run || state !== "playing" || track !== t) { return; }
+              var pr = audio.play();
+              if (pr && pr.catch) { pr.catch(function () { if (token === run) { failTrack(); } }); }
+            }, gap / rate());
+          }
+        }
       });
       audio.addEventListener("ended", function () {
         if (!track || state !== "playing") { return; }
-        at = track.last + 1; track = null; play();
+        at = track.last + 1; track = null;
+        var token = run;
+        pauseTimer = setTimeout(function () { if (token === run && state === "playing") { play(); } }, 500 / rate());
       });
       audio.addEventListener("error", function () { if (state === "playing") { failTrack(); } });
     };
