@@ -263,6 +263,10 @@ def main():
         else:
             print(f"The plan has {left} characters left this period; keeping {reserve} in reserve.")
             left -= reserve
+            cap = int(os.environ.get("NARRATE_MAX") or 0)
+            if cap and cap < left:
+                left = cap
+                print(f"Voicing at most {cap} characters this run.")
         print(f"Voice: {voice_name}. {len(todo)} modules to voice.")
     else:
         print("Every module already has its narration.")
