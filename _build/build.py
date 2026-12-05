@@ -36,6 +36,11 @@ ASSET_V = hashlib.sha256(b"".join(
 # Settings. Fill these in at launch.
 # ---------------------------------------------------------------------------
 SITE_NAME = "Strip Club Etiquette"
+# Site credit in every footer and on the About page. Paige asked to be credited by
+# her stage name and Instagram only: no other details about her go on the site.
+CREDIT_NAME = "Paige"
+CREDIT_HANDLE = "@officialxxpaige"
+CREDIT_URL = "https://www.instagram.com/officialxxpaige/"
 # Full address of the live site with no trailing slash. It turns on canonical
 # links, the sitemap and the CNAME file. Leave empty to build with none of them.
 SITE_URL = "https://stripclubguide.org"
@@ -377,6 +382,13 @@ STATE_NAMES = {
 }
 
 e = html.escape
+
+
+def credit_line():
+    """The site credit shown in every page's footer."""
+    return (f'<p class="credit">{icon("heart")}<span><strong>Turn the Paige.</strong> This site is co-designed and '
+            f'managed by {e(CREDIT_NAME)}, a veteran dancer with many years in the industry. '
+            f'<a href="{CREDIT_URL}">Follow and support {e(CREDIT_NAME)} on Instagram ({e(CREDIT_HANDLE)})</a>.</span></p>')
 
 
 def icon(name, cls="ic"):
@@ -908,6 +920,7 @@ def page(out_name, title, desc, body, full_title=None, wide=False):
 <footer class="site">
   <p><strong>{SITE_NAME}</strong> is an independent, non-explicit guide for customers, dancers, club operators and advocates. Ratings are never for sale.</p>
   <p>General information from public sources. It is not legal advice. Allegations are labeled as allegations: a lawsuit is not a finding, and a settlement is not an admission.</p>
+  {credit_line()}
   <ul class="footlinks">
     <li><a href="about.html">About and corrections</a></li>
     <li><a href="method.html">How we rate clubs</a></li>
@@ -1937,6 +1950,10 @@ def about_page():
 <li>A <a href="directory.html">directory</a> of clubs with a <a href="records.html">public record</a> of how they operate: lawsuits, settlements, permit actions and convictions, each linked to its source.</li>
 <li>A <a href="standard.html">Club Safety Standard</a> any club can meet, and a <a href="method.html">rating method</a> that judges clubs on records, not rumor.</li>
 </ul>
+
+<h2 id="team">Who helps run this site</h2>
+<p>{SITE_NAME} is co-designed and managed by {e(CREDIT_NAME)}, a veteran dancer with many years in the industry. If the site has helped you, follow and support her: <a href="{CREDIT_URL}">{e(CREDIT_NAME)} on Instagram ({e(CREDIT_HANDLE)})</a>.</p>
+<p>People who help run the site are credited only by the name and links they choose.</p>
 
 <h2 id="rules">Ground rules</h2>
 {readme_section("Ground rules")}
