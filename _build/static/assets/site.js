@@ -170,7 +170,7 @@
     // stopAt: where reading pauses (the end of the page, or of one section).
     // heads[n] is the heading that starts section n; each sentence has its section number.
     var stopAt = 0, heads = [];
-    var manifest = null, tracks = {}, audio = null, track = null, waiting = null;
+    var manifest = null, tracks = {}, audio = null, track = null, waiting = null, pauseTimer = null, spoken = null;
     try { var saved = localStorage.getItem("listen-rate"); if (saved) { rateSel.value = saved; } } catch (err) { /* storage blocked */ }
     var rate = function () { return parseFloat(rateSel.value) || 1; };
     var keyOf = function (t) { return t.toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 32); };
@@ -312,8 +312,19 @@
       if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = "en-US"; }
       u.rate = rate();
       u.onstart = function () { if (token === run) { mark(item); } };
-      u.onend = function () { if (token === run && state === "playing") { at += 1; play(); } };
+      u.onend = function () {
+        if (token !== run || state !== "playing") { return; }
+        at += 1;
+        // A heading gets about a second of silence before the text under it, and a new section a short beat,
+        // so the reading doesn't run on.
+        var next = list[at], gap = 0;
+        if (/^H[1-5]$/.test(item.el.tagName)) { gap = /^H[12]$/.test(item.el.tagName) ? 1000 : 800; }
+        else if (next && next.n !== item.n) { gap = 500; }
+        if (!gap) { play(); return; }
+        pauseTimer = setTimeout(function () { if (token === run && state === "playing") { play(); } }, gap / rate());
+      };
       u.onerror = function () { if (token === run && state === "playing") { at += 1; play(); } };
+      spoken = u; // keeps the utterance alive so its end event fires in every browser
       synth.speak(u);
     };
     var playTrack = function (t) {
@@ -384,6 +395,7 @@
       return 0;
     };
     var halt = function () {
+      clearTimeout(pauseTimer);
       if (synth) { synth.cancel(); }
       if (audio) { audio.pause(); }
     };
