@@ -119,6 +119,8 @@ def main():
 
     pages = {}
     for path in sorted(SITE.rglob("*.html")):
+        if path.parent == SITE and path.name.startswith("google"):
+            continue  # Search Console's verification file, served byte-for-byte
         p = Page()
         p.feed(path.read_text(encoding="utf-8"))
         pages[path.relative_to(SITE).as_posix()] = p
@@ -153,11 +155,54 @@ def main():
             elif anchor and anchor not in pages[target_name].ids:
                 failures.append(f"{name}: missing anchor {href}")
 
+    failures += search_problems(pages)
+
     if failures:
         print("\n".join(failures))
         print(f"\n{len(failures)} problem(s) found.")
         sys.exit(1)
     print(f"Checked {len(pages)} pages and {len(CONTRAST_PAIRS)} color pairs: no problems found.")
+
+
+def search_problems(pages):
+    """Every real page listed in the sitemap, with its own title, description,
+    canonical address and structured data that parses."""
+    import json
+    problems = []
+    sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8") if (SITE / "sitemap.xml").exists() else ""
+    listed = set(re.findall(r"<loc>https://[^/<]+/([^<]*)</loc>", sitemap))
+    robots = (SITE / "robots.txt").read_text(encoding="utf-8") if (SITE / "robots.txt").exists() else ""
+    if "Sitemap: " not in robots:
+        problems.append("robots.txt: no Sitemap line")
+    titles, descs = {}, {}
+    for name in pages:
+        if name == "404.html":
+            continue
+        text = (SITE / name).read_text(encoding="utf-8")
+        if ("" if name == "index.html" else name) not in listed:
+            problems.append(f"{name}: not in sitemap.xml")
+        if '<link rel="canonical"' not in text:
+            problems.append(f"{name}: no canonical link")
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+        if not blocks:
+            problems.append(f"{name}: no structured data")
+        for b in blocks:
+            try:
+                json.loads(b)
+            except ValueError as err:
+                problems.append(f"{name}: structured data is not valid JSON ({err})")
+        t = pages[name].title.strip()
+        d = re.search(r'<meta name="description" content="([^"]*)"', text)
+        if not d or not d.group(1).strip():
+            problems.append(f"{name}: no description")
+        elif d.group(1) in descs:
+            problems.append(f"{name}: same description as {descs[d.group(1)]}")
+        else:
+            descs[d.group(1)] = name
+        if t in titles:
+            problems.append(f"{name}: same title as {titles[t]}")
+        titles[t] = name
+    return problems
 
 
 if __name__ == "__main__":

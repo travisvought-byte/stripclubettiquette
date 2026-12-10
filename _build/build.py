@@ -13,6 +13,7 @@ JavaScript. Edit the Markdown and CSV files, not the generated HTML.
 import csv
 import hashlib
 import html
+import json
 import re
 import shutil
 from collections import Counter, OrderedDict
@@ -789,8 +790,11 @@ def render_md(src_rel):
     body = checklists(body)
     title_m = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     title = re.sub(r"<[^>]+>", "", title_m.group(1)) if title_m else SITE_NAME
-    para = re.search(r"<p>(.*?)</p>", body, re.S)
-    desc = re.sub(r"<[^>]+>", "", para.group(1)) if para else ""
+    paras = [re.sub(r"<[^>]+>", "", p) for p in re.findall(r"<p>(.*?)</p>", body, re.S)]
+    # A dated status line ("Last updated: ...") says nothing about the page, so it
+    # makes a poor search description; use the first paragraph that does.
+    items = [re.sub(r"<[^>]+>", "", li) for li in re.findall(r"<li>(.*?)</li>", body, re.S)]
+    desc = next((p for p in paras + items if not re.match(r"\s*Last updated\b", p)), paras[0] if paras else "")
     return title, html.unescape(desc), body
 
 
@@ -859,12 +863,50 @@ def training_page(body):
 # Page template
 # ---------------------------------------------------------------------------
 
+def breadcrumb_parent(out_name):
+    """The section a page sits under, as (address, name), or None for top-level pages."""
+    if out_name.startswith(("club-", "state-")) or out_name == "claim.html":
+        return "directory.html", "Club directory"
+    if out_name.startswith("dancer-training-"):
+        return "dancer-training.html", "New dancer training"
+    return None
+
+
+def structured_data(out_name, title, full_title, desc, canon):
+    """WebSite on the home page; WebPage and BreadcrumbList everywhere else.
+
+    Only what the page itself states: its title, description and address."""
+    site = {"@type": "WebSite", "@id": f"{SITE_URL}/#website", "name": SITE_NAME, "url": f"{SITE_URL}/"}
+    if out_name == "index.html":
+        graph = [{**site, "description": desc, "inLanguage": "en-US"}]
+    else:
+        crumbs = [("Home", f"{SITE_URL}/")]
+        parent = breadcrumb_parent(out_name)
+        if parent and parent[0] != out_name:
+            crumbs.append((parent[1], f"{SITE_URL}/{parent[0]}"))
+        crumbs.append((title, canon))
+        graph = [
+            {"@type": "WebPage", "@id": canon, "url": canon, "name": full_title, "description": desc,
+             "inLanguage": "en-US", "isPartOf": site},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": n, "item": u}
+                for i, (n, u) in enumerate(crumbs, 1)]},
+        ]
+    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False,
+                      separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{data}</script>'
+
+
 def page(out_name, title, desc, body, full_title=None, wide=False):
     full_title = full_title or f"{title} | {SITE_NAME}"
     head_extra = ""
-    if SITE_URL:
+    if out_name == "404.html":
+        # Served at any mistyped address, so it names no address of its own.
+        head_extra += '<meta name="robots" content="noindex">'
+    elif SITE_URL:
         canon = SITE_URL + "/" + ("" if out_name == "index.html" else out_name)
         head_extra += f'<link rel="canonical" href="{e(canon)}"><meta property="og:url" content="{e(canon)}">'
+        head_extra += structured_data(out_name, title, full_title, desc[:300], canon)
     if GOATCOUNTER:
         head_extra += (f'<script data-goatcounter="https://{e(GOATCOUNTER)}.goatcounter.com/count" '
                        f'async src="https://gc.zgo.at/count.js"></script>')
