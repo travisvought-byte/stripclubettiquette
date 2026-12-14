@@ -4,6 +4,8 @@ Seven CSV files: UTF-8, comma-separated, with double quotes around any field tha
 
 To add new research, run `python3 _build/import_research.py CLUBS_CSV RECORDS_CSV` (pass `-` to skip either file, and add `--dry-run` to see the counts first). It merges new clubs into `clubs.csv` and records into `evidence.csv`, skips anything already there, publishes only records checked against the primary record, and stops without writing anything if a row has a value outside the lists below. Running it again on the same files adds nothing.
 
+To update rows already listed (status, address, website, operator, more sources or a note), run `python3 _build/apply_updates.py UPDATES_CSV [...]` with the columns `id,status,address,website,operator,alcohol,nudity,sources_add,notes_add` (blank keeps the current value; any change to status, address, website or operator needs a URL in `sources_add`). Add `--dry-run` to see the count first.
+
 ## clubs.csv
 
 One row per club.
