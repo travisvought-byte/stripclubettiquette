@@ -1,0 +1,27 @@
+{
+  "slug": "stage-name-in-lower-case",
+  "name": "Stage name",
+  "status": "draft",
+  "team": false,
+  "headline": "One line, in her words: who she is as a dancer.",
+  "pun": "",
+  "team_role": "",
+  "about": [
+    "Two or three short sentences in her words. No legal name, city, club she works at tonight, schedule or age."
+  ],
+  "photo": "",
+  "photo_alt": "",
+  "socials": [
+    {"label": "Instagram", "handle": "@handle", "url": "https://www.instagram.com/handle/"}
+  ],
+  "offers": [
+    {"kind": "booking", "title": "Features and appearances", "text": "Club features, guest nights and industry events, by written agreement.", "price": "", "url": "", "platform": ""},
+    {"kind": "coaching", "title": "Mentoring", "text": "What she teaches, for whom.", "price": "", "url": "", "platform": "Patreon"},
+    {"kind": "merch", "title": "Merch", "text": "What she sells.", "price": "", "url": "", "platform": "Spring"},
+    {"kind": "wishlist", "title": "Wishlist", "text": "Gifts ship without showing her address.", "price": "", "url": "", "platform": "Throne"},
+    {"kind": "tips", "title": "Tip jar", "text": "One line.", "price": "", "url": "", "platform": ""}
+  ],
+  "for_clubs": "",
+  "reviewed": "",
+  "notes": "Kinds allowed: booking, coaching, classes, merch, wishlist, tips, course, channel. Offers without a url don't show on a published page. Set status to published only after she has seen the page and said yes, and put that date in reviewed."
+}

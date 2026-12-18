@@ -305,3 +305,22 @@ details.reveal > p { margin: 0 0 0.6rem; padding: 0.5rem 0.75rem; background: va
 .role-art { flex: 0 1 18rem; width: 18rem; max-width: 100%; height: auto; padding: 0.4rem; box-sizing: border-box; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
 @media (max-width: 40rem) { .role-art { flex-basis: 100%; width: 100%; max-width: 22rem; margin: 0 auto 0.5rem; } }
 @media print { .role-art { display: none; } #main h2::before { content: none; } }
+
+/* Dancer pages (meet-*.html) */
+.dancer-head { display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+.dancer-head h1 { margin: 0; }
+.dancer-pic { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; flex: none; }
+.dancer-pic.mono { display: grid; place-items: center; background: var(--brand); color: var(--paper); font-size: 4.5rem; font-weight: 800; }
+.pun { font-weight: 700; color: var(--link); margin: 0.25rem 0; }
+.dancer-links, .offers, .never { list-style: none; padding: 0; }
+.dancer-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.offers { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.75rem; }
+.offer { border: 1px solid var(--line); border-radius: 8px; padding: 0.25rem 1rem 1rem; background: var(--panel); display: flex; flex-direction: column; }
+.offer h3 { display: flex; gap: 0.5rem; align-items: center; color: var(--link); }
+.offer h3 span { color: var(--ink); }
+.offer .btnlink { margin-top: auto; align-self: flex-start; }
+.offer-meta { color: var(--ink-2); font-size: 0.9rem; }
+.offer-todo { display: flex; gap: 0.4rem; align-items: center; margin-top: auto; color: var(--warn); background: var(--warn-bg); padding: 0.4rem 0.6rem; border-radius: 6px; font-weight: 600; }
+.never li { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.3rem 0; }
+.never .ic { color: var(--bad); margin-top: 0.2rem; }
+.small { font-size: 0.9rem; color: var(--ink-2); }

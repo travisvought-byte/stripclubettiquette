@@ -1,0 +1,64 @@
+{
+  "slug": "paige",
+  "name": "Paige",
+  "status": "draft",
+  "team": true,
+  "headline": "Veteran dancer, many years in the industry. Co-designer and manager of Strip Club Etiquette.",
+  "pun": "Turn the Paige.",
+  "team_role": "Co-designs and manages Strip Club Etiquette",
+  "about": [
+    "Paige has danced for many years and helps design and run Strip Club Etiquette, the free guide for dancers, clubs and customers."
+  ],
+  "socials": [
+    {
+      "label": "Instagram",
+      "handle": "@officialxxpaige",
+      "url": "https://www.instagram.com/officialxxpaige/"
+    }
+  ],
+  "offers": [
+    {
+      "kind": "booking",
+      "title": "Features and appearances",
+      "text": "Book Paige for a club feature, a guest night or an industry event. Every booking is a written agreement with the club or organizer, with a deposit up front.",
+      "price": "",
+      "url": "",
+      "platform": ""
+    },
+    {
+      "kind": "coaching",
+      "title": "Mentoring for new dancers",
+      "text": "A monthly membership for dancers starting out: how to pick a club, read a house fee, set boundaries and keep the money side straight. Nothing explicit.",
+      "price": "",
+      "url": "",
+      "platform": "Patreon"
+    },
+    {
+      "kind": "merch",
+      "title": "Merch",
+      "text": "Shirts, hats and stickers, printed when you order.",
+      "price": "",
+      "url": "",
+      "platform": "Spring"
+    },
+    {
+      "kind": "wishlist",
+      "title": "Wishlist",
+      "text": "Send a gift from her list. Throne ships it without showing anyone her address.",
+      "price": "",
+      "url": "",
+      "platform": "Throne"
+    },
+    {
+      "kind": "tips",
+      "title": "Tip jar",
+      "text": "If the guide helped you, say thanks.",
+      "price": "",
+      "url": "",
+      "platform": ""
+    }
+  ],
+  "for_clubs": "Run a club? Claim your free listing on Strip Club Etiquette and tell us Paige sent you.",
+  "reviewed": "",
+  "notes": "Draft built 2026-12-18. Waiting on Paige: her own words for the about text (one or two more sentences), which offers she wants, prices if any, and her links. Publish only after Travis and Paige say yes."
+}

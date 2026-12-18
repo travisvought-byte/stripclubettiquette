@@ -18,10 +18,12 @@ import re
 import shutil
 from collections import Counter, OrderedDict
 from datetime import date
+import sys
 from pathlib import Path
 
 import markdown
 
+import dancers as dancer_data
 import training
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -73,6 +75,16 @@ DANCER_REPORT_MONTHS = 12
 # ---------------------------------------------------------------------------
 # The new dancer training: one version per state, written into guides/ from
 # training/ (see training/README.md) before the pages are read.
+# Dancer pages (data/dancers/*.json). Drafts build only with --preview, never on the live site.
+PREVIEW = "--preview" in sys.argv
+DANCERS = dancer_data.load()
+LIVE_DANCERS = [d for d in DANCERS if d["status"] == "published"]
+
+
+def dancer_page_name(d):
+    return f"meet-{d['slug']}.html"
+
+
 TRAINING_STATES = training.generate()
 TRAINING = {code: f"dancer-training-{slug}.html" for code, _name, slug in TRAINING_STATES}
 
@@ -385,11 +397,20 @@ STATE_NAMES = {
 e = html.escape
 
 
+def credit_page():
+    """Paige's own page, once it is published."""
+    for d in LIVE_DANCERS:
+        if d["name"] == CREDIT_NAME:
+            return dancer_page_name(d)
+    return ""
+
+
 def credit_line():
     """The site credit shown in every page's footer."""
+    meet = f' <a href="{credit_page()}">Meet {e(CREDIT_NAME)} and work with her</a>.' if credit_page() else ""
     return (f'<p class="credit">{icon("heart")}<span><strong>Turn the Paige.</strong> This site is co-designed and '
             f'managed by {e(CREDIT_NAME)}, a veteran dancer with many years in the industry. '
-            f'<a href="{CREDIT_URL}">Follow and support {e(CREDIT_NAME)} on Instagram ({e(CREDIT_HANDLE)})</a>.</span></p>')
+            f'<a href="{CREDIT_URL}">Follow and support {e(CREDIT_NAME)} on Instagram ({e(CREDIT_HANDLE)})</a>.{meet}</span></p>')
 
 
 def icon(name, cls="ic"):
@@ -897,10 +918,12 @@ def structured_data(out_name, title, full_title, desc, canon):
     return f'<script type="application/ld+json">{data}</script>'
 
 
-def page(out_name, title, desc, body, full_title=None, wide=False):
+def page(out_name, title, desc, body, full_title=None, wide=False, noindex=False):
     full_title = full_title or f"{title} | {SITE_NAME}"
     head_extra = ""
-    if out_name == "404.html":
+    if noindex:
+        head_extra += '<meta name="robots" content="noindex">'
+    elif out_name == "404.html":
         # Served at any mistyped address, so it names no address of its own.
         head_extra += '<meta name="robots" content="noindex">'
     elif SITE_URL:
@@ -1995,6 +2018,7 @@ def about_page():
 
 <h2 id="team">Who helps run this site</h2>
 <p>{SITE_NAME} is co-designed and managed by {e(CREDIT_NAME)}, a veteran dancer with many years in the industry. If the site has helped you, follow and support her: <a href="{CREDIT_URL}">{e(CREDIT_NAME)} on Instagram ({e(CREDIT_HANDLE)})</a>.</p>
+{f'<p><a href="{credit_page()}">Meet {e(CREDIT_NAME)}: bookings, mentoring and more</a>.</p>' if credit_page() else ""}
 <p>People who help run the site are credited only by the name and links they choose.</p>
 
 <h2 id="rules">Ground rules</h2>
@@ -2011,6 +2035,83 @@ def about_page():
 <p>Everything here is general information from public sources, with the date it was checked. Laws change and differ by state and city. Check the linked source, or talk to a lawyer, before you act.</p>
 """
     return page("about.html", "About", f"What {SITE_NAME} is, how corrections work, and privacy.", body)
+
+
+def dancer_page(d):
+    """One dancer's page, from data/dancers/<slug>.json. See _build/dancers.py for what a page may hold."""
+    draft = d["status"] != "published"
+    name = d["name"]
+    out = dancer_page_name(d)
+    initial = e(name[:1].upper())
+    if d.get("photo"):
+        pic = f'<img class="dancer-pic" src="{e(d["photo"])}" alt="{e(d["photo_alt"])}" width="160" height="160">'
+    else:
+        pic = f'<span class="dancer-pic mono" aria-hidden="true">{initial}</span>'
+    socials = "".join(
+        f'<li><a class="btnlink" href="{e(s["url"])}" rel="noopener">{icon("heart")}<span>{e(s["label"])}'
+        f'{" " + e(s["handle"]) if s.get("handle") else ""}</span></a></li>' for s in d.get("socials", []))
+    note = ""
+    if draft:
+        note = (f'<p class="tip preview-note">{icon("info")}<span><strong>Preview, not live.</strong> {e(name)} sees and '
+                f'approves this page before it goes on the site. Offers marked \u201clink needed\u201d show only once she adds her link.</span></p>')
+    cards = []
+    for o in d.get("offers", []):
+        if not o.get("url") and not draft:
+            continue
+        ic, default_btn = dancer_data.OFFER_KINDS[o["kind"]]
+        meta = " \u00b7 ".join(x for x in (o.get("price", ""), f'through {o["platform"]}' if o.get("platform") else "") if x)
+        meta_html = f'<p class="offer-meta">{e(meta)}</p>' if meta else ""
+        if o.get("url"):
+            btn = (f'<a class="btnlink" href="{e(o["url"])}" rel="noopener">{e(o.get("button") or default_btn)}'
+                   f'<span class="sr"> ({e(o["title"])})</span></a>')
+        else:
+            btn = f'<p class="offer-todo">{icon("question")}<span>Link needed from {e(name)}</span></p>'
+        cards.append(f'<li class="offer"><h3>{icon(ic)}<span>{e(o["title"])}</span></h3><p>{e(o["text"])}</p>{meta_html}{btn}</li>')
+    offers = ""
+    if cards:
+        offers = (f'<section aria-labelledby="work-h"><h2 id="work-h">Work with {e(name)}</h2>'
+                  f'<ul class="offers">{"".join(cards)}</ul>'
+                  f'<p class="small">Each button goes straight to {e(name)}\u2019s own account on the service it names. '
+                  f'{SITE_NAME} doesn\u2019t handle the money. Bookings are for performances at clubs and events only.</p></section>')
+    free = []
+    if d.get("team"):
+        free = [("dancer-training.html", "file", "New dancer training", "Your state\u2019s law, the money and the first week"),
+                ("dancer-pay.html", "dollar", "What clubs charge dancers", "House fees and tip-outs by state"),
+                ("dancer-safety.html", "shield", "Looking out for each other", "Safety at work, without the drama"),
+                ("directory.html", "search", "Club directory", "Every club\u2019s public record")]
+    free_html = ""
+    if free:
+        free_html = (f'<section aria-labelledby="free-h"><h2 id="free-h">Free from {e(name)} and the team</h2>'
+                     f'{tiles(free)}</section>')
+    clubs_html = ""
+    if d.get("for_clubs"):
+        clubs_html = (f'<section aria-labelledby="clubs-h" class="panel"><h2 id="clubs-h">{icon("building")} For clubs</h2>'
+                      f'<p>{e(d["for_clubs"])}</p><p><a href="claim.html">Claim your free listing</a></p></section>')
+    never = ["Your legal name", "Where you live", "Which club you\u2019re at tonight, or your schedule",
+             "Anything explicit", "Any offer to meet customers outside a club"]
+    never_html = "".join(f'<li>{icon("x-circle")}<span>{e(x)}</span></li>' for x in never)
+    mail = f"mailto:{CLAIM_EMAIL}?subject=Dancer%20page" if CLAIM_EMAIL else "about.html#corrections"
+    body = f"""
+{note}
+<div class="dancer-head">{pic}<div><h1>{e(name)}</h1>
+<p class="lead">{e(d["headline"])}</p>
+{f'<p class="pun">{e(d["pun"])}</p>' if d.get("pun") else ""}
+<ul class="dancer-links">{socials}</ul></div></div>
+<section aria-labelledby="about-h"><h2 id="about-h">About {e(name)}</h2>
+{"".join(f"<p>{e(x)}</p>" for x in d["about"])}
+</section>
+{offers}
+{free_html}
+{clubs_html}
+<section aria-labelledby="own-h" class="panel"><h2 id="own-h">{icon("person")} Dancers: want a page like this?</h2>
+<p>A free page with your stage name, your links and the work you offer. You write it, you approve it, and you can take it down any time.</p>
+<p>What we never put on a dancer page:</p>
+<ul class="never">{never_html}</ul>
+<p><a href="{e(mail)}">Ask for your page</a></p>
+</section>
+"""
+    desc = f'{name}: {d["headline"]}'
+    return page(out, name, desc, body, noindex=draft)
 
 
 def not_found_page():
@@ -2064,6 +2165,12 @@ def main():
         pages.append(state_page_name(st))
     write("dancer-pay.html", dancer_pay_page())
     pages.append("dancer-pay.html")
+    for d in DANCERS:
+        if d["status"] == "published":
+            write(dancer_page_name(d), dancer_page(d))
+            pages.append(dancer_page_name(d))
+        elif PREVIEW:
+            write(dancer_page_name(d), dancer_page(d))  # preview only: not in the sitemap, marked noindex
 
     write("index.html", home_page())
     write("directory.html", directory_page())

@@ -179,6 +179,11 @@ def search_problems(pages):
         if name == "404.html":
             continue
         text = (SITE / name).read_text(encoding="utf-8")
+        if '<meta name="robots" content="noindex">' in text:
+            # Preview pages (build.py --preview) are kept out of search on purpose.
+            if ("" if name == "index.html" else name) in listed:
+                problems.append(f"{name}: marked noindex but listed in sitemap.xml")
+            continue
         if ("" if name == "index.html" else name) not in listed:
             problems.append(f"{name}: not in sitemap.xml")
         if '<link rel="canonical"' not in text:
