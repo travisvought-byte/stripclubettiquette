@@ -25,7 +25,7 @@ DIR = ROOT / "data" / "dancers"
 
 ALLOWED_KEYS = {"slug", "name", "status", "team", "headline", "pun", "about", "team_role", "photo",
                 "photo_alt", "socials", "offers", "for_clubs", "reviewed", "notes"}
-OFFER_KEYS = {"kind", "title", "text", "price", "url", "button", "platform"}
+OFFER_KEYS = {"kind", "title", "text", "price", "url", "button", "platform", "includes"}
 SOCIAL_KEYS = {"label", "handle", "url"}
 
 # kind: (icon, default button text)
@@ -89,7 +89,7 @@ def all_text(d):
     parts = [d.get("headline", ""), d.get("pun", ""), d.get("team_role", ""), d.get("for_clubs", "")]
     parts += d.get("about", [])
     for o in d.get("offers", []):
-        parts += [o.get("title", ""), o.get("text", ""), o.get("price", ""), o.get("button", "")]
+        parts += [o.get("title", ""), o.get("text", ""), o.get("price", ""), o.get("button", "")] + list(o.get("includes", []))
     return "\n".join(parts)
 
 
@@ -117,6 +117,9 @@ def check(d, fname):
             errs.append(f"offer {o.get('title')!r} has unknown fields {sorted(set(o) - OFFER_KEYS)}")
         if o.get("kind") not in OFFER_KINDS:
             errs.append(f"offer {o.get('title')!r}: kind must be one of {sorted(OFFER_KINDS)}")
+        inc = o.get("includes", [])
+        if not isinstance(inc, list) or not all(isinstance(x, str) and x.strip() for x in inc):
+            errs.append(f"offer {o.get('title')!r}: includes must be a list of short lines")
         if not o.get("title") or not o.get("text"):
             errs.append("every offer needs a title and text")
         if o.get("url") and host_ok(o["url"]):

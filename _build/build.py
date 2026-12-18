@@ -2066,13 +2066,20 @@ def dancer_page(d):
                    f'<span class="sr"> ({e(o["title"])})</span></a>')
         else:
             btn = f'<p class="offer-todo">{icon("question")}<span>Link needed from {e(name)}</span></p>'
-        cards.append(f'<li class="offer"><h3>{icon(ic)}<span>{e(o["title"])}</span></h3><p>{e(o["text"])}</p>{meta_html}{btn}</li>')
+        inc = o.get("includes", [])
+        inc_html = (f'<p class="offer-inc-h">What\u2019s included</p><ul class="offer-inc">'
+                    + "".join(f'<li>{icon("check-circle")}<span>{e(x)}</span></li>' for x in inc) + '</ul>') if inc else ""
+        cards.append(f'<li class="offer"><h3>{icon(ic)}<span>{e(o["title"])}</span></h3><p>{e(o["text"])}</p>{inc_html}{meta_html}{btn}</li>')
     offers = ""
     if cards:
         offers = (f'<section aria-labelledby="work-h"><h2 id="work-h">Work with {e(name)}</h2>'
                   f'<ul class="offers">{"".join(cards)}</ul>'
                   f'<p class="small">Each button goes straight to {e(name)}\u2019s own account on the service it names. '
-                  f'{SITE_NAME} doesn\u2019t handle the money. Bookings are for performances at clubs and events only.</p></section>')
+                  f'{SITE_NAME} doesn\u2019t handle the money. Bookings are for performances at clubs and events only.</p>'
+                  + (f'<p class="tip">{icon("info")}<span><strong>The training stays free.</strong> Any club or dancer can read it or '
+                     f'print the pocket booklets for their state from <a href="dancer-training.html">dancer training</a>, '
+                     f'with or without a booking.</span></p>' if any(o.get("kind") == "booking" for o in d.get("offers", [])) else "")
+                  + '</section>')
     free = []
     if d.get("team"):
         free = [("dancer-training.html", "file", "New dancer training", "Your state\u2019s law, the money and the first week"),

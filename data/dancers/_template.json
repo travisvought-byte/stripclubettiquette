@@ -12,14 +12,56 @@
   "photo": "",
   "photo_alt": "",
   "socials": [
-    {"label": "Instagram", "handle": "@handle", "url": "https://www.instagram.com/handle/"}
+    {
+      "label": "Instagram",
+      "handle": "@handle",
+      "url": "https://www.instagram.com/handle/"
+    }
   ],
   "offers": [
-    {"kind": "booking", "title": "Features and appearances", "text": "Club features, guest nights and industry events, by written agreement.", "price": "", "url": "", "platform": ""},
-    {"kind": "coaching", "title": "Mentoring", "text": "What she teaches, for whom.", "price": "", "url": "", "platform": "Patreon"},
-    {"kind": "merch", "title": "Merch", "text": "What she sells.", "price": "", "url": "", "platform": "Spring"},
-    {"kind": "wishlist", "title": "Wishlist", "text": "Gifts ship without showing her address.", "price": "", "url": "", "platform": "Throne"},
-    {"kind": "tips", "title": "Tip jar", "text": "One line.", "price": "", "url": "", "platform": ""}
+    {
+      "kind": "booking",
+      "title": "Features and appearances",
+      "text": "Club features, guest nights and industry events, by written agreement.",
+      "price": "",
+      "url": "",
+      "platform": "",
+      "includes": [
+        "What a club gets with a booking, one short line each (optional)"
+      ]
+    },
+    {
+      "kind": "coaching",
+      "title": "Mentoring",
+      "text": "What she teaches, for whom.",
+      "price": "",
+      "url": "",
+      "platform": "Patreon"
+    },
+    {
+      "kind": "merch",
+      "title": "Merch",
+      "text": "What she sells.",
+      "price": "",
+      "url": "",
+      "platform": "Spring"
+    },
+    {
+      "kind": "wishlist",
+      "title": "Wishlist",
+      "text": "Gifts ship without showing her address.",
+      "price": "",
+      "url": "",
+      "platform": "Throne"
+    },
+    {
+      "kind": "tips",
+      "title": "Tip jar",
+      "text": "One line.",
+      "price": "",
+      "url": "",
+      "platform": ""
+    }
   ],
   "for_clubs": "",
   "reviewed": "",

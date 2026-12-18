@@ -19,9 +19,15 @@
   "offers": [
     {
       "kind": "booking",
-      "title": "Features and appearances",
-      "text": "Book Paige for a club feature, a guest night or an industry event. Every booking is a written agreement with the club or organizer, with a deposit up front.",
-      "price": "",
+      "title": "Guest feature at your club",
+      "text": "Paige comes to your club as a guest dancer for the night and brings the Strip Club Etiquette training with her. It’s educational and built to protect your dancers, and any dancer who wants to take part can join in.",
+      "includes": [
+        "A guest feature at your club, set by a written agreement with a deposit up front",
+        "A stack of printed Strip Club Etiquette pocket guides: one for each of your dancers, or a stack for the club to keep on hand",
+        "A short, friendly walk-through of the guide for any dancers who want to join, with time for their questions",
+        "Final price set by the night, travel and how many guides you need"
+      ],
+      "price": "$600 to $1,000 per appearance",
       "url": "",
       "platform": ""
     },
@@ -60,5 +66,5 @@
   ],
   "for_clubs": "Run a club? Claim your free listing on Strip Club Etiquette and tell us Paige sent you.",
   "reviewed": "",
-  "notes": "Draft built 2026-12-18. Waiting on Paige: her own words for the about text (one or two more sentences), which offers she wants, prices if any, and her links. Publish only after Travis and Paige say yes."
+  "notes": "Draft built 2026-12-18. Dec 18: Travis and Paige like it; guest feature priced at $600 to $1,000 per appearance, with printed guides, per Travis. Still waiting on Paige: her own words for the about text, her links (how clubs book her, Patreon, store, Throne, tips). Payment links stay off and the page stays a draft until Travis and Paige say to publish."
 }
