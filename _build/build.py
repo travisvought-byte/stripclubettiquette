@@ -19,11 +19,13 @@ import shutil
 from collections import Counter, OrderedDict
 from datetime import date
 import sys
+from urllib.parse import quote
 from pathlib import Path
 
 import markdown
 
 import dancers as dancer_data
+import products as product_data
 import training
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -78,6 +80,7 @@ DANCER_REPORT_MONTHS = 12
 # Dancer pages (data/dancers/*.json). Drafts build only with --preview, never on the live site.
 PREVIEW = "--preview" in sys.argv
 DANCERS = dancer_data.load()
+PRODUCTS = product_data.load()
 LIVE_DANCERS = [d for d in DANCERS if d["status"] == "published"]
 
 
@@ -2125,6 +2128,62 @@ def dancer_page(d):
     return page(out, name, desc, body, noindex=draft)
 
 
+def product_page(p):
+    draft = p["status"] != "published"
+    note = ""
+    if draft:
+        note = (f'<p class="tip preview-note">{icon("info")}<span><strong>Preview, not live.</strong> '
+                f'Prices and wording are proposals until the owner approves them.</span></p>')
+    mods = ""
+    if p.get("modules"):
+        parts = []
+        for n, m in enumerate(p["modules"], 1):
+            pts = "".join(f'<li>{icon("check-circle")}<span>{e(x)}</span></li>' for x in m.get("points", []))
+            quiz = ""
+            q = m.get("quiz")
+            if q:
+                opts = "".join(f"<li>{e(o)}</li>" for o in q["options"])
+                quiz = (f'<div class="quiz"><p><b>Check yourself:</b> {e(q["q"])}</p><ol type="A">{opts}</ol>'
+                        f'<details><summary>Show the answer</summary><p>{e(q["options"][q["answer"]])}</p></details></div>')
+            parts.append(f'<li class="module"><h3>Part {n}: {e(m["title"])}</h3><ul class="offer-inc">{pts}</ul>{quiz}'
+                         f'<p><a href="{e(m["read"])}">{e(m["read_text"])}</a></p></li>')
+        mods = f'<section aria-labelledby="mods-h"><h2 id="mods-h">The course</h2><ol class="modules">{"".join(parts)}</ol></section>'
+    cards = []
+    for i in p.get("items", []):
+        inc = i.get("includes", [])
+        inc_html = (f'<p class="offer-inc-h">What\u2019s included</p><ul class="offer-inc">'
+                    + "".join(f'<li>{icon("check-circle")}<span>{e(x)}</span></li>' for x in inc) + "</ul>") if inc else ""
+        price = f'<p class="offer-meta">{e(i["price"])}</p>' if i.get("price") else ""
+        link = f'<p><a href="{e(i["link"])}">{e(i["link_text"])}</a></p>' if i.get("link") else ""
+        cards.append(f'<li class="offer"><h3>{icon(i.get("icon", "list"))}<span>{e(i["title"])}</span></h3>'
+                     f'<p>{e(i["text"])}</p>{inc_html}{price}{link}</li>')
+    items = f'<section aria-labelledby="items-h"><h2 id="items-h">What you can book</h2><ul class="offers">{"".join(cards)}</ul></section>' if cards else ""
+    price_line = f'<p class="lead">{e(p["price_line"])}</p>' if p.get("price_line") else ""
+    rules = ""
+    if p.get("rules"):
+        rl = "".join(f"<li>{e(x)}</li>" for x in p["rules"])
+        rules = f'<section aria-labelledby="rules-h" class="panel"><h2 id="rules-h">{e(p.get("rules_title", "Ground rules"))}</h2><ul>{rl}</ul></section>'
+    a = p["action"]
+    if p.get("form_url"):
+        href = p["form_url"]
+    else:
+        href = f'mailto:{CLAIM_EMAIL}?subject={quote(a["subject"])}'
+    pay = f'<p>{e(p["pay"])}</p>' if p.get("pay") else ""
+    act = (f'<section aria-labelledby="act-h"><h2 id="act-h">Get started</h2>{pay}'
+           f'<p><a class="btnlink" href="{e(href)}" rel="noopener">{e(a["text"])}</a></p></section>')
+    body = f"""
+{note}
+<h1>{e(p["title"])}</h1>
+<p class="lead">{e(p["lead"])}</p>
+{price_line}
+{mods}
+{items}
+{rules}
+{act}
+"""
+    return page(f'{p["slug"]}.html', p["title"], p["desc"], body, noindex=draft)
+
+
 def not_found_page():
     body = """
 <h1>Page not found</h1>
@@ -2182,6 +2241,13 @@ def main():
             pages.append(dancer_page_name(d))
         elif PREVIEW:
             write(dancer_page_name(d), dancer_page(d))  # preview only: not in the sitemap, marked noindex
+
+    for p in PRODUCTS:
+        if p["status"] == "published":
+            write(f'{p["slug"]}.html', product_page(p))
+            pages.append(f'{p["slug"]}.html')
+        elif PREVIEW:
+            write(f'{p["slug"]}.html', product_page(p))  # preview only: noindex, not in the sitemap
 
     write("index.html", home_page())
     write("directory.html", directory_page())

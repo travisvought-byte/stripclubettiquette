@@ -1,0 +1,57 @@
+{
+  "slug": "party-nights",
+  "status": "draft",
+  "title": "Plan a party night at a club",
+  "desc": "Bachelor, bachelorette, birthday or any group night at a licensed club, planned ahead with the club and paid up front, with a host who knows the industry along for the night if you want one.",
+  "lead": "Bachelor, bachelorette, birthday, divorce or just a night out. We plan it with the club ahead of time so the money is settled before you arrive, and a host who knows how clubs work can come along to keep the night running smoothly.",
+  "items": [
+    {
+      "icon": "list",
+      "title": "Plan ahead",
+      "price": "$25 a guest, $150 minimum",
+      "text": "We set the night up with the club before you go, so nobody in your group is working out money at the door.",
+      "includes": [
+        "The right club for your group, with cover, a reserved section and a drink package or tab arranged with the club",
+        "Everything the club offers your group paid to the club ahead of time, at the club's own prices",
+        "Dance dollars bought ahead if you want them, with the club's fee shown before you pay",
+        "A timeline for the night and a ride plan to get everyone home",
+        "Our free etiquette guide sent to everyone in the group"
+      ]
+    },
+    {
+      "icon": "heart",
+      "title": "Hosted night",
+      "price": "$300 for up to 10 guests, $500 for up to 20",
+      "text": "Everything in Plan ahead, plus a host with your group all night: the person who handles the club staff, the tab and the timing so you can enjoy it.",
+      "includes": [
+        "A host who knows the industry, named on your booking: Paige, Travis or another trained host",
+        "A 20-minute heads-up before the night on how clubs work, tipping, dances and what's expected of guests",
+        "Your one point of contact with the club, from arrival to last call",
+        "Looking after the guest of honor, and making sure everyone gets home"
+      ]
+    },
+    {
+      "icon": "message",
+      "title": "Etiquette class only",
+      "price": "$75 a group",
+      "text": "Going on your own? A live 30-minute video session for your group on how clubs work, what things cost, how to tip and how to treat dancers well. Questions welcome.",
+      "link": "etiquette.html",
+      "link_text": "Read the free guide"
+    }
+  ],
+  "rules_title": "How every party works",
+  "rules": [
+    "Parties happen only inside licensed clubs, during the club's regular hours and under its rules. We never arrange anything at a home or any other venue.",
+    "Legal entertainment only. Hosts and planners never arrange anything private or sexual with dancers, and a host leaves if anyone asks.",
+    "Everyone must meet the club's age rule, and anyone drinking must be 21 or older with ID.",
+    "Dancers are treated with respect. A host can end the night for anyone who won't.",
+    "Before you book, we tell you what our records show about the club, including any stay-away record."
+  ],
+  "pay": "Our fee is invoiced and paid by bank transfer or check before the night. What the club sells your group is paid to the club directly, ahead of time, at its own prices.",
+  "action": {
+    "text": "Ask about a party",
+    "subject": "Party night"
+  },
+  "notes": "Draft 2026-12-19. Prices are proposals. Benchmarks in the task notes (party-benchmarks.md): club packages about $50-100 a person; all-in planners about $240-440 a person; no published flat fee for a host or a paid etiquette class found. Clubs pay some planners a commission; Travis decides whether to take any (it could look like steering, so disclose if so). Inquiry form: Tally OQPqeR, built and unpublished.",
+  "form_url": "https://tally.so/r/OQPqeR"
+}
