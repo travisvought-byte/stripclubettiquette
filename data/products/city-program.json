@@ -1,0 +1,29 @@
+{
+  "slug": "city-program",
+  "status": "draft",
+  "title": "Run it in your city",
+  "desc": "For dancers and nightlife hosts outside Ohio: the Strip Club Etiquette playbook, templates and coaching calls with Paige to set up party nights, etiquette classes and guest features where you live.",
+  "lead": "We can't be everywhere in person. If you're an experienced dancer or host outside Ohio, Paige will help you set up the same party nights, classes and guest features in your city, with the playbook and templates we use.",
+  "items": [
+    {"icon": "file", "title": "The playbook", "price": "$297 one time",
+     "text": "Everything we use, written down so you can run it yourself.",
+     "includes": ["How to plan a party night with a club, step by step", "Templates: party agreement, host checklist, intake form and pricing sheet", "The free printable guides for your state, ready to hand out", "How to talk to club managers about guest features"]},
+    {"icon": "person", "title": "Launch with Paige", "price": "$1,250 one time",
+     "text": "The playbook plus Paige's help getting your first bookings.",
+     "includes": ["Three one-hour coaching calls with Paige", "Your city listed on our party nights page, pointing groups to you", "A featured dancer page for your first year", "Review of your prices and your first party agreement"]},
+    {"icon": "list", "title": "Stay listed", "price": "$49 a month after the first year",
+     "text": "Keep your city on our party nights page and keep your featured page. Cancel any month."},
+    {"icon": "message", "title": "Extra coaching", "price": "$175 a call",
+     "text": "A one-hour call with Paige whenever you want help with a club, a booking or a problem night."}
+  ],
+  "rules_title": "Ground rules for city partners",
+  "rules": [
+    "You run your own business, under your own state and local laws and licenses.",
+    "Parties happen only inside licensed clubs, during regular hours, and are legal entertainment only.",
+    "No revenue share: you keep what you earn.",
+    "We remove a city listing that breaks these rules or gets a credible complaint."
+  ],
+  "pay": "We send an invoice. Pay by bank transfer or check, or through Paige's Patreon for monthly plans.",
+  "action": {"text": "Ask about your city", "subject": "Run it in your city"},
+  "notes": "Draft 2026-12-19 on Travis's word (help dancers outside Ohio set up similar programs). Benchmarks: program-benchmarks.md (playbooks $147-700; typical programs $1,000-1,500 with calls; premium $2,500-3,000; licence $15-25/mo; coaching $130-235/hr; no revenue share standard). Templates still to be written before launch."
+}
