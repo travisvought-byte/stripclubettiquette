@@ -5,16 +5,44 @@
   "desc": "Dancers: get your own page on Strip Club Etiquette with your stage name, links and offers, set up by Paige, and join the roster that works party nights, classes and guest features.",
   "lead": "A page of your own, in your stage name, that clubs, party groups and fans can find. Paige runs it, and you approve every word. Want more work? Join the roster that hosts party nights, teaches classes and does guest features.",
   "items": [
-    {"icon": "heart", "title": "Basic page", "price": "Free",
-     "text": "Your stage name, a short line about you and links to your own accounts. You write it, you approve it, and you can take it down any time.", "link": "meet-paige.html", "link_text": "See an example"},
-    {"icon": "check-circle", "title": "Featured page", "price": "$25 a month, or $250 a year",
-     "text": "Everything in the basic page, set up and written with Paige, and shown first on the dancers list.",
-     "includes": ["Your offers on cards: bookings, merch, wishlist, tips, classes", "A booking form that comes to you, not to us", "Changes made within two business days", "Cancel any month"]},
-    {"icon": "person", "title": "Featured plus Paige", "price": "$40 a month, or $450 a year",
-     "text": "A featured page plus a 30-minute call with Paige each month about your offers, your prices and growing your bookings."},
-    {"icon": "list", "title": "Join the host roster", "price": "Paid per booking",
-     "text": "Experienced dancers can opt in to host party nights, teach etiquette classes or do guest features when we book them.",
-     "includes": ["You choose which bookings you take", "Your pay for each booking is agreed in writing before the night", "We confirm every host is 21 or older, in person or on video, before the first booking", "The same ground rules as every party: licensed clubs only, legal entertainment only"]}
+    {
+      "icon": "heart",
+      "title": "Basic page",
+      "price": "Free",
+      "text": "Your stage name, a short line about you and links to your own accounts. You write it, you approve it, and you can take it down any time.",
+      "link": "meet-paige.html",
+      "link_text": "See an example"
+    },
+    {
+      "icon": "check-circle",
+      "title": "Featured page",
+      "price": "$25 a month, or $250 a year",
+      "text": "Everything in the basic page, set up and written with Paige, and shown first on the dancers list.",
+      "includes": [
+        "Your offers on cards: bookings, merch, wishlist, tips, classes",
+        "A booking form that comes to you, not to us",
+        "Changes made within two business days",
+        "Cancel any month"
+      ]
+    },
+    {
+      "icon": "person",
+      "title": "Featured plus Paige",
+      "price": "$40 a month, or $450 a year",
+      "text": "A featured page plus a 30-minute call with Paige each month about your offers, your prices and growing your bookings."
+    },
+    {
+      "icon": "list",
+      "title": "Join the host roster",
+      "price": "Paid per booking",
+      "text": "Experienced dancers can opt in to host party nights, teach etiquette classes or do guest features when we book them.",
+      "includes": [
+        "You choose which bookings you take",
+        "Your pay for each booking is agreed in writing before the night",
+        "We confirm every host is 21 or older, in person or on video, before the first booking",
+        "The same ground rules as every party: licensed clubs only, legal entertainment only"
+      ]
+    }
   ],
   "rules_title": "What we never publish",
   "rules": [
@@ -24,6 +52,9 @@
     "Paying for a page never changes a club's rating or anything in our records."
   ],
   "pay": "Featured pages are paid through Paige's Patreon or by invoice. Roster pay comes from each booking and is set before the night.",
-  "action": {"text": "Ask about a page", "subject": "Dancer page"},
-  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). Before going live: README ground rule 3 needs a line allowing dancers' own pages in the stage name they choose (owner direction Dec 19), and a dancers list page."
+  "action": {
+    "text": "Ask about a page",
+    "subject": "Dancer page"
+  },
+  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). README ground rule 3 now carries the dancer-page line, shown on the site only once this page is published. Still needed before launch: a dancers list page."
 }

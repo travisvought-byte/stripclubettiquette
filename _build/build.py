@@ -1892,7 +1892,12 @@ def readme_section(title):
     m = re.search(rf"^## {re.escape(title)}\s*$(.*?)(?=^## |\Z)", text, re.S | re.M)
     if not m:
         return ""
-    body = markdown.markdown(m.group(1), extensions=["sane_lists"])
+    section = m.group(1)
+    # Text marked for a draft offer shows only once that offer's page is published (or in --preview).
+    live = {p["slug"] for p in PRODUCTS if p["status"] == "published"}
+    section = re.sub(r"<!--([a-z0-9-]+)-->(.*?)<!--/\1-->",
+                     lambda mm: mm.group(2) if (PREVIEW or mm.group(1) in live) else "", section, flags=re.S)
+    body = markdown.markdown(section, extensions=["sane_lists"])
     body = re.sub(r'href="([^"]+)"', lambda mm: f'href="{e(resolve("README.md", html.unescape(mm.group(1))))}"', body)
     return friendly_link_text(body)
 
