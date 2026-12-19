@@ -8,8 +8,7 @@
   "team_role": "Co-designs and manages Strip Club Etiquette",
   "about": [
     "Paige has danced for many years and helps design and run Strip Club Etiquette, the free guide for dancers, clubs and customers.",
-    "“I wish I’d had this when I started, so I knew where to go.”",
-    "That’s why the guide puts the business side, the law, safety and even where to buy your shoes in one place, free, for every new dancer.",
+    "“I wish I had this when I started. It would have saved a lot of time and a lot of struggle.”",
     "Paige is great in person. Book her for a night at your club, or for a new dancer crash course with dancers from clubs across your city, starting in Columbus."
   ],
   "socials": [
@@ -33,6 +32,21 @@
       "price": "$600 to $1,000 per appearance",
       "url": "https://tally.so/r/vXB6gl",
       "button": "Ask about a booking",
+      "platform": "Tally"
+    },
+    {
+      "kind": "booking",
+      "title": "Pole performance at your event",
+      "text": "Paige and another dancer bring a portable pole to your event for clothed entertainment, a pole demonstration or a pole fitness session. Book it for as long as you like.",
+      "includes": [
+        "A portable stage pole, set up and taken down by the dancers",
+        "Two clothed dancers, dressed to suit your venue and the law where it is",
+        "Entertainment, a demonstration or a fitness session: you choose",
+        "Reputable venues and events only, set by a written agreement. We can decline any booking we aren’t comfortable with"
+      ],
+      "price": "$100 to $200 per dancer, per hour",
+      "url": "https://tally.so/r/vXB6gl",
+      "button": "Ask about an event",
       "platform": "Tally"
     },
     {
