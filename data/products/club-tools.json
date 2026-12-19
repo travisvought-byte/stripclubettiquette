@@ -5,21 +5,62 @@
   "desc": "Paid tools for club owners and managers: listing upkeep, event posts, audition posts, a guest feature with Paige, printed dancer guides and a staff safety course. Ratings are never for sale.",
   "lead": "Your claimed listing is free and always will be. These paid tools save your managers time and show dancers and customers that your club takes safety seriously. None of them changes your rating or where you show up.",
   "items": [
-    {"icon": "list", "title": "Listing upkeep", "price": "$49 a month",
-     "text": "We keep your claimed listing current so nobody on your team has to remember to.",
-     "includes": ["A check-in each month to confirm hours, prices and dancer terms", "Your changes made within two business days", "Event and audition posts included", "Cancel any month"]},
-    {"icon": "bulb", "title": "Event post", "price": "$25 an event",
-     "text": "One dated event, such as a theme night or a guest feature, shown on your listing and your state page. It comes down the day after it ends.",
-     "includes": ["Date, time, cover and a short description in your words", "Nothing explicit and no dancer names unless the dancer chooses hers"]},
-    {"icon": "person", "title": "Audition and hiring post", "price": "$25 for 30 days",
-     "text": "Tell dancers you're hiring, beside the terms they care about most.",
-     "includes": ["Shown only with your published worker status, house fee and tip-out, the same rule as a free hiring notice", "Audition hours and the club's own booking line, after we confirm you speak for the club"]},
-    {"icon": "heart", "title": "A guest feature with Paige", "price": "$600 to $1,000 a night", "link": "meet-paige.html", "link_text": "See Paige's page",
-     "text": "A guest dancer night that brings the training with it: printed guides for your dancers and a short walk-through for anyone who wants to join."},
-    {"icon": "file", "title": "Printed guides for your dancers", "price": "Quoted per order",
-     "text": "Pocket booklets of the dancer training for your state, printed and shipped as a stack for your dressing room. The same booklets are always free to print yourself from dancer training.", "link": "dancer-training.html", "link_text": "Print them free"},
-    {"icon": "shield", "title": "Staff safety course", "price": "$250 a session", "link": "staff-course.html", "link_text": "See the course",
-     "text": "A live session for your managers, security and floor staff, built on the Club Safety Standard, with a dated certificate for your records."}
+    {
+      "icon": "list",
+      "title": "Listing upkeep",
+      "price": "$199 a month",
+      "text": "We keep your claimed listing current so nobody on your team has to remember to.",
+      "includes": [
+        "A check-in each month to confirm hours, prices and dancer terms",
+        "Your changes made within two business days",
+        "Event and audition posts included",
+        "Cancel any month"
+      ]
+    },
+    {
+      "icon": "bulb",
+      "title": "Event post",
+      "price": "$49 an event",
+      "text": "One dated event, such as a theme night or a guest feature, shown on your listing and your state page. It comes down the day after it ends.",
+      "includes": [
+        "Date, time, cover and a short description in your words",
+        "Nothing explicit and no dancer names unless the dancer chooses hers"
+      ]
+    },
+    {
+      "icon": "person",
+      "title": "Audition and hiring post",
+      "price": "$69 for 30 days",
+      "text": "Tell dancers you're hiring, beside the terms they care about most.",
+      "includes": [
+        "Shown only with your published worker status, house fee and tip-out, the same rule as a free hiring notice",
+        "Audition hours and the club's own booking line, after we confirm you speak for the club"
+      ]
+    },
+    {
+      "icon": "heart",
+      "title": "A guest feature with Paige",
+      "price": "$1,000 to $1,500 a night",
+      "link": "meet-paige.html",
+      "link_text": "See Paige's page",
+      "text": "A guest dancer night that brings the training with it: printed guides for your dancers and a short walk-through for anyone who wants to join."
+    },
+    {
+      "icon": "file",
+      "title": "Printed guides for your dancers",
+      "price": "Quoted per order",
+      "text": "Pocket booklets of the dancer training for your state, printed and shipped as a stack for your dressing room. The same booklets are always free to print yourself from dancer training.",
+      "link": "dancer-training.html",
+      "link_text": "Print them free"
+    },
+    {
+      "icon": "shield",
+      "title": "Staff safety course",
+      "price": "$750 a session",
+      "link": "staff-course.html",
+      "link_text": "See the course",
+      "text": "A live session for your managers, security and floor staff, built on the Club Safety Standard, with a dated certificate for your records."
+    }
   ],
   "rules_title": "What paying never buys",
   "rules": [
@@ -29,6 +70,9 @@
     "We edit or remove anything false, explicit, or that suggests anything beyond legal entertainment."
   ],
   "pay": "We send an invoice. Pay by check or bank transfer. There's no card form on this site.",
-  "action": {"text": "Ask about club tools", "subject": "Club tools"},
-  "notes": "Draft 2026-12-19. Prices are proposals for Travis to set; not checked against a market rate (none found in public sources). Goes live only on Travis's yes."
+  "action": {
+    "text": "Ask about club tools",
+    "subject": "Club tools"
+  },
+  "notes": "Draft 2026-12-19, repriced after Travis said first prices were far too low. Benchmarks: club-dancer-benchmarks.md (featured listings typical $150-300/mo; job posts $59-69; on-site training $500-1,000; guest feature $1,000-1,500 plus travel). Guest feature price on Paige's live page is still $600-1,000 until Travis says to change it."
 }

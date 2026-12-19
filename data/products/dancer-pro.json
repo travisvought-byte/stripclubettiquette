@@ -5,14 +5,34 @@
   "desc": "A monthly membership for dancers run by Paige: a live question time each month, printable money and safety tools, and help with your free dancer page.",
   "lead": "Everything on Strip Club Etiquette stays free. Dancer Pro is for dancers who want more of Paige's time and a set of tools to keep the money side straight.",
   "items": [
-    {"icon": "message", "title": "Live questions with Paige", "price": "Monthly",
-     "text": "A live session each month. Bring your questions about clubs, fees, regulars, boundaries and getting started. Nothing explicit."},
-    {"icon": "file", "title": "Printable tools", "price": "New tools added over time",
-     "text": "A nightly earnings and house-fee log, a club comparison sheet for auditions, and a checklist for guest feature agreements."},
-    {"icon": "heart", "title": "Help with your dancer page", "price": "Members first",
-     "text": "Paige helps you write and set up your own free page with your stage name, links and offers.", "link": "meet-paige.html", "link_text": "See an example"}
+    {
+      "icon": "message",
+      "title": "Live questions with Paige",
+      "price": "Monthly",
+      "text": "A live session each month. Bring your questions about clubs, fees, regulars, boundaries and getting started. Nothing explicit."
+    },
+    {
+      "icon": "file",
+      "title": "Printable tools",
+      "price": "New tools added over time",
+      "text": "A nightly earnings and house-fee log, a club comparison sheet for auditions, and a checklist for guest feature agreements."
+    },
+    {
+      "icon": "heart",
+      "title": "Help with your dancer page",
+      "price": "Members first",
+      "text": "Paige helps you write and set up your own free page with your stage name, links and offers.",
+      "link": "meet-paige.html",
+      "link_text": "See an example"
+    },
+    {
+      "icon": "person",
+      "title": "One-on-one time with Paige",
+      "price": "$125 an hour, or 3 calls for $350",
+      "text": "A private video call about your own situation: picking a club, handling a regular, setting up your page or the money side."
+    }
   ],
-  "price_line": "$5 a month through Paige's Patreon. Cancel any time.",
+  "price_line": "$15 a month through Paige's Patreon. Cancel any time.",
   "rules_title": "Ground rules",
   "rules": [
     "Members must be 18 or older.",
@@ -21,6 +41,9 @@
     "The free guides, training and booklets stay free for everyone."
   ],
   "pay": "Membership runs on Patreon, which takes payment and handles cancellations. The money goes to Paige.",
-  "action": {"text": "Join Dancer Pro", "subject": "Dancer Pro"},
-  "notes": "Draft 2026-12-19. $5 a month is a proposal (a dancer app's Pro tier is $4.99 a month). Needs Paige's Patreon link and her yes; tools to be built before launch."
+  "action": {
+    "text": "Join Dancer Pro",
+    "subject": "Dancer Pro"
+  },
+  "notes": "Draft 2026-12-19, repriced: membership typical $15-25/mo, 1:1 coaching $125/hr (club-dancer-benchmarks.md). Needs Paige's Patreon link and her yes; printable tools to be built before launch."
 }

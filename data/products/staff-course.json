@@ -5,23 +5,99 @@
   "desc": "A short course for club managers, security and floor staff on the Club Safety Standard: dancer safety, fair pay, spotting trafficking and treating customers fairly. Free to read; live sessions with a certificate on request.",
   "lead": "Four short parts, built on the Club Safety Standard. Read it free and check yourself with the questions. Book a live session for your team when you want a dated certificate for your records.",
   "modules": [
-    {"title": "Dancer safety", "read": "standard.html", "read_text": "Read the Club Safety Standard",
-     "points": ["Security on duty all open hours, watching dancer-customer interactions", "Panic buttons in private areas, dressing rooms and restrooms, tested monthly", "Keypad-locked dressing rooms", "A written procedure for abusive customers", "Private areas visible to staff or on camera, with no locking doors"],
-     "quiz": {"q": "How often should panic buttons be tested?", "options": ["Once a year", "At least monthly", "Only after an incident"], "answer": 1}},
-    {"title": "Fair pay and transparency", "read": "dancer-pay.html", "read_text": "Read about dancer pay and fees",
-     "points": ["One written fee schedule for every dancer, given before the first shift", "No late fees, missed-shift fines, interest or carried-over debt", "Tips belong to the dancer, with a sign in the dressing room", "Dancers are paid directly, never through someone else"],
-     "quiz": {"q": "A man says he's a dancer's manager and asks to collect her pay. What does the standard say?", "options": ["Pay him if she agrees", "Pay the dancer directly, never a third party", "Split it between them"], "answer": 1}},
-    {"title": "Spotting and stopping trafficking", "read": "trafficking.html", "read_text": "Read the trafficking guide",
-     "points": ["Check every entertainer's government ID in person before the first shift. She keeps her own ID", "Train all staff on the signs and how to report, at hire and every year", "Hotline posters in dressing rooms and restrooms, in English and Spanish", "One named manager responsible for trafficking concerns", "Zero tolerance for prostitution and for staff steering customers to extras"],
-     "quiz": {"q": "Who should hold an entertainer's ID?", "options": ["The entertainer", "The club manager", "Whoever drove her to work"], "answer": 0}},
-    {"title": "Treating customers fairly", "read": "etiquette.html", "read_text": "Read the etiquette guide",
-     "points": ["Posted prices for dances, VIP time and any dance-dollar surcharge or ATM fee", "Itemized receipts for every card charge"],
-     "quiz": {"q": "What should a customer get for every card charge?", "options": ["A thank-you", "An itemized receipt", "Nothing unless they ask"], "answer": 1}}
+    {
+      "title": "Dancer safety",
+      "read": "standard.html",
+      "read_text": "Read the Club Safety Standard",
+      "points": [
+        "Security on duty all open hours, watching dancer-customer interactions",
+        "Panic buttons in private areas, dressing rooms and restrooms, tested monthly",
+        "Keypad-locked dressing rooms",
+        "A written procedure for abusive customers",
+        "Private areas visible to staff or on camera, with no locking doors"
+      ],
+      "quiz": {
+        "q": "How often should panic buttons be tested?",
+        "options": [
+          "Once a year",
+          "At least monthly",
+          "Only after an incident"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Fair pay and transparency",
+      "read": "dancer-pay.html",
+      "read_text": "Read about dancer pay and fees",
+      "points": [
+        "One written fee schedule for every dancer, given before the first shift",
+        "No late fees, missed-shift fines, interest or carried-over debt",
+        "Tips belong to the dancer, with a sign in the dressing room",
+        "Dancers are paid directly, never through someone else"
+      ],
+      "quiz": {
+        "q": "A man says he's a dancer's manager and asks to collect her pay. What does the standard say?",
+        "options": [
+          "Pay him if she agrees",
+          "Pay the dancer directly, never a third party",
+          "Split it between them"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "title": "Spotting and stopping trafficking",
+      "read": "trafficking.html",
+      "read_text": "Read the trafficking guide",
+      "points": [
+        "Check every entertainer's government ID in person before the first shift. She keeps her own ID",
+        "Train all staff on the signs and how to report, at hire and every year",
+        "Hotline posters in dressing rooms and restrooms, in English and Spanish",
+        "One named manager responsible for trafficking concerns",
+        "Zero tolerance for prostitution and for staff steering customers to extras"
+      ],
+      "quiz": {
+        "q": "Who should hold an entertainer's ID?",
+        "options": [
+          "The entertainer",
+          "The club manager",
+          "Whoever drove her to work"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "title": "Treating customers fairly",
+      "read": "etiquette.html",
+      "read_text": "Read the etiquette guide",
+      "points": [
+        "Posted prices for dances, VIP time and any dance-dollar surcharge or ATM fee",
+        "Itemized receipts for every card charge"
+      ],
+      "quiz": {
+        "q": "What should a customer get for every card charge?",
+        "options": [
+          "A thank-you",
+          "An itemized receipt",
+          "Nothing unless they ask"
+        ],
+        "answer": 1
+      }
+    }
   ],
   "items": [
-    {"icon": "shield", "title": "Live session for your team", "price": "$250 a session",
-     "text": "Paige or Travis runs the course at your club or by video, for up to 25 managers, security and floor staff, with time for questions.",
-     "includes": ["A sign-in sheet and a dated certificate for your records", "Hotline posters for your dressing rooms and restrooms", "If you ask, your claimed listing can say your staff were trained on that date, as your club's own word"]}
+    {
+      "icon": "shield",
+      "title": "Live session for your team",
+      "price": "$750 a session, plus travel outside central Ohio",
+      "text": "Paige or Travis runs the course at your club or by video, for up to 25 managers, security and floor staff, with time for questions.",
+      "includes": [
+        "A sign-in sheet and a dated certificate for your records",
+        "Hotline posters for your dressing rooms and restrooms",
+        "If you ask, your claimed listing can say your staff were trained on that date, as your club's own word"
+      ]
+    }
   ],
   "rules_title": "Good to know",
   "rules": [
@@ -29,6 +105,9 @@
     "A certificate shows your staff took the session. It isn't a rating and doesn't change yours."
   ],
   "pay": "We send an invoice. Pay by check or bank transfer.",
-  "action": {"text": "Book a session", "subject": "Staff safety course"},
-  "notes": "Draft 2026-12-19. Questions and points come from standards/club-safety-standard.md. $250 a session is a proposal."
+  "action": {
+    "text": "Book a session",
+    "subject": "Staff safety course"
+  },
+  "notes": "Draft 2026-12-19, repriced: on-site staff training typical $500-1,000, premium $1,500-2,000 (club-dancer-benchmarks.md)."
 }
