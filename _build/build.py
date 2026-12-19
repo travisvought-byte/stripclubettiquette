@@ -94,6 +94,7 @@ MD_PAGES = OrderedDict([
     ("guides/dancer-safety.md", ("dancer-safety.html", "Looking out for each other", "person")),
     ("guides/baby-stripper.md", ("baby-stripper.html", "Baby stripper: start here", "bulb")),
     ("guides/your-look.md", ("your-look.html", "Your look: outfits, shoes and hygiene", "person")),
+    ("guides/no-pressure.md", ("no-pressure.html", "Selling without pressure", "scale")),
     ("guides/dancer-training.md", ("dancer-training.html", "New dancer training", "checkbox")),
     *[(f"guides/dancer-training-{slug}.md", (f"dancer-training-{slug}.html", f"{name} dancer training", "checkbox"))
       for _code, name, slug in TRAINING_STATES],
@@ -209,6 +210,7 @@ ROLES = OrderedDict([
                 ("dancer-training.html", "checkbox", "New dancer training", "Pick your state: money, customers, boundaries and the law, in seven short modules"),
                 ("dancer-training-ohio.html#ask-your-club-before-your-first-shift", "list", "Ask your club first", "Fees, splits and rules to get in writing"),
                 ("your-look.html", "person", "Your look", "Outfits, shoes, hygiene, where to buy and the dancer discount"),
+                ("no-pressure.html", "scale", "Selling without pressure", "Honest selling, and why \"right now\" means no"),
             ]),
             ("Look out for each other", [
                 ("dancer-safety.html#a-buddy-system-at-work", "person", "Buddy system", "Check-ins, signals and leaving together"),

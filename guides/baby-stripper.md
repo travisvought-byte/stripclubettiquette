@@ -29,6 +29,7 @@ Everybody's first night is awkward. You're not supposed to be good at this yet. 
 
 ## 3. Know what's going on
 
+- **How you sell it:** say the price up front and take no for an answer. Pressure loses regulars. If anyone pressures *you* to decide right now, the answer is no. [More on selling without pressure](no-pressure.md).
 - **What you're selling:** your time and your attention. Never sex. If someone offers money for "a little extra," say no and tell security.
 - **The money:** the house fee, the dance price and your share, VIP, and who gets tipped out. Get it in writing before your shift.
 - **The rules:** your club's rules on costumes, touching and phones, and your state's law. The [training for your state](dancer-training.md) spells out the law.
