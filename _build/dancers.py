@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "data" / "dancers"
 
 ALLOWED_KEYS = {"slug", "name", "status", "team", "headline", "pun", "about", "team_role", "photo",
-                "photo_alt", "socials", "offers", "for_clubs", "reviewed", "notes"}
+                "photo_alt", "socials", "offers", "for_clubs", "reviewed", "notes", "featured"}
 OFFER_KEYS = {"kind", "title", "text", "price", "url", "button", "platform", "includes"}
 SOCIAL_KEYS = {"label", "handle", "url"}
 

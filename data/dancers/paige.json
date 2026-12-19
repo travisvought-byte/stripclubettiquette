@@ -59,11 +59,12 @@
     },
     {
       "kind": "merch",
-      "title": "Merch",
-      "text": "Shirts, hats and stickers, printed when you order.",
+      "title": "Handmade necklaces",
+      "text": "Bead necklaces Paige makes by hand, sold in her Etsy shop.",
       "price": "",
-      "url": "",
-      "platform": "Spring"
+      "url": "https://www.etsy.com/shop/RaveyPaigey",
+      "platform": "Etsy",
+      "button": "Shop on Etsy"
     },
     {
       "kind": "wishlist",
@@ -84,5 +85,5 @@
   ],
   "for_clubs": "Run a club? Claim your free listing on Strip Club Etiquette and tell us Paige sent you.",
   "reviewed": "",
-  "notes": "Draft built 2026-12-18. Dec 18: Travis and Paige like it; guest feature priced at $600 to $1,000 per appearance, with printed guides, per Travis. Still waiting on Paige: her own words for the about text, her links (how clubs book her, Patreon, store, Throne, tips). Payment links stay off and the page stays a draft until Travis and Paige say to publish. Dec 19: Paige gave her own words for the about text with Travis on a call and said go ahead; booking runs through a Tally form (https://tally.so/r/vXB6gl) or her Instagram. Page published; offers without a link stay hidden until she adds them."
+  "notes": "Draft built 2026-12-18. Dec 18: Travis and Paige like it; guest feature priced at $600 to $1,000 per appearance, with printed guides, per Travis. Still waiting on Paige: her own words for the about text, her links (how clubs book her, Patreon, store, Throne, tips). Payment links stay off and the page stays a draft until Travis and Paige say to publish. Dec 19: Paige gave her own words for the about text with Travis on a call and said go ahead; booking runs through a Tally form (https://tally.so/r/vXB6gl) or her Instagram. Page published; offers without a link stay hidden until she adds them. Dec 19: links from her Linktree (read Dec 19): Instagram (already on), Etsy shop RaveyPaigey added as merch. Left off: Cash App (its rules ban adult services), OnlyFans (explicit), and the Linktree itself (it links to both). No Patreon yet."
 }

@@ -17,7 +17,7 @@
       "icon": "check-circle",
       "title": "Featured page",
       "price": "$25 a month, or $250 a year",
-      "text": "Everything in the basic page, set up and written with Paige, and shown first on the dancers list.",
+      "text": "Everything in the basic page, set up and written with Paige, and shown first on the Meet the dancers list.",
       "includes": [
         "Your offers on cards: bookings, merch, wishlist, tips, classes",
         "A booking form that comes to you, not to us",
@@ -56,5 +56,5 @@
     "text": "Ask about a page",
     "subject": "Dancer page"
   },
-  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). README ground rule 3 now carries the dancer-page line, shown on the site only once this page is published. Still needed before launch: a dancers list page."
+  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). README ground rule 3 now carries the dancer-page line, shown on the site only once this page is published. Dancers list page meet-dancers.html builds with this page; a dancer file's \"featured\": true puts her first."
 }

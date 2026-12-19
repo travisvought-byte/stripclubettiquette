@@ -2133,6 +2133,33 @@ def dancer_page(d):
     return page(out, name, desc, body, noindex=draft)
 
 
+def dancers_list_page():
+    """Every published dancer page, featured dancers first. Live only once the dancer-pages offer is published."""
+    live = [d for d in DANCERS if d["status"] == "published" or PREVIEW]
+    live.sort(key=lambda d: (not d.get("featured"), not d.get("team"), d["name"].lower()))
+    cards = []
+    for d in live:
+        tag = "Featured" if d.get("featured") else ("Strip Club Etiquette team" if d.get("team") else "")
+        tag_html = f'<p class="offer-meta">{e(tag)}</p>' if tag else ""
+        cards.append(f'<li class="offer"><h3>{icon("heart")}<span><a href="{e(dancer_page_name(d))}">{e(d["name"])}</a></span></h3>'
+                     f'{tag_html}<p>{e(d.get("headline", ""))}</p></li>')
+    body = f"""
+<h1>Meet the dancers</h1>
+<p class="lead">Dancers who chose to have a page here, in the stage name they picked. Book them for features, events and classes, or follow their work.</p>
+<section aria-labelledby="list-h"><h2 id="list-h">Dancers with a page</h2>
+<ul class="offers">{"".join(cards)}</ul></section>
+<section aria-labelledby="own-h" class="panel">
+<h2 id="own-h">Dancers: want a page like these?</h2>
+<p>A basic page is free. Featured pages are shown first and set up with Paige. <a href="dancer-pages.html">See dancer pages and the host roster</a>.</p>
+<p>We never publish your legal name, where you live or where you're working tonight.</p>
+</section>
+"""
+    draft = not any(p["slug"] == "dancer-pages" and p["status"] == "published" for p in PRODUCTS)
+    return page("meet-dancers.html", "Meet the dancers",
+                "Dancers with their own pages on Strip Club Etiquette: features, events, classes and their own links.",
+                body, noindex=draft)
+
+
 def product_page(p):
     draft = p["status"] != "published"
     note = ""
@@ -2247,6 +2274,11 @@ def main():
         elif PREVIEW:
             write(dancer_page_name(d), dancer_page(d))  # preview only: not in the sitemap, marked noindex
 
+    if any(p["slug"] == "dancer-pages" and p["status"] == "published" for p in PRODUCTS):
+        write("meet-dancers.html", dancers_list_page())
+        pages.append("meet-dancers.html")
+    elif PREVIEW:
+        write("meet-dancers.html", dancers_list_page())  # preview only
     for p in PRODUCTS:
         if p["status"] == "published":
             write(f'{p["slug"]}.html', product_page(p))
