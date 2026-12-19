@@ -68,6 +68,8 @@ Give dancers a way to report problems that doesn't run through the person they'r
 
 On the first shift, walk new dancers through the fee schedule, the house rules, security and how to report a problem. Hand them the free [new dancer training](dancer-training.md) for your state, which covers the money, customers, boundaries and the state's law. Pair it with the [new dancer checklist](model-policies.md#new-dancer-checklist).
 
+**Want it taught in person?** Paige, a veteran dancer who helps run this guide, comes to your club as a guest feature and brings the training with her: printed pocket guides for your dancers and a short walk-through for anyone who wants to join. She also runs new dancer crash courses for dancers across a city. [Ask about booking Paige](https://tally.so/r/vXB6gl), or message her on [Instagram](https://www.instagram.com/officialxxpaige/).
+
 ## How this directory rates you, and how to improve your listing
 
 - Ratings come from public records: court cases, permit actions, criminal cases, and your own published policies. See [METHODOLOGY.md](../METHODOLOGY.md).

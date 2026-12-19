@@ -11,7 +11,7 @@ First night? Or 18, 19 or 20 and brand new to this? Start here. Three things, ab
 Pack the night before, so you're not digging for a hair tie at 9 p.m.
 
 - **Your ID:** a real, current photo ID. The club will check it and copy it.
-- **Your look:** two outfits, shoes you can stand in for hours, and a cover-up for walking around. Ask the club's costume rules first.
+- **Your look:** two outfits, shoes you can stand in for hours, and a cover-up for walking around. Ask the club's costume rules first. Here's [what to buy and where](your-look.md), and how to get the dancer discount.
 - **Small bills:** enough for the house fee and tip-outs, so you don't start the night owing anyone.
 - **A little kit:** phone charger, water, a snack, deodorant, wipes, makeup, hair ties, safety pins, blister pads and a lock for your locker.
 - **A way home:** your own ride, or one you trust, planned before you walk in.
