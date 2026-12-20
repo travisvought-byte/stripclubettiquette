@@ -1,6 +1,6 @@
 {
   "slug": "dancer-pages",
-  "status": "draft",
+  "status": "published",
   "title": "Dancer pages and the host roster",
   "desc": "Dancers: get your own page on Strip Club Etiquette with your stage name, links and offers, set up by Paige, and join the roster that works party nights, classes and guest features.",
   "lead": "A page of your own, in your stage name, that clubs, party groups and fans can find. Paige runs it, and you approve every word. Want more work? Join the roster that hosts party nights, teaches classes and does guest features.",
@@ -51,10 +51,10 @@
     "Photos of you unless you choose one, and nothing you haven't approved.",
     "Paying for a page never changes a club's rating or anything in our records."
   ],
-  "pay": "Featured pages are paid through Paige's Patreon or by invoice. Roster pay comes from each booking and is set before the night.",
+  "pay": "Featured pages are paid by invoice, by bank transfer or check. Roster pay comes from each booking and is set before the night.",
   "action": {
     "text": "Ask about a page",
     "subject": "Dancer page"
   },
-  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). README ground rule 3 now carries the dancer-page line, shown on the site only once this page is published. Dancers list page meet-dancers.html builds with this page; a dancer file's \"featured\": true puts her first."
+  "notes": "Draft 2026-12-19 on Travis's word that other dancers can promote on the site as a paid thing Paige runs. Benchmarks: program-benchmarks.md (performer profiles $20-30/mo typical, $200-360/yr; top $35-40/mo). README ground rule 3 now carries the dancer-page line, shown on the site only once this page is published. Dancers list page meet-dancers.html builds with this page; a dancer file's \"featured\": true puts her first. Published 2026-12-20 on Travis's word."
 }

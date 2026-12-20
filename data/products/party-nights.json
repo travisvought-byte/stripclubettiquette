@@ -1,6 +1,6 @@
 {
   "slug": "party-nights",
-  "status": "draft",
+  "status": "published",
   "title": "Plan a party night at a club",
   "desc": "Bachelor, bachelorette, birthday or any group night at a licensed club, planned ahead with the club and paid up front, with a host who knows the industry along for the night if you want one.",
   "lead": "Bachelor, bachelorette, birthday, divorce or just a night out. We plan it with the club ahead of time so the money is settled before you arrive, and a host who knows how clubs work can come along to keep the night running smoothly.",
@@ -52,6 +52,6 @@
     "text": "Ask about a party",
     "subject": "Party night"
   },
-  "notes": "Draft 2026-12-19, repriced the same day after Travis said the first prices were far too low. Benchmarks: party-benchmarks.md and party-benchmarks-premium.md in the task notes (planner fees typical $500-1,000; hosts about $150/hr, $600-1,000 for 4-5 hours, premium $1,500+; group classes $400-500 flat for 10). Inquiry form: Tally OQPqeR, built and unpublished.",
+  "notes": "Draft 2026-12-19, repriced the same day after Travis said the first prices were far too low. Benchmarks: party-benchmarks.md and party-benchmarks-premium.md in the task notes (planner fees typical $500-1,000; hosts about $150/hr, $600-1,000 for 4-5 hours, premium $1,500+; group classes $400-500 flat for 10). Inquiry form: Tally OQPqeR, built and unpublished. Published 2026-12-20 on Travis's word.",
   "form_url": "https://tally.so/r/OQPqeR"
 }

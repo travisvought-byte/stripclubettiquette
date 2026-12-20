@@ -1,6 +1,6 @@
 {
   "slug": "dancer-pro",
-  "status": "draft",
+  "status": "published",
   "title": "Dancer Pro with Paige",
   "desc": "A monthly membership for dancers run by Paige: a live question time each month, printable money and safety tools, and help with your free dancer page.",
   "lead": "Everything on Strip Club Etiquette stays free. Dancer Pro is for dancers who want more of Paige's time and a set of tools to keep the money side straight.",
@@ -32,7 +32,7 @@
       "text": "A private video call about your own situation: picking a club, handling a regular, setting up your page or the money side."
     }
   ],
-  "price_line": "$15 a month through Paige's Patreon. Cancel any time.",
+  "price_line": "$15 a month. Cancel any time.",
   "rules_title": "Ground rules",
   "rules": [
     "Members must be 18 or older.",
@@ -40,10 +40,10 @@
     "Your stage name, your choice. Nothing you share is published without your yes.",
     "The free guides, training and booklets stay free for everyone."
   ],
-  "pay": "Membership runs on Patreon, which takes payment and handles cancellations. The money goes to Paige.",
+  "pay": "Ask to join and Paige sends you the sign-up link. The money goes to Paige.",
   "action": {
-    "text": "Join Dancer Pro",
+    "text": "Ask to join Dancer Pro",
     "subject": "Dancer Pro"
   },
-  "notes": "Draft 2026-12-19, repriced: membership typical $15-25/mo, 1:1 coaching $125/hr (club-dancer-benchmarks.md). Needs Paige's Patreon link and her yes; printable tools to be built before launch."
+  "notes": "Draft 2026-12-19, repriced: membership typical $15-25/mo, 1:1 coaching $125/hr (club-dancer-benchmarks.md). Needs Paige's Patreon link and her yes; printable tools to be built before launch. Published 2026-12-20 on Travis's word (\"do both... we can offer multiple things\"). No Patreon yet, so joining is by email; switch the button to her Patreon when she has one."
 }

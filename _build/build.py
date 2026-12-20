@@ -344,6 +344,33 @@ ROLES = OrderedDict([
     }),
 ])
 
+# Paid offers join the visitor pages only once their own page is published.
+LIVE_PRODUCTS = {p["slug"] for p in PRODUCTS if p["status"] == "published"}
+
+
+def _offer_group(role, heading, items):
+    other_live = {"meet-paige.html"} | ({"meet-dancers.html"} if "dancer-pages" in LIVE_PRODUCTS else set())
+    items = [it for it in items if it[0].removesuffix(".html") in LIVE_PRODUCTS or it[0] in other_live]
+    if any(it[0].removesuffix(".html") in LIVE_PRODUCTS for it in items):
+        ROLES[role]["groups"].append((heading, items))
+
+
+_offer_group("visit.html", "Plan a party night", [
+    ("party-nights.html", "list", "Party nights at a club", "Bachelor, bachelorette or birthday, planned ahead, with a host if you want one"),
+])
+_offer_group("work.html", "Grow your work", [
+    ("meet-dancers.html" if "dancer-pages" in LIVE_PRODUCTS else "meet-paige.html", "heart", "Meet the dancers", "Dancers with their own pages here"),
+    ("dancer-pages.html", "person", "Get your own page", "Free or featured, and the host roster"),
+    ("dancer-pro.html", "message", "Dancer Pro with Paige", "Monthly questions with Paige and printable money tools"),
+    ("city-program.html", "map", "Run it in your city", "Party nights and classes where you live, with Paige's playbook"),
+])
+_offer_group("clubs.html", "Paid tools for clubs", [
+    ("club-tools.html", "building", "Tools for clubs", "Listing upkeep, event and audition posts. Ratings never for sale"),
+    ("staff-course.html", "shield", "Staff safety course", "Free to read, with live sessions for your team"),
+    ("party-nights.html", "list", "Party groups", "Prepaid groups planned with your club"),
+    ("meet-paige.html", "heart", "A guest feature with Paige", "A guest night that brings the training with it"),
+])
+
 STATUS = OrderedDict([
     ("verified", ("Verified open", "check-circle", "ok")),
     ("reported-open", ("Reported open", "dot-circle", "info")),
